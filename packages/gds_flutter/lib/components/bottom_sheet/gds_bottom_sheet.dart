@@ -28,81 +28,72 @@ class GdsBottomSheet extends StatelessWidget {
     final hasPrimaryButton = primaryButton != null;
     final hasSecondaryButton = secondaryButton != null;
 
-    // 상단 모서리만 둥근 바텀 시트 형태.
-    final shape = RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: GdsRadius.xl.circular),
-    );
+    return Column(
+      mainAxisSize: .min,
+      children: [
+        // 상단 헤더 표시.
+        GdsBottomSheetHeader(title: title, onBack: onBack),
 
-    return Material(
-      color: GdsColor.surfaceBase.of(context),
-      shape: shape,
-      child: Column(
-        mainAxisSize: .min,
-        children: [
-          // 상단 헤더 표시.
-          GdsBottomSheetHeader(title: title, onBack: onBack),
-
-          // 스크롤 가능한 콘텐츠 표시.
-          CustomScrollView(
-            scrollBehavior: ScrollBehavior().copyWith(overscroll: false),
-            shrinkWrap: true,
-            slivers: [
-              SliverPadding(
-                padding: const .only(
-                  top: 8,
-                  left: 20,
-                  right: 20,
-                  bottom: 20,
-                ),
-                sliver: SliverToBoxAdapter(child: child),
+        // 스크롤 가능한 콘텐츠 표시.
+        CustomScrollView(
+          scrollBehavior: ScrollBehavior().copyWith(overscroll: false),
+          shrinkWrap: true,
+          slivers: [
+            SliverPadding(
+              padding: const .only(
+                top: 8,
+                left: 20,
+                right: 20,
+                bottom: 20,
               ),
-            ],
-          ),
-
-          // 하단 액션 버튼 표시.
-          if (hasPrimaryButton || hasSecondaryButton) ...[
-            Padding(
-              padding: .only(left: 20, right: 20, bottom: 20),
-              child: Row(
-                spacing: 8,
-                children: [
-                  // 좌측에 보조 버튼 표시.
-                  if (hasSecondaryButton) ...[
-                    Expanded(
-                      child: GdsButton.text(
-                        key: ValueKey('secondary'),
-                        type: .outlined,
-                        size: .lg,
-                        label: secondaryButton!.label,
-                        onTap: secondaryButton!.onTap,
-                        enabled: secondaryButton!.enabled,
-                        layerLink: secondaryButton!.layerLink,
-                        mainAxisSize: .max,
-                      ),
-                    ),
-                  ],
-
-                  // 우측에 주 버튼 표시.
-                  if (hasPrimaryButton) ...[
-                    Expanded(
-                      child: GdsButton.text(
-                        key: ValueKey('primary'),
-                        type: .solid,
-                        size: .lg,
-                        label: primaryButton!.label,
-                        onTap: primaryButton!.onTap,
-                        enabled: primaryButton!.enabled,
-                        layerLink: primaryButton!.layerLink,
-                        mainAxisSize: .max,
-                      ),
-                    ),
-                  ],
-                ],
-              ),
+              sliver: SliverToBoxAdapter(child: child),
             ),
           ],
+        ),
+
+        // 하단 액션 버튼 표시.
+        if (hasPrimaryButton || hasSecondaryButton) ...[
+          Padding(
+            padding: .only(left: 20, right: 20, bottom: 20),
+            child: Row(
+              spacing: 8,
+              children: [
+                // 좌측에 보조 버튼 표시.
+                if (hasSecondaryButton) ...[
+                  Expanded(
+                    child: GdsButton.text(
+                      key: ValueKey('secondary'),
+                      type: .outlined,
+                      size: .lg,
+                      label: secondaryButton!.label,
+                      onTap: secondaryButton!.onTap,
+                      enabled: secondaryButton!.enabled,
+                      layerLink: secondaryButton!.layerLink,
+                      mainAxisSize: .max,
+                    ),
+                  ),
+                ],
+
+                // 우측에 주 버튼 표시.
+                if (hasPrimaryButton) ...[
+                  Expanded(
+                    child: GdsButton.text(
+                      key: ValueKey('primary'),
+                      type: .solid,
+                      size: .lg,
+                      label: primaryButton!.label,
+                      onTap: primaryButton!.onTap,
+                      enabled: primaryButton!.enabled,
+                      layerLink: primaryButton!.layerLink,
+                      mainAxisSize: .max,
+                    ),
+                  ),
+                ],
+              ],
+            ),
+          ),
         ],
-      ),
+      ],
     );
   }
 
@@ -116,6 +107,18 @@ class GdsBottomSheet extends StatelessWidget {
     // 바텀 시트의 오버레이 색상과 키보드 표시 위치를 설정.
     final config = ScrollBottomSheetConfig(
       barrierColor: barrierColor,
+      sheetBuilder: (context, child) {
+        return GdsContainer(
+          color: .surfaceBase,
+
+          // 상단 모서리만 둥근 바텀 시트 형태.
+          borderRadius: .new(
+            topLeft: .xl,
+            topRight: .xl,
+          ),
+          child: child,
+        );
+      },
     );
 
     final child = Builder(builder: builder);
