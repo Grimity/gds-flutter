@@ -4,8 +4,8 @@
 
 library;
 
-export 'components/components.dart';
-export 'extensions/extensions.dart';
-export 'foundation/foundation.dart';
-export 'micro_interaction/micro_interaction.dart';
-export 'utils/utils.dart';
+export 'src/components/components.dart';
+export 'src/extensions/extensions.dart';
+export 'src/foundation/foundation.dart';
+export 'src/micro_interaction/micro_interaction.dart';
+export 'src/utils/utils.dart';

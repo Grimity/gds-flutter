@@ -5,7 +5,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:gds_flutter/gds_flutter.dart';
-import 'package:gds_flutter/src/id_color_mapper.dart';
 
 /// 디자인 시스템에서 사용하는 페이지 로딩 인디케이터 위젯.
 class GdsRefreshLoading extends StatefulWidget {

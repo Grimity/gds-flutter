@@ -5,7 +5,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:gds_flutter/gds_flutter.dart';
-import 'package:gds_flutter/src/future_or_callback.dart';
 import 'package:pervice/pervice.dart';
 
 /// 화면 상단에 위치한 내비게이션으로, 작은 화면을 디자인할 때 사용됩니다.

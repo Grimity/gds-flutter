@@ -5,7 +5,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:gap/gap.dart';
 import 'package:gds_flutter/gds_flutter.dart';
-import 'package:gds_flutter/src/future_or_callback.dart';
 
 /// 사용자 정보를 다양한 형태의 카드로 표시하는 위젯을 제공합니다.
 abstract class GdsUser {

@@ -3,10 +3,9 @@
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
 import 'package:flutter/widgets.dart';
-import 'package:gds_flutter/components/button/gds_button_decoration.dart';
-import 'package:gds_flutter/components/button/gds_button_style.dart';
+import 'package:gds_flutter/src/components/button/gds_button_decoration.dart';
+import 'package:gds_flutter/src/components/button/gds_button_style.dart';
 import 'package:gds_flutter/gds_flutter.dart';
-import 'package:gds_flutter/src/future_or_callback.dart';
 import 'package:pervice/pervice.dart';
 
 /// 상태와 크기에 맞는 스타일 및 배치를 적용하는 버튼의 기본 프레임.

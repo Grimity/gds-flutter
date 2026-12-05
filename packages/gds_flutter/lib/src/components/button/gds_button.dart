@@ -3,10 +3,9 @@
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
 import 'package:flutter/widgets.dart';
-import 'package:gds_flutter/components/button/gds_button_decoration.dart';
-import 'package:gds_flutter/components/button/gds_button_frame.dart';
+import 'package:gds_flutter/src/components/button/gds_button_decoration.dart';
+import 'package:gds_flutter/src/components/button/gds_button_frame.dart';
 import 'package:gds_flutter/gds_flutter.dart';
-import 'package:gds_flutter/src/future_or_callback.dart';
 
 /// https://www.figma.com/design/P1ouNc7cOpjW3MDU3wYdvI/Grimity_Design-System?node-id=11017-181907&m=dev
 abstract class GdsButton {

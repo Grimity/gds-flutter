@@ -7,7 +7,6 @@ import 'dart:async';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_widget_from_html_core/flutter_widget_from_html_core.dart';
 import 'package:gds_flutter/gds_flutter.dart';
-import 'package:gds_flutter/src/image_embed_builder.dart';
 
 /// HTML 본문을 GDS 스타일로 표시하는 읽기 전용 에디터 위젯.
 class GdsEditorViewer extends StatelessWidget {

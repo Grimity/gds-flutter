@@ -4,9 +4,8 @@
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_quill/flutter_quill.dart';
-import 'package:gds_flutter/components/input/gds_input_count.dart';
+import 'package:gds_flutter/src/components/input/gds_input_count.dart';
 import 'package:gds_flutter/gds_flutter.dart';
-import 'package:gds_flutter/src/image_embed_builder.dart';
 import 'package:pervice/pervice.dart';
 
 /// 게시글 본문을 GDS 스타일로 편집하는 입력 필드 위젯.

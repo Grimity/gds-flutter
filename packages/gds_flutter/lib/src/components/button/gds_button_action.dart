@@ -4,7 +4,6 @@
 
 import 'package:flutter/widgets.dart';
 import 'package:gds_flutter/gds_flutter.dart';
-import 'package:gds_flutter/src/future_or_callback.dart';
 
 /// 버튼에 대한 라벨과 동작을 정의하는 인터페이스.
 class GdsTextButtonAction {

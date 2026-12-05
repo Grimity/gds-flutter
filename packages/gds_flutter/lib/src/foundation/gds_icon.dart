@@ -6,7 +6,6 @@ import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:gds_flutter/gds_flutter.dart';
-import 'package:gds_flutter/src/id_color_mapper.dart';
 
 /// 아이콘의 색상 및 테마 적용 방식을 나타내는 유형.
 enum GdsIconType {
