@@ -4,7 +4,7 @@
 
 import 'package:flutter/widgets.dart';
 
-/// https://www.figma.com/design/P1ouNc7cOpjW3MDU3wYdvI/Grimity_Design-System?node-id=9159-121272&m=dev
+/// 디자인 시스템에서 사용하는 텍스트 스타일을 나타내는 열거형.
 enum GdsTypography {
   // Title
   title1(.w700, 28, 1.2, 0),

@@ -75,7 +75,7 @@ class _State extends State<GdsArtworkCollageScroll> with SingleTickerProviderSta
           final actualIndex = index % widget.images.length;
 
           return Padding(
-            padding: .only(bottom: widget.spacing),
+            padding: widget.spacing.bottom,
             child: GdsThumbnail(
               ratio: .portrait,
               radius: .md,

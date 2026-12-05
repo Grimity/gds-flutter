@@ -7,7 +7,7 @@ import 'package:gds_flutter/src/components/button/gds_button_decoration.dart';
 import 'package:gds_flutter/src/components/button/gds_button_frame.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
-/// https://www.figma.com/design/P1ouNc7cOpjW3MDU3wYdvI/Grimity_Design-System?node-id=11017-181907&m=dev
+/// 디자인 시스템에서 사용하는 버튼 위젯을 제공합니다.
 abstract class GdsButton {
   /// 텍스트와 아이콘을 함께 표시하는 버튼 위젯.
   @GdsSupportedSizes([.lg, .md, .sm])

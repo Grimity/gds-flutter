@@ -199,8 +199,8 @@ class _MainImageBadge extends StatelessWidget {
       border: value ? null : .all(color: .borderGraySubtler),
       color: value ? .surfacePrimaryNormal : .surfaceBase,
       padding: size.when(
-        lg: .symmetric(vertical: 6, horizontal: 10),
-        md: .symmetric(vertical: 4, horizontal: 8),
+        lg: 6.vertical + 10.horizontal,
+        md: 4.vertical + 8.horizontal,
       ),
       child: Row(
         mainAxisSize: .min,
@@ -243,7 +243,7 @@ class _IconButton extends StatelessWidget {
         child: BackdropFilter(
           filter: .blur(sigmaX: 10, sigmaY: 10),
           child: GdsContainer(
-            padding: .all(4),
+            padding: 4.all,
             color: .bgOverlayBlack,
             child: icon.build(size: 16, color: .iconWhite),
           ),

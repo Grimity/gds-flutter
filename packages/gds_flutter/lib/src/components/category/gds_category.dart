@@ -57,7 +57,7 @@ class GdsCategory extends StatelessWidget {
           axis: .horizontal,
           builder: (context) {
             return Padding(
-              padding: .only(left: size.when(lg: 16, md: 12)),
+              padding: size.when(lg: 16, md: 12).left,
               child: GdsButton.icon(
                 type: .outlined,
                 icon: action!.icon,

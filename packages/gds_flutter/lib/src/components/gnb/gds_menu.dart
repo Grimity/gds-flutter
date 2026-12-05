@@ -37,7 +37,7 @@ class GdsMenu extends StatelessWidget {
       shadow: .level2,
       radius: .md,
       border: .all(color: .borderGraySubtler),
-      padding: .symmetric(vertical: 6),
+      padding: 6.vertical,
       clip: true,
       child: Column(
         mainAxisSize: .min,

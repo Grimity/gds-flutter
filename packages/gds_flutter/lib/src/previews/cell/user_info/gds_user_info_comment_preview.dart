@@ -4,7 +4,7 @@
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_design_preview/flutter_design_preview.dart';
-import 'package:gds_flutter/components/cell/gds_user_info.dart';
+import 'package:gds_flutter/src/components/cell/gds_user_info.dart';
 
 /// [GdsUserInfo.comment] preview widget.
 class GdsUserInfoCommentPreview extends PreviewWidget {

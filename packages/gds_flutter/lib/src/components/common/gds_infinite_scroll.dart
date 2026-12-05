@@ -38,7 +38,7 @@ class GdsInfiniteScroll extends StatelessWidget {
   static Widget indicator({Key? key}) {
     return Padding(
       key: key,
-      padding: .all(16),
+      padding: 16.all,
       child: const GdsCircularLoading(),
     );
   }

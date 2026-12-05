@@ -26,7 +26,7 @@ class GdsBottomNavigation extends StatelessWidget {
 
         // 탭 목록 표시
         GdsContainer(
-          padding: .symmetric(vertical: 4),
+          padding: 4.vertical,
           child: Row(children: tabs.builder(buildTab)),
         ),
       ],

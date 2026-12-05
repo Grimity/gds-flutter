@@ -52,12 +52,7 @@ class GdsSidebar extends StatelessWidget {
     return GdsContainer(
       width: size.when(lg: 300, md: 220),
       color: .surfaceBase,
-      padding: .only(
-        top: 12,
-        left: 16,
-        right: 16,
-        bottom: 24,
-      ),
+      padding: 12.top + 16.horizontal + 24.bottom,
       child: SafeArea(
         child: Column(
           crossAxisAlignment: .start,

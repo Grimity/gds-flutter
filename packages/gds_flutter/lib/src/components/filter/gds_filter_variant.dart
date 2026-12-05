@@ -2,7 +2,7 @@
 // Licensed under the Grimity Source-Available License v1.0.
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
-import 'package:gds_flutter/components/filter/gds_filter_style.dart';
+import 'package:gds_flutter/src/components/filter/gds_filter_style.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
 /// 필터의 시각적 스타일과 크기를 나타내는 열거형.

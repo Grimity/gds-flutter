@@ -56,7 +56,7 @@ class GdsEditorToolbar extends StatelessWidget {
       width: .infinity,
       height: GdsControlSize.md.value,
       border: .new(top: 1, color: .borderGraySubtler),
-      padding: .symmetric(horizontal: 16),
+      padding: 16.horizontal,
       child: GdsMasking(
         child: GdsScrollable(
           scrollDirection: .horizontal,

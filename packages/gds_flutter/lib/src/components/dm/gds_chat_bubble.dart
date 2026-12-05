@@ -52,7 +52,7 @@ class GdsChatBubble extends StatelessWidget {
                     // 메시지 본문 표시
                     GdsContainer(
                       color: isMine ? .surfacePrimaryNormal : .surfaceGraySubtler,
-                      padding: .symmetric(vertical: 8, horizontal: 12),
+                      padding: 8.vertical + 12.horizontal,
                       borderRadius: .new(
                         topLeft: .xl,
                         topRight: .xl,

@@ -55,7 +55,7 @@ class GdsEditorField extends StatelessWidget {
     final linkColor = GdsColor.textPrimaryNormal.of(context);
 
     return Padding(
-      padding: .only(top: 16, bottom: 12),
+      padding: 16.top + 12.bottom,
       child: Column(
         crossAxisAlignment: .end,
         children: [

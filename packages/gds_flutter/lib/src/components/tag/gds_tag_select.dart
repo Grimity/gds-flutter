@@ -3,7 +3,7 @@
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
 import 'package:flutter/widgets.dart';
-import 'package:gds_flutter/components/tag/gds_tag_input.dart';
+import 'package:gds_flutter/src/components/tag/gds_tag_input.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
 /// 선택된 태그 목록과 새 태그 입력란을 표시하는 위젯.
@@ -50,8 +50,8 @@ class _State extends State<GdsTagSelect> {
       radius: .sm,
       border: .all(color: .borderGraySubtle),
       padding: widget.size.when(
-        md: .all(8),
-        xs: .symmetric(vertical: 6, horizontal: 8),
+        md: 8.all,
+        xs: 6.vertical + 8.horizontal,
       ),
       child: Wrap(
         crossAxisAlignment: .center,

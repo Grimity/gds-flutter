@@ -30,10 +30,7 @@ class GdsCounter extends StatelessWidget {
       color: .bgBlack,
       radius: .full,
       opacity: .opacity60,
-      padding: .symmetric(
-        vertical: 4,
-        horizontal: size.when(lg: 12, md: 10),
-      ),
+      padding: 4.vertical + size.when(lg: 12, md: 10).horizontal,
       child: Row(
         mainAxisSize: .min,
         spacing: 2,

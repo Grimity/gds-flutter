@@ -2,8 +2,8 @@
 // Licensed under the Grimity Source-Available License v1.0.
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
-import 'package:gds_flutter/components/button/gds_button_decoration.dart';
-import 'package:gds_flutter/components/button/gds_button_style.dart';
+import 'package:gds_flutter/src/components/button/gds_button_decoration.dart';
+import 'package:gds_flutter/src/components/button/gds_button_style.dart';
 
 /// 텍스트 버튼의 시각적 스타일을 나타내는 열거형.
 enum GdsTextButtonVariant {

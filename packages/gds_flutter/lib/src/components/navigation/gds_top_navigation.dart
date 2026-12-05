@@ -21,7 +21,7 @@ abstract class GdsTopNavigation {
     return GdsContainer(
       key: key,
       height: GdsControlSize.ml.value,
-      padding: .symmetric(horizontal: 16),
+      padding: 16.horizontal,
       child: Row(
         mainAxisAlignment: .spaceBetween,
         children: [
@@ -57,7 +57,7 @@ abstract class GdsTopNavigation {
     return GdsContainer(
       key: key,
       height: GdsControlSize.ml.value,
-      padding: .symmetric(horizontal: 16),
+      padding: 16.horizontal,
       child: Row(
         mainAxisAlignment: .spaceBetween,
         children: [
@@ -101,7 +101,7 @@ abstract class GdsTopNavigation {
     return GdsContainer(
       key: key,
       height: GdsControlSize.ml.value,
-      padding: .symmetric(horizontal: 16),
+      padding: 16.horizontal,
       child: Row(
         mainAxisAlignment: .spaceBetween,
         children: [
@@ -151,7 +151,7 @@ abstract class GdsTopNavigation {
     return GdsContainer(
       key: key,
       height: GdsControlSize.ml.value,
-      padding: .symmetric(horizontal: 16),
+      padding: 16.horizontal,
       child: Row(
         spacing: 8,
         children: [
@@ -189,7 +189,7 @@ abstract class GdsTopNavigation {
     return GdsContainer(
       key: key,
       height: GdsControlSize.lg.value,
-      padding: .symmetric(horizontal: 16),
+      padding: 16.horizontal,
       child: Row(
         spacing: 8,
         children: [
@@ -237,7 +237,7 @@ abstract class GdsTopNavigation {
         return GdsContainer(
           key: key,
           height: GdsControlSize.ml.value,
-          padding: .symmetric(horizontal: 16),
+          padding: 16.horizontal,
           child: Row(
             spacing: 16,
             children: [
@@ -298,7 +298,7 @@ abstract class GdsTopNavigation {
       key: key,
       color: .bgOverlayBlack,
       height: GdsControlSize.ml.value,
-      padding: .symmetric(horizontal: 16),
+      padding: 16.horizontal,
       child: Row(
         mainAxisAlignment: .spaceBetween,
         children: [

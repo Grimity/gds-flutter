@@ -3,8 +3,8 @@
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
 import 'package:flutter/widgets.dart';
-import 'package:gds_flutter/components/input/gds_input_frame.dart';
-import 'package:gds_flutter/components/input/gds_input_style.dart';
+import 'package:gds_flutter/src/components/input/gds_input_frame.dart';
+import 'package:gds_flutter/src/components/input/gds_input_style.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
 /// 새 태그를 입력하는 입력란이며 주로 [GdsTagSelect]에서 사용되는 위젯.
@@ -39,7 +39,7 @@ class GdsTagInput extends StatelessWidget {
           spacing: 0,
 
           // 동적 높이 md 31.6px, xs 27.6px 기준
-          padding: .symmetric(vertical: size.when(md: 6, xs: 4)),
+          padding: size.when(md: 6, xs: 4).vertical,
         ),
         status: .enabled,
         prefixText: '#',

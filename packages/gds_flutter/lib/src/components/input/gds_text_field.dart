@@ -5,10 +5,10 @@
 // ignore_for_file: gds_lints/valid_gds_spacing
 
 import 'package:flutter/widgets.dart';
-import 'package:gds_flutter/components/input/gds_input_count.dart';
-import 'package:gds_flutter/components/input/gds_input_decoration.dart';
-import 'package:gds_flutter/components/input/gds_input_frame.dart';
-import 'package:gds_flutter/components/input/gds_input_style.dart';
+import 'package:gds_flutter/src/components/input/gds_input_count.dart';
+import 'package:gds_flutter/src/components/input/gds_input_decoration.dart';
+import 'package:gds_flutter/src/components/input/gds_input_frame.dart';
+import 'package:gds_flutter/src/components/input/gds_input_style.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
 /// 디자인 시스템에서 사용하는 단일 라인 기반의 입력 필드 위젯.
@@ -18,7 +18,7 @@ abstract class GdsTextField {
     spacing: 8,
     border: .all(),
     radius: .sm,
-    padding: .symmetric(horizontal: 16, vertical: 14.8), // 고정 높이 52px 기준
+    padding: 16.horizontal + 14.8.vertical, // 고정 높이 52px 기준
   );
 
   static final _smDecoration = GdsInputDecoration(
@@ -26,7 +26,7 @@ abstract class GdsTextField {
     spacing: 8,
     border: .all(),
     radius: .sm,
-    padding: .symmetric(horizontal: 12, vertical: 11.2), // 고정 높이 42px 기준
+    padding: 12.horizontal + 11.2.vertical, // 고정 높이 42px 기준
   );
 
   /// 일반적인 텍스트를 입력할 때 사용하는 입력 필드 위젯.
@@ -292,7 +292,7 @@ abstract class GdsTextField {
           typography: .title2,
           spacing: 8,
           border: .new(bottom: 1), // 아래쪽만
-          padding: .symmetric(horizontal: 12, vertical: 11.6), // 고정 높이 52px 기준
+          padding: 12.horizontal + 11.6.vertical, // 고정 높이 52px 기준
           size: .lg,
           alignment: .end,
         ),
@@ -300,7 +300,7 @@ abstract class GdsTextField {
           typography: .label2,
           spacing: 8,
           border: .new(bottom: 1), // 아래쪽만
-          padding: .symmetric(vertical: 9.8), // 고정 높이 42px 기준
+          padding: 9.8.vertical, // 고정 높이 42px 기준
           size: .md,
         ),
       ),

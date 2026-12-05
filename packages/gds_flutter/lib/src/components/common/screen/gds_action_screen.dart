@@ -36,7 +36,7 @@ abstract class GdsActionScreen extends GdsScreen<GdsActionContent> {
             ),
           ),
           Padding(
-            padding: .only(top: 8, bottom: 24, left: 16, right: 16),
+            padding: 8.top + 24.bottom + 16.horizontal,
             child: Row(
               spacing: 8,
               children: [

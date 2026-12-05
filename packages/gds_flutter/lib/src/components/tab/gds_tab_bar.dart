@@ -91,7 +91,7 @@ class GdsTabBar extends StatelessWidget {
         return GdsGesture(
           onTap: () => controller.animateTo(index),
           child: Padding(
-            padding: .only(top: 12, bottom: 16),
+            padding: 12.top + 16.bottom,
             child: Row(
               mainAxisSize: .min,
               spacing: size.when(lg: 6, md: 6, sm: 4),

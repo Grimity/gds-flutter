@@ -6,7 +6,7 @@ import 'package:flutter/widgets.dart';
 import 'package:gap/gap.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
-/// https://www.figma.com/design/P1ouNc7cOpjW3MDU3wYdvI/Grimity_Design-System?node-id=11481-167250&t=6LD6RMnOg9mBwzNp-4
+/// 사용자 프로필과 정보, 액션 버튼으로 구성된 다양한 목록 항목을 제공합니다.
 abstract class GdsUserItem {
   /// 프로필, 닉네임, 핸들, 텍스트 버튼 목록을 표시하는 위젯.
   static Widget textButton({
@@ -457,7 +457,7 @@ abstract class GdsUserItem {
 
     return Padding(
       key: key,
-      padding: .only(left: isReply ? 32 : 0),
+      padding: (isReply ? 32 : 0).left,
       child: Column(
         mainAxisSize: .min,
         crossAxisAlignment: .stretch,
@@ -503,7 +503,7 @@ abstract class GdsUserItem {
           ),
 
           Padding(
-            padding: .only(left: profileWidth + 8),
+            padding: (profileWidth + 8).left,
             child: Column(
               crossAxisAlignment: .start,
               mainAxisSize: .min,
@@ -573,7 +573,7 @@ abstract class GdsUserItem {
   static Widget commentDeleted({Key? key}) {
     return Padding(
       key: key,
-      padding: .symmetric(vertical: 8),
+      padding: 8.vertical,
       child: Row(
         children: [
           GdsText(

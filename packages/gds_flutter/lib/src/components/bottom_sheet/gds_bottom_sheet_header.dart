@@ -18,27 +18,36 @@ class GdsBottomSheetHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final hasTitle = title != null;
-
     return GdsContainer(
       height: GdsControlSize.xl.value,
-      padding: .symmetric(horizontal: 20),
+      padding: 20.horizontal,
       alignment: .center,
       child: Row(
         spacing: 12,
         children: [
-          if (hasTitle) ...[
+          if (title != null) ...[
             // 좌측에 뒤로가기 아이콘 표시.
-            GdsIcon.chevronLeftTightThick.build(size: 24, color: .iconGrayBold),
+            GdsIcon.chevronLeftTightThick.build(
+              size: 24,
+              color: .iconGrayBold,
+            ),
 
             // 좌측에 헤더 제목 표시.
-            GdsText(title!, color: .textGrayBold, style: .title3),
+            GdsText(
+              title!,
+              color: .textGrayBold,
+              style: .title3,
+            ),
           ],
 
           Expanded(child: SizedBox.shrink()),
 
           // 우측에 닫기 버튼 표시.
-          GdsButton.icon(type: .normal, onTap: onBack, icon: .x),
+          GdsButton.icon(
+            type: .normal,
+            icon: .x,
+            onTap: onBack,
+          ),
         ],
       ),
     );

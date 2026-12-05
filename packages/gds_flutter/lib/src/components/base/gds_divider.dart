@@ -51,6 +51,6 @@ class GdsDivider extends StatelessWidget {
 
   /// 주어진 [children] 사이에 구분선을 삽입한 위젯 목록을 반환합니다.
   List<Widget> separated(List<Widget> children) {
-    return children.expand((element) => [element, GdsDot()]).toList()..removeLast();
+    return children.expand((child) => [child, GdsDot()]).toList()..removeLast();
   }
 }

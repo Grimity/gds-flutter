@@ -33,7 +33,7 @@ class GdsToggle extends StatelessWidget {
         height: _outerSize,
         color: color,
         radius: .full,
-        padding: .all(4),
+        padding: 4.all,
         alignment: value ? .centerRight : .centerLeft, // 상태에 따라 핸들을 양 끝에 배치.
         child: GdsContainer(
           width: _innerSize,

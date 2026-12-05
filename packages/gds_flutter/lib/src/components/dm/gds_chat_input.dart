@@ -31,7 +31,7 @@ class GdsChatInput extends StatelessWidget {
     final hasReply = reply != null;
 
     return GdsContainer(
-      padding: .symmetric(vertical: 8, horizontal: 16),
+      padding: 8.vertical + 16.horizontal,
       border: .new(top: 1, color: .borderGraySubtler),
       color: .surfaceGraySubtlest,
       child: Column(
@@ -43,7 +43,7 @@ class GdsChatInput extends StatelessWidget {
             visible: hasReply,
             axis: .vertical,
             builder: (context) {
-              return Padding(padding: .only(bottom: 8), child: reply);
+              return Padding(padding: 8.bottom, child: reply);
             },
           ),
 

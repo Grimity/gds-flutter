@@ -5,7 +5,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
-/// https://www.figma.com/design/P1ouNc7cOpjW3MDU3wYdvI/Grimity_Design-System?node-id=11367-169703&t=Igia83ug7FwBcS5m-4
+/// 닉네임, 반응 수와 경과 시간 등의 보조 정보를 표시하는 위젯을 제공합니다.
 abstract class GdsUserInfo {
   /// 닉네임, 댓글 개수, 좋아요 개수, 조회수 개수, 경과 시간 표시.
   static Widget normal({

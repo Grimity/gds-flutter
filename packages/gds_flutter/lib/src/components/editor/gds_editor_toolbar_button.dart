@@ -53,7 +53,7 @@ class GdsEditorToolbarButton extends StatelessWidget {
     return GdsGesture(
       onTap: () => onChanged(!selected),
       child: GdsContainer(
-        padding: .all(4),
+        padding: 4.all,
         radius: .xs,
         color: backgroundColor,
         child: icon.build(

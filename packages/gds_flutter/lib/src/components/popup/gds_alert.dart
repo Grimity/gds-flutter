@@ -41,7 +41,7 @@ class GdsAlert extends StatelessWidget {
       minWidth: size.when(xl: 400, md: 320),
       maxWidth: size.when(xl: 400, md: 360),
       radius: .xl,
-      padding: .only(top: 32, bottom: 16, left: 16, right: 16),
+      padding: 32.top + 16.bottom + 16.horizontal,
       border: .all(color: .borderGraySubtler),
       shadow: .level2,
       color: .surfaceBase,

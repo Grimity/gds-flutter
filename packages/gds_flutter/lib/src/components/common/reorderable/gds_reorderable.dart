@@ -170,8 +170,8 @@ class _RenderReorderable extends RenderBox
     );
 
     final EdgeInsets margin = switch (axis) {
-      .vertical => const .symmetric(vertical: 40),
-      .horizontal => const .symmetric(horizontal: 40),
+      .vertical => 40.vertical,
+      .horizontal => 40.horizontal,
     };
 
     autoScroller?.startAutoScrollIfNecessary(margin.inflateRect(rect));

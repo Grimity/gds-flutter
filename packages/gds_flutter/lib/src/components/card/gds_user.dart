@@ -26,9 +26,9 @@ abstract class GdsUser {
       onTap: onTap,
       child: GdsContainer(
         width: 360,
+        padding: 16.all,
         border: .all(color: .borderGraySubtle),
         radius: .md,
-        padding: .all(16),
         child: Column(
           mainAxisSize: .min,
           spacing: 16,
@@ -100,13 +100,16 @@ abstract class GdsUser {
           mainAxisSize: .min,
           children: [
             // 배너 이미지 표시
-            GdsThumbnail(ratio: .banner, provider: banner),
+            GdsThumbnail(
+              ratio: .banner,
+              provider: banner,
+            ),
 
             // 그 외 본문 표시
             Transform.translate(
               offset: .new(0, -16),
               child: Padding(
-                padding: .symmetric(horizontal: 16),
+                padding: 16.horizontal,
                 child: Column(
                   crossAxisAlignment: .start,
                   mainAxisSize: .min,
@@ -127,15 +130,28 @@ abstract class GdsUser {
                             const Gap(8),
 
                             // 사용자 이름 표시
-                            GdsText(nickname, color: .textGrayBold, style: .label1),
+                            GdsText(
+                              nickname,
+                              color: .textGrayBold,
+                              style: .label1,
+                            ),
                             const Gap(2),
 
                             // 팔로워 수 표시
                             Row(
                               spacing: 2,
                               children: [
-                                GdsText('팔로워', color: .textGrayNormal, style: .label6),
-                                GdsText(followerCount.compact, color: .textGrayBold, style: .label5),
+                                GdsText(
+                                  '팔로워',
+                                  color: .textGrayNormal,
+                                  style: .label6,
+                                ),
+
+                                GdsText(
+                                  followerCount.compact,
+                                  color: .textGrayBold,
+                                  style: .label5,
+                                ),
                               ],
                             ),
                           ],
@@ -184,12 +200,15 @@ abstract class GdsUser {
         child: Stack(
           children: [
             // 이미지 표시
-            GdsThumbnail(ratio: .portrait, provider: thumbnail),
+            GdsThumbnail(
+              ratio: .portrait,
+              provider: thumbnail,
+            ),
 
             // 그라디언트 오버레이 표시
             Positioned.fill(
               child: GdsContainer(
-                padding: .all(16),
+                padding: 16.all,
                 gradient: LinearGradient(
                   begin: .topCenter,
                   end: .bottomCenter,

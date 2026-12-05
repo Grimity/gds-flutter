@@ -5,7 +5,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
-/// https://www.figma.com/design/P1ouNc7cOpjW3MDU3wYdvI/Grimity_Design-System?node-id=11138-187896&t=aC4Dz1qXNpQSETGX-4
+/// 크기와 스타일에 따라 라벨을 표시하는 칩 위젯.
 @GdsSupportedSizes([.xl, .md])
 class GdsChip extends StatelessWidget {
   const new({
@@ -25,8 +25,8 @@ class GdsChip extends StatelessWidget {
       radius: .full,
       border: .all(color: variant.borderColor),
       padding: size.when(
-        xl: .symmetric(horizontal: 10, vertical: 4),
-        md: .symmetric(horizontal: 8, vertical: 2),
+        xl: 8.horizontal + 4.vertical,
+        md: 8.horizontal + 2.vertical,
       ),
       color: variant.backgroundColor,
       child: GdsText(

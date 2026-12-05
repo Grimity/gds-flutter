@@ -6,7 +6,7 @@
 
 import 'package:flutter/widgets.dart';
 
-/// https://www.figma.com/design/P1ouNc7cOpjW3MDU3wYdvI/Grimity_Design-System?node-id=9038-188653&m=dev
+/// 디자인 시스템의 색상 팔레트를 구성하는 기본 색상 값을 제공합니다.
 abstract class GdsAtomicColor {
   // Gray
   static const gray10 = Color(0xFFF8F8F8);

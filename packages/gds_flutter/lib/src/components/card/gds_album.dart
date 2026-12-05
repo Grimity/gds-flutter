@@ -40,7 +40,9 @@ class GdsAlbum extends StatelessWidget {
     // 선택 상태에 따른 이미지 테두리.
     final GdsBorder imageBorder = .all(
       width: 2,
-      color: (checked ?? false) ? .borderPrimaryNormal : .borderGraySubtle,
+      color: (checked ?? false)
+          ? .borderPrimaryNormal //
+          : .borderGraySubtle,
     );
 
     /// 랭크 배지 아이콘.

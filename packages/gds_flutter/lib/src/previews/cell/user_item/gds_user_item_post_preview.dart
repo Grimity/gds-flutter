@@ -5,7 +5,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_design_preview/flutter_design_preview.dart';
 import 'package:gds_flutter/gds_flutter.dart';
-import 'package:gds_flutter/previews/preview.dart';
+import 'package:gds_flutter/src/previews/preview.dart';
 
 /// [GdsUserItem.post] preview widget.
 class GdsUserItemPostPreview extends PreviewWidget {

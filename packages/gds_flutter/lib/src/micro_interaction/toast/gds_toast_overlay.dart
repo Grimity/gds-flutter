@@ -62,7 +62,7 @@ class _State extends State<GdsToastOverlay> with TickerProviderStateMixin {
         child: Align(
           alignment: .topCenter,
           child: Padding(
-            padding: .only(top: widget.spacing),
+            padding: widget.spacing.top,
             child: AnimatedBuilder(
               animation: .merge([fadeIn, fadeOut]),
               child: widget.toast,

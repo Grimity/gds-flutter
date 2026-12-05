@@ -19,7 +19,7 @@ enum GdsIconType {
   semantic,
 }
 
-/// https://www.figma.com/design/P1ouNc7cOpjW3MDU3wYdvI/Grimity_Design-System?node-id=9257-209126&m=dev
+/// 디자인 시스템에서 사용하는 아이콘을 나타내는 열거형.
 enum GdsIcon {
   // Normal
   addCircle.semantic('normal/add_circle.svg'),

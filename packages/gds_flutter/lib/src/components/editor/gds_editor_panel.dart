@@ -43,7 +43,7 @@ class GdsEditorPanel extends StatelessWidget {
     return GdsContainer(
       key: ValueKey(status),
       height: 120,
-      padding: .symmetric(horizontal: 20),
+      padding: 20.horizontal,
       alignment: .center,
       child: switch (status) {
         .none => throw StateError(''),

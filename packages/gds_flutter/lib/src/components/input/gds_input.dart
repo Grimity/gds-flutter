@@ -3,7 +3,7 @@
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
 import 'package:flutter/widgets.dart';
-import 'package:gds_flutter/components/input/gds_reply_header.dart';
+import 'package:gds_flutter/src/components/input/gds_reply_header.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
 /// 입력 필드와 제목 및 헬퍼 텍스트를 구성하는 위젯.
@@ -25,7 +25,7 @@ abstract class GdsInput {
         // 제목 텍스트 표시.
         if (title != null) ...[
           Padding(
-            padding: .only(bottom: 8),
+            padding: 8.bottom,
             child: Row(
               mainAxisAlignment: .start,
               spacing: 2,
@@ -68,7 +68,7 @@ abstract class GdsInput {
           axis: .vertical,
           builder: (context) {
             return Padding(
-              padding: .only(top: 8),
+              padding: 8.top,
               child: GdsTransition.slide(
                 value: '$helperText, $helperStatus',
                 child: GdsHelperText(
@@ -104,7 +104,7 @@ abstract class GdsInput {
             axis: .vertical,
             builder: (context) {
               return Padding(
-                padding: .only(top: 8, left: 16, right: 16, bottom: 4),
+                padding: 8.top + 16.horizontal + 4.bottom,
                 child: GdsReplyHeader(text: '[$mentionText]님에게 답장'),
               );
             },
@@ -112,7 +112,7 @@ abstract class GdsInput {
 
           // 입력 필드 및 버튼 표시.
           Padding(
-            padding: .symmetric(vertical: 4, horizontal: 8),
+            padding: 4.vertical + 8.horizontal,
             child: Row(
               spacing: 8,
               children: [

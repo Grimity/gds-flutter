@@ -30,27 +30,30 @@ class GdsProfileEdit extends StatelessWidget {
 
           // 우측 하단에 아이콘 배지 표시
           if (size == .xl) ...[
-            Positioned(
+            const Positioned(
               right: -8,
               bottom: 0,
-              child: buildIconBadge(context),
+              child: _IconBadge(),
             ),
           ],
         ],
       ),
     );
   }
+}
 
-  /// 프로필 편집을 나타내는 아이콘 배지를 표시하는 위젯.
-  Widget buildIconBadge(BuildContext context) {
+/// 프로필 편집을 나타내는 아이콘 배지를 표시하는 위젯.
+class _IconBadge extends StatelessWidget {
+  const new();
+
+  @override
+  Widget build(BuildContext context) {
     return GdsContainer(
       width: 28,
       height: 28,
       color: .surfaceInverse,
       shape: .circle,
-      alignment: Alignment.center,
-
-      // ignore: gds_lints/valid_gds_spacing
+      alignment: .center,
       child: GdsIcon.pen2Fill.build(size: 14, color: .iconInverse),
     );
   }

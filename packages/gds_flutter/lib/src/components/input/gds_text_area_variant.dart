@@ -2,8 +2,8 @@
 // Licensed under the Grimity Source-Available License v1.0.
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
-import 'package:gds_flutter/components/input/gds_input_decoration.dart';
-import 'package:gds_flutter/components/input/gds_input_style.dart';
+import 'package:gds_flutter/src/components/input/gds_input_decoration.dart';
+import 'package:gds_flutter/src/components/input/gds_input_style.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
 /// 텍스트 영역의 크기와 시각적 스타일을 나타내는 열거형.

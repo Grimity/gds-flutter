@@ -3,10 +3,10 @@
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
 import 'package:flutter/widgets.dart';
-import 'package:gds_flutter/components/cell/gds_cell_frame.dart';
 import 'package:gds_flutter/gds_flutter.dart';
+import 'package:gds_flutter/src/components/cell/gds_cell_frame.dart';
 
-/// https://www.figma.com/design/P1ouNc7cOpjW3MDU3wYdvI/Grimity_Design-System?node-id=11198-8131&t=560u07u7OqOdBEGo-4
+/// 아이콘, 라벨과 선택 컨트롤로 구성된 다양한 목록 항목을 제공합니다.
 abstract class GdsListItem {
   /// 목록의 섹션 제목을 표시하는 위젯.
   static Widget section({Key? key, required String label}) {
@@ -27,7 +27,7 @@ abstract class GdsListItem {
         textColor: .textGrayNormal,
         backgroundColor: .surfaceGraySubtlest,
       ),
-      padding: .symmetric(vertical: 6, horizontal: 24),
+      padding: 6.vertical + 24.horizontal,
     );
   }
 
@@ -215,8 +215,8 @@ abstract class GdsListItem {
         textColor: .statusNegative,
       ),
       padding: size.when(
-        lg: .all(16),
-        md: .symmetric(vertical: 8, horizontal: 16),
+        lg: 16.all,
+        md: 8.vertical + 16.horizontal,
       ),
       trailingWidget: GdsIcon.check.build(
         size: 24,
@@ -257,7 +257,7 @@ abstract class GdsListItem {
         border: .all(color: .borderGraySubtler),
       ),
       textAlign: .center,
-      padding: .symmetric(vertical: 12, horizontal: 4),
+      padding: 12.vertical + 4.horizontal,
       radius: .sm,
     );
   }

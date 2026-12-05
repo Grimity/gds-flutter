@@ -3,8 +3,8 @@
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
 import 'package:flutter/widgets.dart';
-import 'package:gds_flutter/components/input/gds_input_count.dart';
-import 'package:gds_flutter/components/input/gds_input_frame.dart';
+import 'package:gds_flutter/src/components/input/gds_input_count.dart';
+import 'package:gds_flutter/src/components/input/gds_input_frame.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
 /// 디자인 시스템에서 사용하는 복수 라인 기반의 입력 필드 위젯.

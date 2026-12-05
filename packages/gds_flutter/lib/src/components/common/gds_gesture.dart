@@ -16,6 +16,7 @@ class GdsGesture extends StatelessWidget {
     this.onLongPress,
     this.cursor = SystemMouseCursors.click,
     this.child,
+    this.enabled = true,
     this.useEffect = true,
   });
 
@@ -23,6 +24,7 @@ class GdsGesture extends StatelessWidget {
   final VoidCallback? onDoubleTap;
   final VoidCallback? onLongPress;
   final MouseCursor cursor;
+  final bool enabled;
   final Widget? child;
 
   /// 터치 효과를 사용할지 여부.
@@ -43,7 +45,7 @@ class GdsGesture extends StatelessWidget {
       return MouseRegion(
         cursor: cursor,
         child: TouchScale(
-          onPress: onTap,
+          onPress: enabled ? onTap : null,
           scale: 1.5,
           curve: const Cubic(0.25, 0.15, 0.2, 1.0),
           child: child!,
@@ -55,9 +57,9 @@ class GdsGesture extends StatelessWidget {
       cursor: onTap == null ? .defer : cursor,
       child: GestureDetector(
         behavior: hitTestBehavior,
-        onTap: onTap,
-        onDoubleTap: onDoubleTap,
-        onLongPress: onLongPress,
+        onTap: enabled ? onTap : null,
+        onDoubleTap: enabled ? onDoubleTap : null,
+        onLongPress: enabled ? onLongPress : null,
         child: child,
       ),
     );

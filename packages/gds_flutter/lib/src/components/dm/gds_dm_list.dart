@@ -31,7 +31,7 @@ class GdsDmList extends StatelessWidget {
     return GdsGesture(
       onTap: onTap,
       child: GdsContainer(
-        padding: .symmetric(vertical: 12),
+        padding: 12.vertical,
         color: active ? .surfaceGraySubtler : null,
         child: Row(
           children: [
@@ -88,7 +88,7 @@ class GdsDmList extends StatelessWidget {
               axis: .horizontal,
               builder: (context) {
                 return Padding(
-                  padding: .only(left: 12),
+                  padding: 12.left,
                   child: GdsPushBadge.number(
                     variant: .solid,
                     value: unreadCount,

@@ -49,7 +49,7 @@ class GdsPopupRoute<T> extends ModalRoute<T> {
     return Material(
       type: .transparency,
       child: GdsContainer(
-        padding: .all(16),
+        padding: 16.all,
         alignment: .center,
         child: FadeTransition(
           opacity: curvedAnimation,

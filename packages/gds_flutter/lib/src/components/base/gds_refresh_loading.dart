@@ -76,7 +76,7 @@ class _State extends State<GdsRefreshLoading> with SingleTickerProviderStateMixi
           final startIndex = colorIndex.floor();
           final endIndex = (startIndex + 1) % _colors.length;
 
-          return Color.lerp(
+          return .lerp(
             _colors[startIndex].of(context),
             _colors[endIndex].of(context),
             colorIndex - startIndex,

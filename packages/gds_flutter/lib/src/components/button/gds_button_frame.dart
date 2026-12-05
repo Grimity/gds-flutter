@@ -63,61 +63,59 @@ class GdsButtonFrame extends StatelessWidget {
     final textColor = style.textColor ?? .transparent;
     final iconColor = style.iconColor ?? .transparent;
 
-    return IgnorePointer(
-      ignoring: !enabled || loading.value,
-      child: GdsGesture(
-        onTap: onTap == null ? null : () => onTap!.run(loading),
-        child: GdsContainer(
-          animation: .fast,
-          padding: decoration.of(type),
-          color: style.backgroundColor,
-          radius: decoration.radius,
-          border: .all(
-            width: 1,
-            color: borderColor,
-          ),
-          width: type == .iconOnly ? decoration.size.value : null,
-          height: decoration.size != .none ? decoration.size.value : null,
-          child: Stack(
-            alignment: .center,
-            children: [
-              Row(
-                mainAxisAlignment: .center,
-                mainAxisSize: mainAxisSize ?? .min,
-                spacing: decoration.spacing,
-                children: [
-                  // 왼쪽 아이콘 표시.
-                  if (leadingIcon != null) ...[
-                    leadingIcon!.build(size: iconSize, color: iconColor),
-                  ],
-
-                  // 텍스트 표시.
-                  if (label != null) ...[
-                    GdsText(
-                      label!,
-                      color: textColor,
-                      style: typography,
-                    ),
-                  ],
-
-                  // 오른쪽 아이콘 표시.
-                  if (trailingIcon != null) ...[
-                    trailingIcon!.build(size: iconSize, color: iconColor),
-                  ],
+    return GdsGesture(
+      enabled: enabled || !loading.value,
+      onTap: onTap == null ? null : () => onTap!.run(loading),
+      child: GdsContainer(
+        animation: .fast,
+        padding: decoration.of(type),
+        color: style.backgroundColor,
+        radius: decoration.radius,
+        border: .all(
+          width: 1,
+          color: borderColor,
+        ),
+        width: type == .iconOnly ? decoration.size.value : null,
+        height: decoration.size != .none ? decoration.size.value : null,
+        child: Stack(
+          alignment: .center,
+          children: [
+            Row(
+              mainAxisAlignment: .center,
+              mainAxisSize: mainAxisSize ?? .min,
+              spacing: decoration.spacing,
+              children: [
+                // 좌측에 아이콘 표시.
+                if (leadingIcon != null) ...[
+                  leadingIcon!.build(size: iconSize, color: iconColor),
                 ],
-              ),
 
-              // 로딩 상태일 때 인디케이터 표시.
-              Positioned.fill(
-                child: Center(
-                  child: GdsTransition.crossFade(
-                    value: loading.value,
-                    child: loading.value ? GdsCircularLoading(size: iconSize) : SizedBox.shrink(),
+                // 중앙에 텍스트 표시.
+                if (label != null) ...[
+                  GdsText(
+                    label!,
+                    color: textColor,
+                    style: typography,
                   ),
+                ],
+
+                // 우측에 아이콘 표시.
+                if (trailingIcon != null) ...[
+                  trailingIcon!.build(size: iconSize, color: iconColor),
+                ],
+              ],
+            ),
+
+            // 로딩 상태일 때 인디케이터 표시.
+            Positioned.fill(
+              child: Center(
+                child: GdsTransition.crossFade(
+                  value: loading.value,
+                  child: loading.value ? GdsCircularLoading(size: iconSize) : SizedBox.shrink(),
                 ),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

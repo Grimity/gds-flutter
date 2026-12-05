@@ -4,8 +4,8 @@
 
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
-import 'package:gds_flutter/components/input/gds_input_decoration.dart';
-import 'package:gds_flutter/components/input/gds_input_style.dart';
+import 'package:gds_flutter/src/components/input/gds_input_decoration.dart';
+import 'package:gds_flutter/src/components/input/gds_input_style.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 import 'package:pervice/pervice.dart';
 
@@ -117,8 +117,8 @@ class GdsInputFrame extends StatelessWidget {
               builder: (context) {
                 return Padding(
                   padding: switch (axis) {
-                    .vertical => .only(bottom: decoration.spacing),
-                    .horizontal => .only(right: decoration.spacing),
+                    .vertical => decoration.spacing.bottom,
+                    .horizontal => decoration.spacing.right,
                   },
                   child: leading,
                 );
@@ -186,8 +186,8 @@ class GdsInputFrame extends StatelessWidget {
               builder: (context) {
                 return Padding(
                   padding: switch (axis) {
-                    .vertical => .only(top: decoration.spacing),
-                    .horizontal => .only(left: decoration.spacing),
+                    .vertical => decoration.spacing.top,
+                    .horizontal => decoration.spacing.left,
                   },
                   child: trailing,
                 );

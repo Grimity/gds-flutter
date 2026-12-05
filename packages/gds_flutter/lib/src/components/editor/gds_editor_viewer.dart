@@ -83,7 +83,7 @@ class GdsEditorViewer extends StatelessWidget {
         if (element.localName == 'img' && url != null) {
           final image = imageBuilder?.call(context, url);
           if (image != null) {
-            return Padding(padding: const .symmetric(vertical: 12), child: image);
+            return Padding(padding: 12.vertical, child: image);
           }
         }
 

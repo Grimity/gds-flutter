@@ -3,7 +3,7 @@
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
 import 'package:flutter/widgets.dart';
-import 'package:gds_flutter/src/reveal_clipper.dart';
+import 'package:gds_flutter/src/utils/reveal_clipper.dart';
 import 'package:transition_switcher/transition_switcher.dart';
 
 /// 화면이 중심에서 원형으로 펼쳐지며 전환되는 스플래시 효과를 적용하는 공통 위젯.

@@ -66,11 +66,7 @@ class GdsModal extends StatelessWidget {
           // 하단에 버튼 표시
           if (hasPrimaryButton || hasSecondaryButton) ...[
             Padding(
-              padding: .only(
-                left: 20,
-                right: 20,
-                bottom: 20,
-              ),
+              padding: 20.horizontal + 20.bottom,
               child: Row(
                 spacing: 8,
                 children: [
@@ -155,7 +151,7 @@ class _Header extends StatelessWidget {
 
     return GdsContainer(
       height: GdsControlSize.xl.value,
-      padding: .symmetric(horizontal: 20),
+      padding: 20.horizontal,
       alignment: .center,
       child: Row(
         children: [

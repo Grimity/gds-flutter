@@ -40,12 +40,7 @@ class GdsBottomSheet extends StatelessWidget {
           shrinkWrap: true,
           slivers: [
             SliverPadding(
-              padding: const .only(
-                top: 8,
-                left: 20,
-                right: 20,
-                bottom: 20,
-              ),
+              padding: 8.top + 20.horizontal + 20.bottom,
               sliver: SliverToBoxAdapter(child: child),
             ),
           ],
@@ -54,7 +49,7 @@ class GdsBottomSheet extends StatelessWidget {
         // 하단 액션 버튼 표시.
         if (hasPrimaryButton || hasSecondaryButton) ...[
           Padding(
-            padding: .only(left: 20, right: 20, bottom: 20),
+            padding: 20.bottom + 20.horizontal,
             child: Row(
               spacing: 8,
               children: [
@@ -62,7 +57,7 @@ class GdsBottomSheet extends StatelessWidget {
                 if (hasSecondaryButton) ...[
                   Expanded(
                     child: GdsButton.text(
-                      key: ValueKey('secondary'),
+                      key: ValueKey(#secondary),
                       type: .outlined,
                       size: .lg,
                       label: secondaryButton!.label,
@@ -78,7 +73,7 @@ class GdsBottomSheet extends StatelessWidget {
                 if (hasPrimaryButton) ...[
                   Expanded(
                     child: GdsButton.text(
-                      key: ValueKey('primary'),
+                      key: ValueKey(#primary),
                       type: .solid,
                       size: .lg,
                       label: primaryButton!.label,
@@ -122,6 +117,10 @@ class GdsBottomSheet extends StatelessWidget {
     );
 
     final child = Builder(builder: builder);
-    return ScrollBottomSheet.open<T>(context, child, config: config);
+    return ScrollBottomSheet.open<T>(
+      context,
+      child,
+      config: config,
+    );
   }
 }

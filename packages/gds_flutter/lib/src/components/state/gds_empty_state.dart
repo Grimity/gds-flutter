@@ -39,7 +39,7 @@ class GdsEmptyState extends StatelessWidget {
     final GdsSize size = this.size ?? sizeByDevice;
 
     return Padding(
-      padding: .symmetric(vertical: 72),
+      padding: 72.vertical,
       child: Column(
         crossAxisAlignment: .center,
         mainAxisSize: .min,

@@ -3,7 +3,7 @@
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
 import 'package:flutter/widgets.dart';
-import 'package:gds_flutter/foundation/foundation.dart';
+import 'package:gds_flutter/src/foundation/foundation.dart';
 import 'package:transition_switcher/transition_switcher.dart';
 
 /// 디자인 시스템에서 전환 애니메이션을 구현하는 위젯.

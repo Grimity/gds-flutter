@@ -135,7 +135,7 @@ abstract class GdsEditorPanelButton {
       child: GdsContainer(
         width: 32,
         height: 32,
-        margin: .all(4),
+        margin: 4.all,
         radius: .xs,
         color: selected ? .surfaceGraySubtler : null,
         child: GdsIcon.fontBg.build(

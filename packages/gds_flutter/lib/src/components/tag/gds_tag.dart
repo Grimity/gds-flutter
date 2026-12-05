@@ -32,8 +32,8 @@ class GdsTag extends StatelessWidget {
       child: GdsContainer(
         radius: .full,
         padding: size.when(
-          md: .only(top: 6, left: 16, right: hasIcon ? 12 : 16, bottom: 6),
-          xs: .only(top: 4, left: 10, right: hasIcon ? 8 : 10, bottom: 4),
+          md: 6.vertical + 16.left + (hasIcon ? 12 : 16).right,
+          xs: 4.vertical + 10.left + (hasIcon ? 8 : 10).right,
         ),
         color: enabled ? .surfaceGraySubtler : .surfaceGraySubtlest,
         child: Row(

@@ -47,7 +47,7 @@ class GdsFilter extends StatelessWidget {
           radius: variant.radius,
           border: style.border,
           color: style.backgroundColor,
-          padding: .only(left: 12, right: 10),
+          padding: 12.left + 10.right,
           child: Row(
             mainAxisSize: .min,
             spacing: 8,

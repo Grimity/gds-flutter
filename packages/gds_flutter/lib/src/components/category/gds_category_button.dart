@@ -26,13 +26,19 @@ class GdsCategoryButton extends StatelessWidget {
     return GdsGesture(
       onTap: onTap,
       child: GdsContainer(
-        height: size.when(lg: 40, md: 32),
+        height: size.when(
+          lg: 40,
+          md: 32,
+        ),
         radius: .full,
         border: selected ? null : .all(color: .borderGraySubtle),
         color: selected ? .surfacePrimaryNormal : null,
-        padding: .symmetric(
-          horizontal: size.when(lg: 16, md: 12),
-        ),
+        padding: size
+            .when(
+              lg: 16,
+              md: 12,
+            )
+            .horizontal,
         alignment: .center,
         child: Row(
           mainAxisSize: .min,

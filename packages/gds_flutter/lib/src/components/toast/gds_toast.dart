@@ -25,9 +25,7 @@ class GdsToast extends StatelessWidget {
       child: BackdropFilter(
         filter: .blur(sigmaX: 4, sigmaY: 4),
         child: GdsContainer(
-          padding: !hasIcon
-              ? .symmetric(vertical: 10, horizontal: 12) //
-              : .all(10).copyWith(right: 12),
+          padding: !hasIcon ? 10.vertical + 12.horizontal : 10.all.copyWith(right: 12),
           opacity: .opacity80,
           radius: .full,
           color: .bgBlack,
