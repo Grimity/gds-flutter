@@ -23,6 +23,7 @@ abstract class GdsUserItem {
       child: Row(
         spacing: 12,
         children: [
+          // 좌측에 프로필과 닉네임 및 핸들 표시
           Expanded(
             child: info(
               nickname: nickname,
@@ -70,6 +71,7 @@ abstract class GdsUserItem {
       child: Row(
         spacing: 12,
         children: [
+          // 좌측에 프로필과 닉네임 및 핸들 표시
           Expanded(
             child: info(
               nickname: nickname,
@@ -118,6 +120,7 @@ abstract class GdsUserItem {
           mainAxisAlignment: .spaceBetween,
           spacing: 12,
           children: [
+            // 좌측에 프로필과 닉네임 및 핸들 표시
             info(
               nickname: nickname,
               profile: profile,
@@ -149,6 +152,7 @@ abstract class GdsUserItem {
       child: Row(
         spacing: 12,
         children: [
+          // 좌측에 프로필과 닉네임 및 핸들 표시
           Expanded(
             child: _ProfileNickName(
               nickname: nickname,
@@ -262,6 +266,7 @@ abstract class GdsUserItem {
           mainAxisSize: hasLink ? .max : .min,
           spacing: hasLink ? 12 : 4,
           children: [
+            // 좌측에 아이콘 표시
             icon.build(
               size: hasLink ? 32 : 20,
               color: switch (icon.type) {
@@ -270,6 +275,8 @@ abstract class GdsUserItem {
                 .semantic => .iconGraySubtle,
               },
             ),
+
+            // 우측에 이름과 링크 주소 표시
             Flexible(
               fit: hasLink ? .tight : .loose,
               child: Column(
@@ -365,12 +372,19 @@ abstract class GdsUserItem {
                         children: [
                           // 게시글 유형 표시
                           if (!showImage) ...[
-                            GdsChip(variant: chipVariant, size: .md, label: type),
+                            GdsChip(
+                              size: .md,
+                              label: type,
+                              variant: chipVariant,
+                            ),
                           ],
 
                           // 이미지 포함 여부를 아이콘으로 표시
                           if (!showImage && hasImage) ...[
-                            GdsIcon.galleryFill.build(size: 16, color: .iconGraySubtle),
+                            GdsIcon.galleryFill.build(
+                              size: 16,
+                              color: .iconGraySubtle,
+                            ),
                           ],
 
                           // 게시글 제목 표시
@@ -387,7 +401,10 @@ abstract class GdsUserItem {
 
                           // 게시글의 댓글 수를 배지로 표시
                           if (hasContent && hasCommentCount) ...[
-                            GdsPushBadge.number(variant: .outline, value: commentCount),
+                            GdsPushBadge.number(
+                              variant: .outline,
+                              value: commentCount,
+                            ),
                           ],
                         ],
                       ),
@@ -629,7 +646,10 @@ class _ProfileNickName extends StatelessWidget {
         mainAxisSize: .min,
         spacing: 8,
         children: [
+          // 프로필 이미지 표시
           GdsProfile(size: .md, image: profile),
+
+          // 닉네임과 부가 정보 표시
           Column(
             crossAxisAlignment: .start,
             mainAxisSize: .min,

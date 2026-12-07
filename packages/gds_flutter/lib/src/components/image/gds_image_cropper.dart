@@ -6,7 +6,7 @@ import 'package:custom_image_crop/custom_image_crop.dart';
 import 'package:flutter/widgets.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
-/// 이미지를 확대 및 축소하고 이동하여 지정한 모양과 비율로 자를 수 있는 위젯.
+/// 이미지를 확대 및 축소하고 이동하여 지정한 모양과 비율로 자르는 위젯.
 class GdsImageCropper extends StatelessWidget {
   const new({
     super.key,

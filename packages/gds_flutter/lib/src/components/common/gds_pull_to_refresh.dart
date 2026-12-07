@@ -20,16 +20,19 @@ class GdsPullToRefresh extends StatelessWidget {
   final bool enabled;
   final Widget child;
 
+  /// 인디케이터의 전경 색상.
+  static const foregroundColor = GdsColor.graphicBold;
+
+  /// 인디케이터의 배경 색상.
+  static const backgroundColor = GdsColor.surfaceGraySubtler;
+
   @override
   Widget build(BuildContext context) {
     return Theme(
       data: Theme.of(context).copyWith(
         progressIndicatorTheme: .new(
-          // 전경 색상.
-          color: GdsColor.graphicBold.of(context),
-
-          // 배경 색상.
-          refreshBackgroundColor: GdsColor.surfaceGraySubtler.of(context),
+          color: foregroundColor.of(context),
+          refreshBackgroundColor: backgroundColor.of(context),
         ),
       ),
       child: PullToRefresh(

@@ -45,7 +45,11 @@ class GdsChatReply extends StatelessWidget {
           mainAxisSize: .min,
           spacing: 4,
           children: [
-            GdsIcon.forward2.build(size: 18, color: .iconGraySubtle),
+            GdsIcon.forward2.build(
+              size: 18,
+              color: .iconGraySubtle,
+            ),
+
             Flexible(
               child: GdsContainer(
                 padding: 4.vertical + 10.horizontal,

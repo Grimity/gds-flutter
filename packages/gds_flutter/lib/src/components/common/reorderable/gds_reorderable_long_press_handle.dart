@@ -20,34 +20,41 @@ class GdsReorderableLongPressHandle extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
-      onLongPressStart: (details) {
-        final notification = GdsReorderableStartNotification(
-          index: index,
-          globalPosition: details.globalPosition,
-        );
-
-        notification.notify(context);
-        HapticFeedback.lightImpact();
-      },
-      onLongPressMoveUpdate: (details) {
-        final notification = GdsReorderableUpdateNotification(
-          globalPosition: details.globalPosition,
-        );
-
-        notification.notify(context);
-      },
-      onLongPressEnd: (details) {
-        GdsReorderableEndNotification(canceled: false).notify(context);
-      },
-      onLongPressCancel: () {
-        final notification = GdsReorderableEndNotification(canceled: true);
-
-        // 해당 항목을 드래그하고 있을 경우에만.
-        if (notification.renderObject(context).dragIndex == index) {
-          notification.notify(context);
-        }
-      },
+      onLongPressStart: (details) => onLongPressStart(context, details),
+      onLongPressMoveUpdate: (details) => onLongPressMoveUpdate(context, details),
+      onLongPressEnd: (details) => onLongPressEnd(context, false),
+      onLongPressCancel: () => onLongPressEnd(context, true),
       child: child,
     );
+  }
+
+  /// 항목의 드래그 시작을 알립니다.
+  void onLongPressStart(BuildContext context, LongPressStartDetails details) {
+    final notification = GdsReorderableStartNotification(
+      index: index,
+      globalPosition: details.globalPosition,
+    );
+
+    notification.notify(context);
+    HapticFeedback.lightImpact();
+  }
+
+  /// 드래그 중인 포인터의 위치 변경을 알립니다.
+  void onLongPressMoveUpdate(BuildContext context, LongPressMoveUpdateDetails details) {
+    final notification = GdsReorderableUpdateNotification(
+      globalPosition: details.globalPosition,
+    );
+
+    notification.notify(context);
+  }
+
+  /// 해당 항목의 드래그 종료 혹은 취소를 알립니다.
+  void onLongPressEnd(BuildContext context, bool canceled) {
+    final notification = GdsReorderableEndNotification(canceled: canceled);
+
+    // 해당 항목을 드래그하고 있을 경우에만.
+    if (notification.renderObject(context).dragIndex == index) {
+      notification.notify(context);
+    }
   }
 }

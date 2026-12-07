@@ -16,7 +16,7 @@ final class PreferGdsRadioRule extends PreferGdsWidgetRule {
 
   @override
   WidgetReplacement get replacement => const WidgetReplacement(
-    sources: [WidgetTypeReference(name: 'Radio', packageName: 'flutter')],
+    sources: [WidgetTypeReference(name: 'Radio', packageName: 'material_ui')],
     target: WidgetTypeReference(name: 'GdsRadio', packageName: 'gds_flutter'),
   );
 }

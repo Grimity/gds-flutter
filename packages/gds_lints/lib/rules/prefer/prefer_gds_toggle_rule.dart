@@ -16,7 +16,7 @@ final class PreferGdsToggleRule extends PreferGdsWidgetRule {
 
   @override
   WidgetReplacement get replacement => const WidgetReplacement(
-    sources: [WidgetTypeReference(name: 'Switch', packageName: 'flutter')],
+    sources: [WidgetTypeReference(name: 'Switch', packageName: 'material_ui')],
     target: WidgetTypeReference(name: 'GdsToggle', packageName: 'gds_flutter'),
   );
 }

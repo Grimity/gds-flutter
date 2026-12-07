@@ -2,11 +2,12 @@
 // Licensed under the Grimity Source-Available License v1.0.
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
-import 'dart:async';
-
 import 'package:flutter/widgets.dart';
 import 'package:flutter_widget_from_html_core/flutter_widget_from_html_core.dart';
 import 'package:gds_flutter/gds_flutter.dart';
+
+/// 링크를 선택했을 때 호출되는 콜백.
+typedef LinkTapCallback = void Function(String url);
 
 /// HTML 본문을 GDS 스타일로 표시하는 읽기 전용 에디터 위젯.
 class GdsEditorViewer extends StatelessWidget {
@@ -19,7 +20,7 @@ class GdsEditorViewer extends StatelessWidget {
 
   final String html;
   final ImageBuilder? imageBuilder;
-  final FutureOr<void> Function(String url)? onLinkTap;
+  final LinkTapCallback? onLinkTap;
 
   @override
   Widget build(BuildContext context) {
@@ -82,15 +83,19 @@ class GdsEditorViewer extends StatelessWidget {
         // 이미지 태그에 URL이 있으면 지정한 빌더로 표시.
         if (element.localName == 'img' && url != null) {
           final image = imageBuilder?.call(context, url);
+
           if (image != null) {
-            return Padding(padding: 12.vertical, child: image);
+            return Padding(
+              padding: 12.vertical,
+              child: image,
+            );
           }
         }
 
         return null;
       },
-      onTapUrl: (url) async {
-        await onLinkTap?.call(url);
+      onTapUrl: (url) {
+        onLinkTap?.call(url);
         return true;
       },
     );

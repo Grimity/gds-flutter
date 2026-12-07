@@ -14,6 +14,7 @@ class GdsOverlay extends StatefulWidget {
 
   final Widget child;
 
+  /// 현재 등록된 오버레이 상태 목록.
   static final _states = <_State>{};
 
   /// 현재 라우트의 마지막 등록 오버레이를 반환하며, 없으면 앱 내비게이터의 오버레이를 사용합니다.

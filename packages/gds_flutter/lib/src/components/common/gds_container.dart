@@ -89,6 +89,7 @@ class GdsContainer extends StatelessWidget {
         gradient: gradient,
         boxShadow: shadow != null ? [shadow!.outer] : null,
       ),
+
       // 테두리는 레이아웃에 영향을 주지 않도록 자식 앞에 표시.
       // 테두리가 없어도 장식 구조를 유지하여 자식 상태 초기화를 방지.
       foregroundDecoration: decoration.copyWith(border: border?.of(context)),

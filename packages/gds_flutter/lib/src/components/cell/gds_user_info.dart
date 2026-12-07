@@ -78,11 +78,19 @@ abstract class GdsUserInfo {
           spacing: 4,
           children: [
             // 닉네임 표시.
-            GdsText(nickname, color: .textGrayBold, style: .label5),
+            GdsText(
+              nickname,
+              color: .textGrayBold,
+              style: .label5,
+            ),
 
             // 칩 표시.
             if (isWriter) ...[
-              GdsChip(label: '작성자', size: .md, variant: .primary),
+              GdsChip(
+                label: '작성자',
+                size: .md,
+                variant: .primary,
+              ),
             ],
           ],
         ),
@@ -117,8 +125,18 @@ abstract class GdsUserInfo {
             mainAxisSize: .min,
             spacing: 2,
             children: [
-              GdsText('팔로워', color: .textGrayNormal, style: .label6),
-              GdsText(followerCount.compact, color: .textGrayBold, style: .label5),
+              GdsText(
+                '팔로워',
+                color: .textGrayNormal,
+                style: .label6,
+              ),
+
+              // 팔로워 개수 표시.
+              GdsText(
+                followerCount.compact,
+                color: .textGrayBold,
+                style: .label5,
+              ),
             ],
           ),
         ),
@@ -130,8 +148,18 @@ abstract class GdsUserInfo {
             mainAxisSize: .min,
             spacing: 2,
             children: [
-              GdsText('팔로잉', color: .textGrayNormal, style: .label6),
-              GdsText(followingCount.compact, color: .textGrayBold, style: .label5),
+              GdsText(
+                '팔로잉',
+                color: .textGrayNormal,
+                style: .label6,
+              ),
+
+              // 팔로잉 개수 표시.
+              GdsText(
+                followingCount.compact,
+                color: .textGrayBold,
+                style: .label5,
+              ),
             ],
           ),
         ),
@@ -150,8 +178,19 @@ abstract class GdsUserInfo {
       mainAxisSize: .min,
       spacing: 4,
       children: GdsDot.separated([
-        GdsText(nickname, color: .textGraySubtle, style: .label6),
-        GdsText(priceCount.comma, color: .textGraySubtle, style: .label6),
+        // 닉네임 표시.
+        GdsText(
+          nickname,
+          color: .textGraySubtle,
+          style: .label6,
+        ),
+
+        // 가격 표시.
+        GdsText(
+          priceCount.comma,
+          color: .textGraySubtle,
+          style: .label6,
+        ),
       ]),
     );
   }
@@ -167,8 +206,15 @@ abstract class GdsUserInfo {
       mainAxisSize: .min,
       spacing: 2,
       children: [
+        // 아이콘 표시.
         icon.build(size: 16, color: .iconGraySubtle),
-        GdsText(label, color: .textGraySubtle, style: .label6),
+
+        // 라벨 표시.
+        GdsText(
+          label,
+          color: .textGraySubtle,
+          style: .label6,
+        ),
       ],
     );
   }

@@ -17,8 +17,8 @@ final class PreferGdsTextFieldRule extends PreferGdsWidgetRule {
   @override
   WidgetReplacement get replacement => const WidgetReplacement(
     sources: [
-      WidgetTypeReference(name: 'TextField', packageName: 'flutter'),
-      WidgetTypeReference(name: 'TextFormField', packageName: 'flutter'),
+      WidgetTypeReference(name: 'TextField', packageName: 'material_ui'),
+      WidgetTypeReference(name: 'TextFormField', packageName: 'material_ui'),
     ],
     target: WidgetTypeReference(name: 'GdsTextField', packageName: 'gds_flutter'),
   );

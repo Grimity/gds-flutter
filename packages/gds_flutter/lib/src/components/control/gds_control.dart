@@ -5,7 +5,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
-/// 선택형 컨트롤에서 공통으로 사용하는 스타일을 정의하는 인터페이스.
+/// 디자인 시스템의 컨트롤 위젯 관련 유틸리티를 제공합니다.
 abstract class GdsControl {
   /// 선택 및 활성화 상태에 맞는 아이콘 색상을 반환합니다.
   static GdsColor colorOf(bool value, bool enabled) {

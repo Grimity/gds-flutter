@@ -2,6 +2,8 @@
 // Licensed under the Grimity Source-Available License v1.0.
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
+// ignore_for_file: gds_lints/prefer_widget_factory_key
+
 import 'package:flutter/widgets.dart';
 import 'package:gds_flutter/src/utils/reveal_clipper.dart';
 import 'package:transition_switcher/transition_switcher.dart';
@@ -19,17 +21,24 @@ class GdsSplash<T> extends StatelessWidget {
   Widget build(BuildContext context) {
     return TransitionSwitcher(
       switchInDuration: const .new(milliseconds: 500),
-      transitionBuilder: (child, primaryAnimation, secondaryAnimation) {
-        return ClipPath(
-          clipper: RevealClipper(
-            animation: primaryAnimation.drive(
-              CurveTween(curve: Curves.ease),
-            ),
-          ),
-          child: child,
-        );
-      },
+      transitionBuilder: transitionBuilder,
       child: builder(context),
+    );
+  }
+
+  /// 스플레시 전환 애니메이션을 정의하는 빌더.
+  static Widget transitionBuilder(
+    Widget child,
+    Animation<double> primaryAnimation,
+    Animation<double> secondaryAnimation,
+  ) {
+    return ClipPath(
+      clipper: RevealClipper(
+        animation: primaryAnimation.drive(
+          CurveTween(curve: Curves.ease),
+        ),
+      ),
+      child: child,
     );
   }
 }

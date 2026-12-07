@@ -22,8 +22,6 @@ class GdsInputDecoration {
   final GdsBorder? border;
   final GdsRadius? radius;
   final EdgeInsets padding;
-
-  /// 입력 필드에 적용하는 고정 크기.
   final GdsControlSize size;
   final CrossAxisAlignment alignment;
 

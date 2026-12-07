@@ -85,6 +85,8 @@ class GdsEditorControls extends StatelessWidget {
 
         // 현재 열린 패널과 선택 영역에 적용된 서식 조회.
         final status = context.stateOf(() => GdsEditorStatus.none);
+
+        // 선택 영역의 서식 속성 목록.
         final attributes = controller.getSelectionStyle().attributes;
 
         /// 서식의 선택 여부와 토글 동작을 툴바 항목으로 구성합니다.

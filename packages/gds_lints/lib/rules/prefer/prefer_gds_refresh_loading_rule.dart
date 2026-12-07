@@ -16,7 +16,7 @@ final class PreferGdsRefreshLoadingRule extends PreferGdsWidgetRule {
 
   @override
   WidgetReplacement get replacement => const WidgetReplacement(
-    sources: [WidgetTypeReference(name: 'CupertinoActivityIndicator', packageName: 'flutter')],
+    sources: [WidgetTypeReference(name: 'CupertinoActivityIndicator', packageName: 'cupertino_ui')],
     target: WidgetTypeReference(name: 'GdsRefreshLoading', packageName: 'gds_flutter'),
   );
 }

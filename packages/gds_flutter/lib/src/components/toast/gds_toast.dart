@@ -35,11 +35,18 @@ class GdsToast extends StatelessWidget {
             children: [
               // 아이콘 표시
               if (hasIcon) ...[
-                status.icon!.build(size: 16, color: status.color),
+                status.icon!.build(
+                  size: 16,
+                  color: status.color,
+                ),
               ],
 
               // 메세지 표시
-              GdsText(message, color: .textWhite, style: .label5),
+              GdsText(
+                message,
+                color: .textWhite,
+                style: .label5,
+              ),
             ],
           ),
         ),

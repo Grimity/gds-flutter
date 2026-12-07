@@ -73,14 +73,22 @@ class GdsSidebar extends StatelessWidget {
                 // 닉네임 표시
                 GdsGesture(
                   onTap: onNickname,
-                  child: GdsText(nickname, color: .textGrayBold, style: .label3),
+                  child: GdsText(
+                    nickname,
+                    color: .textGrayBold,
+                    style: .label3,
+                  ),
                 ),
                 const Gap(2),
 
                 // 핸들 표시
                 GdsGesture(
                   onTap: onHandle,
-                  child: GdsText('@$handle', color: .textGraySubtle, style: .label6),
+                  child: GdsText(
+                    '@$handle',
+                    color: .textGraySubtle,
+                    style: .label6,
+                  ),
                 ),
                 const Gap(8),
 
@@ -133,13 +141,21 @@ class GdsSidebar extends StatelessWidget {
                         // 이용약관 버튼 표시
                         GdsGesture(
                           onTap: onTermsOfService,
-                          child: GdsText('이용약관', color: .textGraySubtle, style: .label6),
+                          child: GdsText(
+                            '이용약관',
+                            color: .textGraySubtle,
+                            style: .label6,
+                          ),
                         ),
 
                         // 개인정보처리방침 버튼 표시
                         GdsGesture(
                           onTap: onPrivacyPolicy,
-                          child: GdsText('개인정보처리방침', color: .textGraySubtle, style: .label6),
+                          child: GdsText(
+                            '개인정보처리방침',
+                            color: .textGraySubtle,
+                            style: .label6,
+                          ),
                         ),
                       ]),
                     ),
@@ -147,7 +163,11 @@ class GdsSidebar extends StatelessWidget {
                     // 사업자 정보 버튼 표시
                     GdsGesture(
                       onTap: onBusinessInfo,
-                      child: GdsText('사업자 정보', color: .textGraySubtle, style: .label6),
+                      child: GdsText(
+                        '사업자 정보',
+                        color: .textGraySubtle,
+                        style: .label6,
+                      ),
                     ),
 
                     // 그리미티 저작권 표시

@@ -7,9 +7,18 @@ import 'package:gds_flutter/gds_flutter.dart';
 
 /// 헬퍼 텍스트 표시 상태를 나타내는 열거형.
 enum GdsHelperTextStatus {
-  enabled(color: .textGrayBold, icon: null),
-  error(color: .statusNegative, icon: .x),
-  success(color: .statusPositive, icon: .check);
+  enabled(
+    color: .textGrayBold,
+    icon: null,
+  ),
+  error(
+    color: .statusNegative,
+    icon: .x,
+  ),
+  success(
+    color: .statusPositive,
+    icon: .check,
+  );
 
   const new({
     required this.color,
@@ -38,11 +47,18 @@ class GdsHelperText extends StatelessWidget {
       children: [
         // 아이콘 표시.
         if (status.icon != null) ...[
-          status.icon!.build(size: 16, color: status.color),
+          status.icon!.build(
+            size: 16,
+            color: status.color,
+          ),
         ],
 
         // 텍스트 표시.
-        GdsText(text, color: status.color, style: .caption1),
+        GdsText(
+          text,
+          color: status.color,
+          style: .caption1,
+        ),
       ],
     );
   }

@@ -16,7 +16,7 @@ final class PreferGdsChipRule extends PreferGdsWidgetRule {
 
   @override
   WidgetReplacement get replacement => const WidgetReplacement(
-    sources: [WidgetTypeReference(name: 'Chip', packageName: 'flutter')],
+    sources: [WidgetTypeReference(name: 'Chip', packageName: 'material_ui')],
     target: WidgetTypeReference(name: 'GdsChip', packageName: 'gds_flutter'),
   );
 }

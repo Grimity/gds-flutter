@@ -33,7 +33,9 @@ class GdsApp extends StatelessWidget {
       navigatorKey: navigationKey,
       navigatorObservers: navigatorObservers,
       scrollBehavior: const GdsScrollBehavior(),
-      localizationsDelegates: const [FlutterQuillLocalizations.delegate],
+      localizationsDelegates: const [
+        FlutterQuillLocalizations.delegate,
+      ],
       builder: (context, child) {
         return ServiceScope.withState(
           child: GdsThemeScope(

@@ -80,7 +80,10 @@ class GdsChatBubble extends StatelessWidget {
                           type: .scaleFade,
                           visible: like,
                           builder: (context) {
-                            return iconBadge(icon: .heartFill, color: .statusNotification);
+                            return const _IconBadge(
+                              icon: .heartFill,
+                              color: .statusNotification,
+                            );
                           },
                         ),
                       ),
@@ -97,19 +100,6 @@ class GdsChatBubble extends StatelessWidget {
           GdsIcon.message.build(size: 16, color: .iconGraySubtler),
         ],
       ],
-    );
-  }
-
-  /// 지정한 아이콘과 색상으로 원형 배지를 표시하는 위젯.
-  Widget iconBadge({required GdsIcon icon, required GdsColor color}) {
-    return GdsContainer(
-      width: 20,
-      height: 20,
-      border: .all(color: .borderGraySubtler),
-      shape: .circle,
-      color: .surfaceBase,
-      alignment: .center,
-      child: icon.build(size: 12, color: color),
     );
   }
 
@@ -150,5 +140,29 @@ class GdsChatBubble extends StatelessWidget {
     );
 
     return Navigator.push(context, route);
+  }
+}
+
+/// 지정한 아이콘과 색상으로 원형 배지를 표시하는 위젯.
+class _IconBadge extends StatelessWidget {
+  const new({
+    required this.icon,
+    required this.color,
+  });
+
+  final GdsIcon icon;
+  final GdsColor color;
+
+  @override
+  Widget build(BuildContext context) {
+    return GdsContainer(
+      width: 20,
+      height: 20,
+      border: .all(color: .borderGraySubtler),
+      shape: .circle,
+      color: .surfaceBase,
+      alignment: .center,
+      child: icon.build(size: 12, color: color),
+    );
   }
 }

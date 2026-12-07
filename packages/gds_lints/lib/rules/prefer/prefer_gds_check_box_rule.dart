@@ -16,7 +16,7 @@ final class PreferGdsCheckBoxRule extends PreferGdsWidgetRule {
 
   @override
   WidgetReplacement get replacement => const WidgetReplacement(
-    sources: [WidgetTypeReference(name: 'Checkbox', packageName: 'flutter')],
+    sources: [WidgetTypeReference(name: 'Checkbox', packageName: 'material_ui')],
     target: WidgetTypeReference(name: 'GdsCheckBox', packageName: 'gds_flutter'),
   );
 }

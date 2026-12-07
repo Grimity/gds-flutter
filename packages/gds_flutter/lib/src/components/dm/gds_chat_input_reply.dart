@@ -29,7 +29,11 @@ class GdsChatInputReply extends StatelessWidget {
         Row(
           spacing: 2,
           children: [
-            GdsIcon.forward2.build(size: 16, color: .iconGraySubtle),
+            GdsIcon.forward2.build(
+              size: 16,
+              color: .iconGraySubtle,
+            ),
+
             GdsText(
               isReplyToMe ? '나에게 답장' : '[$nickname]님에게 답장',
               color: .textGraySubtle,

@@ -161,7 +161,7 @@ class GdsEditorToolbar extends StatelessWidget {
     );
   }
 
-  /// 주어진 [buttons]를 가로로 배치한 툴바 버튼 그룹.
+  /// 주어진 버튼들을 가로로 배치하는 툴바 버튼 그룹.
   Widget group(List<GdsEditorToolbarButton> buttons) {
     return Row(
       key: key,

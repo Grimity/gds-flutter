@@ -16,7 +16,7 @@ final class PreferGdsScaffoldRule extends PreferGdsWidgetRule {
 
   @override
   WidgetReplacement get replacement => const WidgetReplacement(
-    sources: [WidgetTypeReference(name: 'Scaffold', packageName: 'flutter')],
+    sources: [WidgetTypeReference(name: 'Scaffold', packageName: 'material_ui')],
     target: WidgetTypeReference(name: 'GdsScaffold', packageName: 'gds_flutter'),
   );
 }

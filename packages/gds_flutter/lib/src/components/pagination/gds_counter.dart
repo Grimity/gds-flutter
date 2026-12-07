@@ -35,9 +35,23 @@ class GdsCounter extends StatelessWidget {
         mainAxisSize: .min,
         spacing: 2,
         children: [
-          GdsText(count.toString(), color: .textWhite, style: typography),
-          GdsText('/', color: .textWhite, style: typography),
-          GdsText(maxCount.toString(), color: .textWhite, style: typography),
+          GdsText(
+            count.toString(),
+            color: .textWhite,
+            style: typography,
+          ),
+
+          GdsText(
+            '/',
+            color: .textWhite,
+            style: typography,
+          ),
+
+          GdsText(
+            maxCount.toString(),
+            color: .textWhite,
+            style: typography,
+          ),
         ],
       ),
     );

@@ -6,7 +6,10 @@ import 'package:flutter/widgets.dart';
 import 'package:gds_flutter/gds_flutter.dart';
 
 /// 입력 필드의 컨트롤러를 통해 위젯을 생성하는 함수.
-typedef GdsInputWidgetBuilder = Widget? Function(BuildContext context, TextEditingController controller);
+typedef GdsInputWidgetBuilder = Widget? Function(
+  BuildContext context,
+  TextEditingController controller,
+);
 
 /// 입력 필드의 상태별 스타일을 정의하는 인터페이스.
 class GdsInputStyle {

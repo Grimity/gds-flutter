@@ -66,11 +66,19 @@ abstract class GdsTopNavigation {
             spacing: 8,
             children: [
               // 좌측에 뒤로가기 버튼 표시
-              GdsButton.icon(type: .normal, icon: .chevronLeftThick, onTap: onBack),
+              GdsButton.icon(
+                type: .normal,
+                icon: .chevronLeftThick,
+                onTap: onBack,
+              ),
 
               // 좌측에 제목 표시
               if (hasTitle) ...[
-                GdsText(title, color: .textGrayBold, style: .subtitle2),
+                GdsText(
+                  title,
+                  color: .textGrayBold,
+                  style: .subtitle2,
+                ),
               ],
             ],
           ),
@@ -110,11 +118,19 @@ abstract class GdsTopNavigation {
             spacing: 8,
             children: [
               // 좌측에 뒤로가기 버튼 표시
-              GdsButton.icon(type: .normal, icon: .chevronLeftThick, onTap: onBack),
+              GdsButton.icon(
+                type: .normal,
+                icon: .chevronLeftThick,
+                onTap: onBack,
+              ),
 
               // 좌측에 제목 표시
               if (hasTitle) ...[
-                GdsText(title, color: .textGrayBold, style: .subtitle2),
+                GdsText(
+                  title,
+                  color: .textGrayBold,
+                  style: .subtitle2,
+                ),
               ],
             ],
           ),
@@ -156,7 +172,11 @@ abstract class GdsTopNavigation {
         spacing: 8,
         children: [
           // 좌측에 뒤로가기 버튼 표시
-          GdsButton.icon(type: .normal, icon: .chevronLeftThick, onTap: onBack),
+          GdsButton.icon(
+            type: .normal,
+            icon: .chevronLeftThick,
+            onTap: onBack,
+          ),
 
           // 우측에 입력 필드 표시
           Expanded(
@@ -194,7 +214,11 @@ abstract class GdsTopNavigation {
         spacing: 8,
         children: [
           // 좌측에 뒤로가기 버튼 표시
-          GdsButton.icon(type: .normal, icon: .chevronLeftThick, onTap: onBack),
+          GdsButton.icon(
+            type: .normal,
+            icon: .chevronLeftThick,
+            onTap: onBack,
+          ),
 
           // 사용자 정보 표시
           GdsGesture(
@@ -210,8 +234,16 @@ abstract class GdsTopNavigation {
           Expanded(child: SizedBox.shrink()),
 
           // 우측에 액션 버튼들 표시
-          GdsButton.icon(type: .normal, onTap: onReport, icon: .sirenRounded),
-          GdsButton.icon(type: .normal, onTap: onExit, icon: .out),
+          GdsButton.icon(
+            type: .normal,
+            onTap: onReport,
+            icon: .sirenRounded,
+          ),
+          GdsButton.icon(
+            type: .normal,
+            onTap: onExit,
+            icon: .out,
+          ),
         ],
       ),
     );
@@ -232,7 +264,9 @@ abstract class GdsTopNavigation {
       builder: (context) {
         final menuOpen = context.stateOf(() => false);
         final isOpen = open ?? menuOpen.value;
-        final icon = isOpen ? GdsIcon.chevronUpThick : GdsIcon.chevronDownThick;
+
+        // 열림 여부에 따라 화살표 아이콘 전환.
+        final GdsIcon icon = isOpen ? .chevronUpThick : .chevronDownThick;
 
         return GdsContainer(
           key: key,
@@ -246,7 +280,11 @@ abstract class GdsTopNavigation {
                   spacing: 8,
                   children: [
                     // 좌측에 뒤로가기 버튼 표시
-                    GdsButton.icon(type: .normal, icon: .chevronLeftThick, onTap: onBack),
+                    GdsButton.icon(
+                      type: .normal,
+                      icon: .chevronLeftThick,
+                      onTap: onBack,
+                    ),
 
                     // 좌측에 상호작용 제목 표시
                     GdsGesture(
@@ -255,7 +293,11 @@ abstract class GdsTopNavigation {
                         mainAxisSize: .min,
                         spacing: 4,
                         children: [
-                          GdsText(title, color: .textGrayBold, style: .subtitle2),
+                          GdsText(
+                            title,
+                            color: .textGrayBold,
+                            style: .subtitle2,
+                          ),
 
                           // 열림 여부에 따라 화살표 아이콘 전환
                           if (onMenu != null) ...[

@@ -22,7 +22,7 @@ abstract class GdsInput {
       key: key,
       mainAxisSize: .min,
       children: [
-        // 제목 텍스트 표시.
+        // 제목 표시.
         if (title != null) ...[
           Padding(
             padding: 8.bottom,
@@ -30,11 +30,20 @@ abstract class GdsInput {
               mainAxisAlignment: .start,
               spacing: 2,
               children: [
-                GdsText(title, color: .textGrayBold, style: .label3),
+                // 제목 텍스트 표시.
+                GdsText(
+                  title,
+                  color: .textGrayBold,
+                  style: .label3,
+                ),
 
                 // 필수 입력이면 옆에 별표 표시.
                 if (required) ...[
-                  GdsText('*', color: .statusRed, style: .label3),
+                  GdsText(
+                    '*',
+                    color: .statusRed,
+                    style: .label3,
+                  ),
                 ],
               ],
             ),
@@ -116,6 +125,7 @@ abstract class GdsInput {
             child: Row(
               spacing: 8,
               children: [
+                // 입력 필드 표시.
                 Expanded(
                   child: GdsTextField.normal(
                     size: .sm,
@@ -128,6 +138,8 @@ abstract class GdsInput {
                     controller: field.controller,
                   ),
                 ),
+
+                // 액션 버튼 표시.
                 GdsButton.text(
                   type: .solid,
                   size: .md,

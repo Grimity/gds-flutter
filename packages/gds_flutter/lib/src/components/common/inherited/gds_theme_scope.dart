@@ -28,7 +28,7 @@ class GdsThemeScope extends InheritedWidget {
 
   /// 현재 컨텍스트에서 가장 가까운 테마를 반환합니다.
   static GdsTheme of(BuildContext context) {
-    final value = context.dependOnInheritedWidgetOfExactType<GdsThemeScope>()?.theme;
+    final value = maybeOf(context);
     if (value == null) {
       throw StateError('현재 컨텍스트에서는 테마를 찾을 수 없습니다.');
     }

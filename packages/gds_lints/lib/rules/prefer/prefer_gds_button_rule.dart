@@ -17,11 +17,11 @@ final class PreferGdsButtonRule extends PreferGdsWidgetRule {
   @override
   WidgetReplacement get replacement => const WidgetReplacement(
     sources: [
-      WidgetTypeReference(name: 'TextButton', packageName: 'flutter'),
-      WidgetTypeReference(name: 'ElevatedButton', packageName: 'flutter'),
-      WidgetTypeReference(name: 'FilledButton', packageName: 'flutter'),
-      WidgetTypeReference(name: 'OutlinedButton', packageName: 'flutter'),
-      WidgetTypeReference(name: 'IconButton', packageName: 'flutter'),
+      WidgetTypeReference(name: 'TextButton', packageName: 'material_ui'),
+      WidgetTypeReference(name: 'ElevatedButton', packageName: 'material_ui'),
+      WidgetTypeReference(name: 'FilledButton', packageName: 'material_ui'),
+      WidgetTypeReference(name: 'OutlinedButton', packageName: 'material_ui'),
+      WidgetTypeReference(name: 'IconButton', packageName: 'material_ui'),
     ],
     target: WidgetTypeReference(name: 'GdsButton', packageName: 'gds_flutter'),
   );

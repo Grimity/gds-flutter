@@ -10,7 +10,7 @@ class GdsDot extends StatelessWidget {
   const new({
     super.key,
     this.size = 2,
-  }) : assert(size > 0, 'size는 음수가 될 수 없습니다.');
+  }) : assert(size > 0, 'size는 0보다 커야 합니다.');
 
   /// 중점(dot)의 가로/세로 크기.
   final double size;

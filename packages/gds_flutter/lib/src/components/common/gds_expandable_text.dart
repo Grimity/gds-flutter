@@ -27,7 +27,10 @@ class GdsExpandableText extends StatelessWidget {
   Widget build(BuildContext context) {
     final key = ValueKey((text, maxLines));
 
+    // 텍스트가 최대 줄 수를 초과하는지 여부.
     final overflow = context.stateOf<bool?>(() => null, key: key, mode: .read);
+
+    // 텍스트가 접혀 있는지 여부.
     final expanded = context.stateOf<bool>(() => false, key: key);
 
     return LayoutBuilder(

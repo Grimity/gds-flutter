@@ -8,7 +8,9 @@ import 'package:gds_flutter/gds_flutter.dart';
 /// 필터의 시각적 스타일과 크기를 나타내는 열거형.
 enum GdsFilterVariant {
   outline(
-    enabled: .new(border: .all(color: .borderGraySubtle)),
+    enabled: .new(
+      border: .all(color: .borderGraySubtle),
+    ),
     disabled: .new(
       border: .all(color: .borderGraySubtler),
       iconColor: .iconGraySubtler,

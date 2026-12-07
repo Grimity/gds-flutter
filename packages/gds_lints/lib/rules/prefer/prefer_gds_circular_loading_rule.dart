@@ -16,7 +16,7 @@ final class PreferGdsCircularLoadingRule extends PreferGdsWidgetRule {
 
   @override
   WidgetReplacement get replacement => const WidgetReplacement(
-    sources: [WidgetTypeReference(name: 'CircularProgressIndicator', packageName: 'flutter')],
+    sources: [WidgetTypeReference(name: 'CircularProgressIndicator', packageName: 'material_ui')],
     target: WidgetTypeReference(name: 'GdsCircularLoading', packageName: 'gds_flutter'),
   );
 }

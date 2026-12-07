@@ -17,8 +17,8 @@ final class PreferGdsDividerRule extends PreferGdsWidgetRule {
   @override
   WidgetReplacement get replacement => const WidgetReplacement(
     sources: [
-      WidgetTypeReference(name: 'Divider', packageName: 'flutter'),
-      WidgetTypeReference(name: 'VerticalDivider', packageName: 'flutter'),
+      WidgetTypeReference(name: 'Divider', packageName: 'material_ui'),
+      WidgetTypeReference(name: 'VerticalDivider', packageName: 'material_ui'),
     ],
     target: WidgetTypeReference(name: 'GdsDivider', packageName: 'gds_flutter'),
   );

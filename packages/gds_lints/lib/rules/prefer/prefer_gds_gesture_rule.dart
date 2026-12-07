@@ -18,7 +18,7 @@ final class PreferGdsGestureRule extends PreferGdsWidgetRule {
   WidgetReplacement get replacement => const WidgetReplacement(
     sources: [
       WidgetTypeReference(name: 'GestureDetector', packageName: 'flutter'),
-      WidgetTypeReference(name: 'InkWell', packageName: 'flutter'),
+      WidgetTypeReference(name: 'InkWell', packageName: 'material_ui'),
     ],
     target: WidgetTypeReference(name: 'GdsGesture', packageName: 'gds_flutter'),
   );

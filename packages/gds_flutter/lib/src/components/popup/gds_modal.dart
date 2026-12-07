@@ -155,13 +155,20 @@ class _Header extends StatelessWidget {
       alignment: .center,
       child: Row(
         children: [
-          // 왼쪽 화살표 표시
-          GdsIcon.chevronLeftTightThick.build(size: 24, color: .iconGrayBold),
+          // 좌측에 화살표 표시
+          GdsIcon.chevronLeftTightThick.build(
+            size: 24,
+            color: .iconGrayBold,
+          ),
           const Gap(12),
 
           // 헤더 제목 표시
           Expanded(
-            child: GdsText(title, color: .textGrayBold, style: .title3),
+            child: GdsText(
+              title,
+              color: .textGrayBold,
+              style: .title3,
+            ),
           ),
 
           // 액션 버튼 표시

@@ -39,8 +39,8 @@ class GdsGesture extends StatelessWidget {
 
     if (useEffect) {
       assert(child != null, 'onTap이 제공된 경우 child는 null이 될 수 없습니다.');
-      assert(onDoubleTap == null, 'onTap과 onDoubleTap은 동시에 사용할 수 없습니다.');
-      assert(onLongPress == null, 'onTap과 onLongPress는 동시에 사용할 수 없습니다.');
+      assert(onDoubleTap == null, 'onDoubleTap은 useEffect가 true인 경우 지원되지 않습니다.');
+      assert(onLongPress == null, 'onLongPress는 useEffect가 true인 경우 지원되지 않습니다.');
 
       return MouseRegion(
         cursor: cursor,

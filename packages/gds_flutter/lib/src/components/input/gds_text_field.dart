@@ -30,7 +30,6 @@ abstract class GdsTextField {
   );
 
   /// 일반적인 텍스트를 입력할 때 사용하는 입력 필드 위젯.
-  /// 한 줄 크기를 유지하며 내용에 따라 [maxLines]까지 높이가 늘어납니다.
   @GdsSupportedSizes([.md, .sm])
   static Widget normal({
     Key? key,
@@ -178,12 +177,16 @@ abstract class GdsTextField {
     final style = GdsInputStyle(
       backgroundColor: .surfaceGraySubtlest,
       borderColor: .borderGraySubtle,
+
+      // 좌측에 돋보기 아이콘을 표시.
       leadingBuilder: (context, controller) {
         return GdsIcon.magnifier.build(
           size: 20,
           color: .iconGrayNormal,
         );
       },
+
+      // 입력한 글자가 있으면 닫기 아이콘을 표시.
       trailingBuilder: (context, controller) {
         if (controller.text.isNotEmpty) {
           return GdsGesture(
@@ -262,8 +265,13 @@ abstract class GdsTextField {
   }) {
     final style = GdsInputStyle(
       borderColor: .borderGraySubtle,
+
+      // 입력한 글자 수와 최대 글자 수 표시.
       trailingBuilder: (context, controller) {
-        return GdsInputCount(count: controller.text.length, maxCount: maxLength);
+        return GdsInputCount(
+          count: controller.text.length,
+          maxCount: maxLength,
+        );
       },
     );
 
