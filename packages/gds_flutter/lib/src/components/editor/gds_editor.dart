@@ -38,7 +38,7 @@ class GdsEditor extends StatelessWidget {
               children: [
                 ?header,
 
-                // 입력 필드 표시
+                // 입력 필드 표시.
                 Expanded(
                   child: GdsEditorField(
                     controller: controller,
@@ -54,7 +54,7 @@ class GdsEditor extends StatelessWidget {
           ),
         ),
 
-        // 편집 도구 표시
+        // 편집 도구 표시.
         GdsEditorControls.fromController(
           controller,
           onAddImage: onAddImage,

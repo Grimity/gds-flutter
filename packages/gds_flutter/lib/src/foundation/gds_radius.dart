@@ -20,10 +20,10 @@ enum GdsRadius {
   /// 논리적 픽셀 단위의 모서리 반경.
   final double value;
 
-  // Radius
+  // Radius.
   Radius get circular => .circular(value);
 
-  // BorderRadius
+  // BorderRadius.
   BorderRadius get geometry => .circular(value);
 }
 

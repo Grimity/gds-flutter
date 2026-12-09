@@ -33,7 +33,7 @@ abstract class GdsUser {
           mainAxisSize: .min,
           spacing: 16,
           children: [
-            // 사용자 정보 표시
+            // 사용자 정보 표시.
             GdsUserItem.follow(
               followerCount: followerCount,
               followingCount: followingCount,
@@ -48,7 +48,7 @@ abstract class GdsUser {
               ],
             ),
 
-            // 썸네일 3개 표시
+            // 썸네일 3개 표시.
             Row(
               spacing: 8,
               children: .generate(3, (index) {
@@ -99,13 +99,13 @@ abstract class GdsUser {
         child: Column(
           mainAxisSize: .min,
           children: [
-            // 배너 이미지 표시
+            // 배너 이미지 표시.
             GdsThumbnail(
               ratio: .banner,
               provider: banner,
             ),
 
-            // 그 외 본문 표시
+            // 그 외 본문 표시.
             Transform.translate(
               offset: .new(0, -16),
               child: Padding(
@@ -115,7 +115,7 @@ abstract class GdsUser {
                   mainAxisSize: .min,
                   spacing: 12,
                   children: [
-                    // 사용자 정보 표시
+                    // 사용자 정보 표시.
                     Row(
                       crossAxisAlignment: .end,
                       mainAxisAlignment: .spaceBetween,
@@ -125,11 +125,11 @@ abstract class GdsUser {
                           crossAxisAlignment: .start,
                           mainAxisSize: .min,
                           children: [
-                            // 프로필 이미지 표시
+                            // 프로필 이미지 표시.
                             GdsProfile(size: .md, image: profile),
                             const Gap(8),
 
-                            // 사용자 이름 표시
+                            // 사용자 이름 표시.
                             GdsText(
                               nickname,
                               color: .textGrayBold,
@@ -137,7 +137,7 @@ abstract class GdsUser {
                             ),
                             const Gap(2),
 
-                            // 팔로워 수 표시
+                            // 팔로워 수 표시.
                             Row(
                               spacing: 2,
                               children: [
@@ -157,7 +157,7 @@ abstract class GdsUser {
                           ],
                         ),
 
-                        // 팔로잉 버튼 표시
+                        // 팔로잉 버튼 표시.
                         GdsButton.text(
                           type: followAction.type,
                           size: .sm,
@@ -168,7 +168,7 @@ abstract class GdsUser {
                       ],
                     ),
 
-                    // 소개글 최대 2줄 표시
+                    // 소개글 최대 2줄 표시.
                     GdsText(
                       introduction,
                       color: .textGrayNormal,
@@ -199,13 +199,13 @@ abstract class GdsUser {
         borderRadius: GdsRadius.md.geometry,
         child: Stack(
           children: [
-            // 이미지 표시
+            // 이미지 표시.
             GdsThumbnail(
               ratio: .portrait,
               provider: thumbnail,
             ),
 
-            // 그라디언트 오버레이 표시
+            // 그라디언트 오버레이 표시.
             Positioned.fill(
               child: GdsContainer(
                 padding: 16.all,

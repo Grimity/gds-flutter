@@ -83,7 +83,7 @@ class _State extends State<GdsMasking> {
         ),
 
         if (axis != null) ...[
-          // 상단 혹은 좌측에서 마스킹 표시
+          // 상단 혹은 좌측에서 마스킹 표시.
           Positioned(
             top: 0,
             left: 0,
@@ -96,7 +96,7 @@ class _State extends State<GdsMasking> {
             ),
           ),
 
-          // 하단 혹은 우측에서 마스킹 표시
+          // 하단 혹은 우측에서 마스킹 표시.
           Positioned(
             top: axis == .vertical ? null : 0,
             left: axis == .vertical ? 0 : null,

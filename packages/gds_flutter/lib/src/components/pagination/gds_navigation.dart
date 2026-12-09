@@ -54,14 +54,14 @@ class GdsNavigation extends StatelessWidget {
       mainAxisSize: .min,
       spacing: 4,
       children: [
-        // 이전 페이지 버튼 표시
+        // 이전 페이지 버튼 표시.
         _IconButton(
           icon: .chevronLeft,
           onTap: index > 0 ? () => onChanged(index - 1) : null,
           active: index > 0,
         ),
 
-        // 페이지 번호 버튼 표시
+        // 페이지 번호 버튼 표시.
         for (int i = startPage; i <= endPage; i++) ...[
           _PageButton(
             label: '${i + 1}',
@@ -70,7 +70,7 @@ class GdsNavigation extends StatelessWidget {
           ),
         ],
 
-        // 다음 페이지 버튼 표시
+        // 다음 페이지 버튼 표시.
         _IconButton(
           icon: .chevronRight,
           onTap: index < pageCount - 1 ? () => onChanged(index + 1) : null,

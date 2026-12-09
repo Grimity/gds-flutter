@@ -29,13 +29,13 @@ class GdsHeart extends StatelessWidget {
         value: (value, black, enabled),
         child: Stack(
           children: [
-            // 배경 아이콘 표시
+            // 배경 아이콘 표시.
             GdsIcon.heartFill.build(
               size: 24,
               color: value ? .statusNotification : .surfaceBase,
             ),
 
-            // 전경 아이콘 표시
+            // 전경 아이콘 표시.
             if (!value) ...[
               GdsIcon.heart.build(
                 size: 24,

@@ -30,7 +30,7 @@ void main() {
         ),
       );
 
-      final steps = 5; // 1초를 5등분 (200ms 간격)
+      final steps = 5; // 1초를 5등분 (200ms 간격).
       final stepDuration = Duration(milliseconds: 1000 ~/ steps);
 
       for (int i = 0; i < steps; i++) {

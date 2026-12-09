@@ -41,7 +41,7 @@ class GdsGroup extends StatelessWidget {
   final VoidCallback? onHandleTap;
   final GdsGroupDragHandleBuilder dragHandleBuilder;
 
-  // GdsInputFrame
+  // GdsInputFrame.
   final String? text;
   final String? initialText;
   final String? placeholder;

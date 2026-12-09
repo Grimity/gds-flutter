@@ -31,7 +31,7 @@ abstract class GdsEditorPanelButton {
           mainAxisAlignment: .center,
           spacing: 8,
           children: [
-            // 제목 표시
+            // 제목 표시.
             GdsContainer(
               height: 32,
               alignment: .center,
@@ -42,7 +42,7 @@ abstract class GdsEditorPanelButton {
               ),
             ),
 
-            // 라벨 표시
+            // 라벨 표시.
             GdsText(
               label,
               style: .label6,
@@ -77,13 +77,13 @@ abstract class GdsEditorPanelButton {
             mainAxisAlignment: .center,
             spacing: 8,
             children: [
-              // 아이콘 표시
+              // 아이콘 표시.
               icon.build(
                 size: 24,
                 color: selected ? .iconPrimaryNormal : .iconGrayNormal,
               ),
 
-              // 라벨 표시
+              // 라벨 표시.
               GdsText(
                 label,
                 style: .label6,

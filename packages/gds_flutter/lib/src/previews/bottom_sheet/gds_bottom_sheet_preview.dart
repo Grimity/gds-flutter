@@ -35,13 +35,13 @@ class GdsBottomSheetPreview extends PreviewWidget {
     final showPrimaryButton = showPrimaryButtonControl.of(context);
     final showSecondaryButton = showSecondaryButtonControl.of(context);
 
-    // 주 버튼
+    // 주 버튼.
     final primaryButton = GdsTextButtonAction(
       label: '제출하기',
       onTap: () => debugPrint('GdsBottomSheet.primaryButton.onTap() called'),
     );
 
-    // 보조 버튼
+    // 보조 버튼.
     final secondaryButton = GdsTextButtonAction(
       label: '취소',
       onTap: () => debugPrint('GdsBottomSheet.secondaryButton.onTap() called'),

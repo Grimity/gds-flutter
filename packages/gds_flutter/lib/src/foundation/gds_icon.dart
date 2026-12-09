@@ -21,7 +21,7 @@ enum GdsIconType {
 
 /// 디자인 시스템에서 사용하는 아이콘을 나타내는 열거형.
 enum GdsIcon {
-  // Normal
+  // Normal.
   addCircle.semantic('normal/add_circle.svg'),
   addCircleFill.semantic('normal/add_circle_fill.svg'),
   addSquare.semantic('normal/add_square.svg'),
@@ -139,7 +139,7 @@ enum GdsIcon {
   x.semantic('normal/x.svg'),
   xThick.semantic('normal/x_thick.svg'),
 
-  // Brand
+  // Brand.
   logoApple.themed('brand/logo_apple.svg'),
   logoEmail.fixed('brand/logo_email.svg'),
   logoFacebookBg.fixed('brand/logo_facebook_bg.svg'),
@@ -159,14 +159,14 @@ enum GdsIcon {
   logoYoutubeBg.fixed('brand/logo_youtube_bg.svg'),
   logoYoutube.fixed('brand/logo_youtube.svg'),
 
-  // Logo
+  // Logo.
   logoFaviconBg.themed('logo/logo_favicon_bg.svg'),
   logoFaviconCircleBg.themed('logo/logo_favicon_circle_bg.svg'),
   logoFaviconInverse.themed('logo/logo_favicon_inverse.svg'),
   logoFavicon.themed('logo/logo_favicon.svg'),
   logo.themed('logo/logo.svg'),
 
-  // Navigation
+  // Navigation.
   board.semantic('navigation/board.svg'),
   following.semantic('navigation/following.svg'),
   home.semantic('navigation/home.svg'),
@@ -176,13 +176,13 @@ enum GdsIcon {
   message.semantic('navigation/message.svg'),
   paint.semantic('navigation/paint.svg'),
 
-  // Graphic
+  // Graphic.
   rank1.fixed('graphic/rank1.svg'),
   rank2.fixed('graphic/rank2.svg'),
   rank3.fixed('graphic/rank3.svg'),
   rank4.fixed('graphic/rank4.svg'),
 
-  // Illust
+  // Illust.
   alarm.themed('illust/alarm.svg'),
   goodMost.fixed('illust/good_most.svg'),
   good.fixed('illust/good.svg'),
@@ -243,7 +243,7 @@ enum GdsIcon {
         // 테마 아이콘의 `@colorName`와 같은 토큰을 실질적인 색상 코드로 치환.
         if (type == .themed) {
           content = content.replaceAllMapped(RegExp(r'@([a-zA-Z]+)'), (match) {
-            final tagName = match.group(1)!; // 예: bgPrimary
+            final tagName = match.group(1)!; // 예: bgPrimary.
             final color = GdsColor.fromName(tagName);
             return color.of(context).toHex();
           });

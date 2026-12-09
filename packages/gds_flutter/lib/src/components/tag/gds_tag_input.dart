@@ -38,7 +38,7 @@ class GdsTagInput extends StatelessWidget {
           typography: .label4,
           spacing: 0,
 
-          // 동적 높이 md 31.6px, xs 27.6px 기준
+          // 동적 높이 md 31.6px, xs 27.6px 기준.
           padding: size.when(md: 6, xs: 4).vertical,
         ),
         status: .enabled,

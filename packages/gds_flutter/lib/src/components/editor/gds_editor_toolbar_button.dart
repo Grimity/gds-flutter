@@ -7,9 +7,9 @@ import 'package:gds_flutter/gds_flutter.dart';
 
 /// 에디터 툴바 버튼의 선택 방식을 나타내는 열거형.
 enum GdsEditorToolbarButtonType {
-  button, // 선택 불가
-  radio, // 단일 선택
-  check, // 복수 선택
+  button, // 선택 불가.
+  radio, // 단일 선택.
+  check, // 복수 선택.
 }
 
 /// 에디터의 서식 및 편집 동작을 수행하는 툴바 버튼 위젯.

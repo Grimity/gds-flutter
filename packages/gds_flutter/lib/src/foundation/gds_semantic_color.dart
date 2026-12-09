@@ -15,14 +15,14 @@ abstract class GdsSemanticColor {
   factory light() = GdsSemanticLightColor;
   factory dark() = GdsSemanticDartColor;
 
-  // Background
+  // Background.
   Color get bgPrimary;
   Color get bgSecondary;
   Color get bgTertiary;
   Color get bgBlack;
   Color get bgOverlayBlack;
 
-  // Surface
+  // Surface.
   Color get surfaceBase;
   Color get surfaceWhite;
   Color get surfaceBlack;
@@ -36,7 +36,7 @@ abstract class GdsSemanticColor {
   Color get surfacePrimarySubtler;
   Color get surfacePrimarySubtlest;
 
-  // Text
+  // Text.
   Color get textWhite;
   Color get textBlack;
   Color get textInverse;
@@ -47,7 +47,7 @@ abstract class GdsSemanticColor {
   Color get textPrimaryNormal;
   Color get textPrimarySubtler;
 
-  // Icon
+  // Icon.
   Color get iconWhite;
   Color get iconBase;
   Color get iconInverse;
@@ -60,7 +60,7 @@ abstract class GdsSemanticColor {
   Color get iconPrimarySubtler;
   Color get iconPrimarySubtlest;
 
-  // Border
+  // Border.
   Color get borderGrayBold;
   Color get borderGrayNormal;
   Color get borderGraySubtle;
@@ -69,7 +69,7 @@ abstract class GdsSemanticColor {
   Color get borderPrimarySubtler;
   Color get borderPrimarySubtlest;
 
-  // Status
+  // Status.
   Color get statusPositive;
   Color get statusInfo;
   Color get statusNegative;
@@ -77,7 +77,7 @@ abstract class GdsSemanticColor {
   Color get statusNotification;
   Color get statusRed;
 
-  // Graphic
+  // Graphic.
   Color get graphicWhite;
   Color get graphicPrimary;
   Color get graphicBold;
@@ -85,7 +85,7 @@ abstract class GdsSemanticColor {
   Color get graphicSubtle;
   Color get graphicSubtler;
 
-  // Layout
+  // Layout.
   Color get refreshLoading1;
   Color get refreshLoading2;
   Color get refreshLoading3;

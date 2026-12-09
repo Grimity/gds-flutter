@@ -60,7 +60,7 @@ class GdsEditorPanel extends StatelessWidget {
     return Row(
       spacing: 8,
       children: [
-        // 그림 업로드
+        // 그림 업로드.
         Expanded(
           child: GdsEditorPanelButton.icon(
             icon: .camera,
@@ -71,7 +71,7 @@ class GdsEditorPanel extends StatelessWidget {
           ),
         ),
 
-        // 링크 추가
+        // 링크 추가.
         Expanded(
           child: GdsEditorPanelButton.icon(
             icon: .link,
@@ -122,14 +122,14 @@ class GdsEditorPanel extends StatelessWidget {
       mainAxisAlignment: .center,
       spacing: 8,
       children: [
-        // 첫 번째 줄 (7칸)
+        // 첫 번째 줄 (7칸).
         Row(
           mainAxisAlignment: .center,
           spacing: 8,
           children: values.slice(0, 7).builder(buildItem),
         ),
 
-        // 두 번째 줄 (7칸)
+        // 두 번째 줄 (7칸).
         Row(
           mainAxisAlignment: .center,
           spacing: 8,
@@ -156,14 +156,14 @@ class GdsEditorPanel extends StatelessWidget {
       mainAxisAlignment: .center,
       spacing: 8,
       children: [
-        // 첫 번째 줄 (7칸)
+        // 첫 번째 줄 (7칸).
         Row(
           mainAxisAlignment: .center,
           spacing: 8,
           children: values.slice(0, 7).builder(buildItem),
         ),
 
-        // 첫 번째 줄 (7칸)
+        // 첫 번째 줄 (7칸).
         Row(
           mainAxisAlignment: .center,
           spacing: 8,

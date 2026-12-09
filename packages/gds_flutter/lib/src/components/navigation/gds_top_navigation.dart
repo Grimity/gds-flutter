@@ -25,10 +25,10 @@ abstract class GdsTopNavigation {
       child: Row(
         mainAxisAlignment: .spaceBetween,
         children: [
-          // 좌측에 타이틀 로고 표시
+          // 좌측에 타이틀 로고 표시.
           GdsIcon.logo.build(size: 28),
 
-          // 우측에 메인 아이콘 표시
+          // 우측에 메인 아이콘 표시.
           _MainIcons(
             onSearch: onSearch,
             onNotification: onNotification,
@@ -65,14 +65,14 @@ abstract class GdsTopNavigation {
             mainAxisSize: .min,
             spacing: 8,
             children: [
-              // 좌측에 뒤로가기 버튼 표시
+              // 좌측에 뒤로가기 버튼 표시.
               GdsButton.icon(
                 type: .normal,
                 icon: .chevronLeftThick,
                 onTap: onBack,
               ),
 
-              // 좌측에 제목 표시
+              // 좌측에 제목 표시.
               if (hasTitle) ...[
                 GdsText(
                   title,
@@ -83,7 +83,7 @@ abstract class GdsTopNavigation {
             ],
           ),
 
-          // 우측에 메인 아이콘 표시
+          // 우측에 메인 아이콘 표시.
           _MainIcons(
             onSearch: onSearch,
             onNotification: onNotification,
@@ -117,14 +117,14 @@ abstract class GdsTopNavigation {
             mainAxisSize: .min,
             spacing: 8,
             children: [
-              // 좌측에 뒤로가기 버튼 표시
+              // 좌측에 뒤로가기 버튼 표시.
               GdsButton.icon(
                 type: .normal,
                 icon: .chevronLeftThick,
                 onTap: onBack,
               ),
 
-              // 좌측에 제목 표시
+              // 좌측에 제목 표시.
               if (hasTitle) ...[
                 GdsText(
                   title,
@@ -135,7 +135,7 @@ abstract class GdsTopNavigation {
             ],
           ),
 
-          // 우측에 아이콘 목록 표시
+          // 우측에 아이콘 목록 표시.
           Row(
             mainAxisSize: .min,
             spacing: 16,
@@ -171,14 +171,14 @@ abstract class GdsTopNavigation {
       child: Row(
         spacing: 8,
         children: [
-          // 좌측에 뒤로가기 버튼 표시
+          // 좌측에 뒤로가기 버튼 표시.
           GdsButton.icon(
             type: .normal,
             icon: .chevronLeftThick,
             onTap: onBack,
           ),
 
-          // 우측에 입력 필드 표시
+          // 우측에 입력 필드 표시.
           Expanded(
             child: GdsTextField.search(
               size: .md,
@@ -213,14 +213,14 @@ abstract class GdsTopNavigation {
       child: Row(
         spacing: 8,
         children: [
-          // 좌측에 뒤로가기 버튼 표시
+          // 좌측에 뒤로가기 버튼 표시.
           GdsButton.icon(
             type: .normal,
             icon: .chevronLeftThick,
             onTap: onBack,
           ),
 
-          // 사용자 정보 표시
+          // 사용자 정보 표시.
           GdsGesture(
             onTap: onUser,
             child: GdsUserItem.info(
@@ -230,10 +230,10 @@ abstract class GdsTopNavigation {
             ),
           ),
 
-          // 그 외 우측으로 밀기
+          // 그 외 우측으로 밀기.
           Expanded(child: SizedBox.shrink()),
 
-          // 우측에 액션 버튼들 표시
+          // 우측에 액션 버튼들 표시.
           GdsButton.icon(
             type: .normal,
             onTap: onReport,
@@ -279,14 +279,14 @@ abstract class GdsTopNavigation {
                 child: Row(
                   spacing: 8,
                   children: [
-                    // 좌측에 뒤로가기 버튼 표시
+                    // 좌측에 뒤로가기 버튼 표시.
                     GdsButton.icon(
                       type: .normal,
                       icon: .chevronLeftThick,
                       onTap: onBack,
                     ),
 
-                    // 좌측에 상호작용 제목 표시
+                    // 좌측에 상호작용 제목 표시.
                     GdsGesture(
                       onTap: onMenu == null ? null : () => menuOpen.run(onMenu),
                       child: Row(
@@ -299,7 +299,7 @@ abstract class GdsTopNavigation {
                             style: .subtitle2,
                           ),
 
-                          // 열림 여부에 따라 화살표 아이콘 전환
+                          // 열림 여부에 따라 화살표 아이콘 전환.
                           if (onMenu != null) ...[
                             GdsTransition.fadeThrough(
                               value: isOpen,
@@ -313,7 +313,7 @@ abstract class GdsTopNavigation {
                 ),
               ),
 
-              // 우측에 액션 버튼 표시
+              // 우측에 액션 버튼 표시.
               GdsButton.text(
                 type: .borderless,
                 variant: .primary,
@@ -344,7 +344,7 @@ abstract class GdsTopNavigation {
       child: Row(
         mainAxisAlignment: .spaceBetween,
         children: [
-          // 좌측에 뒤로가기 버튼 표시
+          // 좌측에 뒤로가기 버튼 표시.
           GdsButton.icon(
             type: .normal,
             icon: .chevronLeftThick,
@@ -352,7 +352,7 @@ abstract class GdsTopNavigation {
             onTap: onBack,
           ),
 
-          // 우측에 다운로드 버튼 표시
+          // 우측에 다운로드 버튼 표시.
           if (canDownload) ...[
             GdsButton.icon(
               type: .normal,
@@ -390,14 +390,14 @@ class _MainIcons extends StatelessWidget {
       mainAxisSize: .min,
       spacing: 16,
       children: [
-        // 돋보기 아이콘 표시
+        // 돋보기 아이콘 표시.
         GdsButton.icon(
           type: .normal,
           icon: .magnifier,
           onTap: onSearch,
         ),
 
-        // 알림 아이콘 표시
+        // 알림 아이콘 표시.
         GdsPushBadge.dot(
           visible: hasNotification,
           position: .topRight,
@@ -409,7 +409,7 @@ class _MainIcons extends StatelessWidget {
           ),
         ),
 
-        // 프로필 이미지 표시
+        // 프로필 이미지 표시.
         GdsGesture(
           onTap: onProfile,
           child: GdsProfile(size: .xs, image: profile),

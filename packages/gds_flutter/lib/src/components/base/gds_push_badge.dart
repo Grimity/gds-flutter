@@ -47,7 +47,7 @@ abstract class GdsPushBadge {
       children: [
         child,
 
-        // 점 표시
+        // 점 표시.
         Positioned.fill(
           child: Align(
             alignment: position.alignment,

@@ -40,7 +40,7 @@ abstract class GdsActionScreen extends GdsScreen<GdsActionContent> {
             child: Row(
               spacing: 8,
               children: [
-                // 보조 버튼 표시
+                // 보조 버튼 표시.
                 if (content.secondaryButton case final action?) ...[
                   Expanded(
                     child: GdsButton.text(
@@ -55,7 +55,7 @@ abstract class GdsActionScreen extends GdsScreen<GdsActionContent> {
                   ),
                 ],
 
-                // 주 버튼 표시
+                // 주 버튼 표시.
                 if (content.primaryButton case final action?) ...[
                   Expanded(
                     child: GdsButton.text(

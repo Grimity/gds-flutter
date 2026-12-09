@@ -31,7 +31,7 @@ class GdsSidebarTab extends StatelessWidget {
           mainAxisSize: .min,
           spacing: 8,
           children: [
-            // 아이콘 표시
+            // 아이콘 표시.
             GdsPushBadge.dot(
               position: .bottomRight,
               visible: showDot,
@@ -42,7 +42,7 @@ class GdsSidebarTab extends StatelessWidget {
               ),
             ),
 
-            // 라벨 표시
+            // 라벨 표시.
             GdsText(
               label,
               style: .label1,

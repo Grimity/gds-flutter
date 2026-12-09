@@ -58,7 +58,7 @@ class _State extends State<GdsTagSelect> {
         runSpacing: 6,
         spacing: 6,
         children: [
-          // 기존 태그 목록 표시
+          // 기존 태그 목록 표시.
           ...widget.tags.builder((tag) {
             return GdsTag(
               size: widget.size,
@@ -68,7 +68,7 @@ class _State extends State<GdsTagSelect> {
             );
           }),
 
-          // 새 태그 입력란 표시
+          // 새 태그 입력란 표시.
           GdsTagInput(
             size: widget.size,
             onSubmit: onSubmit,

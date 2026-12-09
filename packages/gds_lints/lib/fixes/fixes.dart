@@ -3,3 +3,4 @@
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
 export 'add_license_header.dart';
+export 'add_comment_period.dart';

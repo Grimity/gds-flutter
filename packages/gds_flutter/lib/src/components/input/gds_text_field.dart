@@ -18,7 +18,7 @@ abstract class GdsTextField {
     spacing: 8,
     border: .all(),
     radius: .sm,
-    padding: 16.horizontal + 14.8.vertical, // 고정 높이 52px 기준
+    padding: 16.horizontal + 14.8.vertical, // 고정 높이 52px 기준.
   );
 
   static final _smDecoration = GdsInputDecoration(
@@ -26,7 +26,7 @@ abstract class GdsTextField {
     spacing: 8,
     border: .all(),
     radius: .sm,
-    padding: 12.horizontal + 11.2.vertical, // 고정 높이 42px 기준
+    padding: 12.horizontal + 11.2.vertical, // 고정 높이 42px 기준.
   );
 
   /// 일반적인 텍스트를 입력할 때 사용하는 입력 필드 위젯.
@@ -67,12 +67,12 @@ abstract class GdsTextField {
 
     final style = GdsInputStyle(
       leadingBuilder: (context, controller) {
-        // 좌측 아이콘 표시
+        // 좌측 아이콘 표시.
         if (leadingIcon != null) {
           return buildIcon(leadingIcon);
         }
 
-        // 멘션 텍스트 표시
+        // 멘션 텍스트 표시.
         if (mentionText != null) {
           return GdsTransition.slide(
             alignment: .centerLeft,
@@ -88,12 +88,12 @@ abstract class GdsTextField {
         return null;
       },
       trailingBuilder: (context, controller) {
-        // 우측 아이콘 표시
+        // 우측 아이콘 표시.
         if (trailingIcon != null) {
           return buildIcon(trailingIcon);
         }
 
-        // 글자 수 카운터 표시
+        // 글자 수 카운터 표시.
         if (maxLength != null) {
           return GdsInputCount(count: controller.text.length, maxCount: maxLength);
         }
@@ -220,7 +220,7 @@ abstract class GdsTextField {
         md: _mdDecoration.copyWith(
           size: .ml,
 
-          // 고정 높이 48px 기준
+          // 고정 높이 48px 기준.
           padding: 16.horizontal + 12.8.vertical,
         ),
         sm: _smDecoration.copyWith(size: .md),
@@ -299,16 +299,16 @@ abstract class GdsTextField {
         md: .new(
           typography: .title2,
           spacing: 8,
-          border: .new(bottom: 1), // 아래쪽만
-          padding: 12.horizontal + 11.6.vertical, // 고정 높이 52px 기준
+          border: .new(bottom: 1), // 아래쪽만.
+          padding: 12.horizontal + 11.6.vertical, // 고정 높이 52px 기준.
           size: .lg,
           alignment: .end,
         ),
         sm: .new(
           typography: .label2,
           spacing: 8,
-          border: .new(bottom: 1), // 아래쪽만
-          padding: 9.8.vertical, // 고정 높이 42px 기준
+          border: .new(bottom: 1), // 아래쪽만.
+          padding: 9.8.vertical, // 고정 높이 42px 기준.
           size: .md,
         ),
       ),

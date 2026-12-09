@@ -44,7 +44,7 @@ class GdsCategoryButton extends StatelessWidget {
           mainAxisSize: .min,
           spacing: 4,
           children: [
-            // 라벨 표시
+            // 라벨 표시.
             GdsText(
               item.label,
               color: selected ? .textWhite : .textGrayBold,
@@ -54,7 +54,7 @@ class GdsCategoryButton extends StatelessWidget {
               ),
             ),
 
-            // 숫자 표시
+            // 숫자 표시.
             if (item.count != null) ...[
               GdsText(
                 item.count.toString(),

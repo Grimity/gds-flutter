@@ -7,7 +7,7 @@ import 'package:gds_flutter/gds_flutter.dart';
 
 /// 디자인 시스템에서 제공하는 [Color]에 대한 유틸리티 확장.
 extension GdsColorExtension on Color {
-  // Opacity
+  // Opacity.
   Color get opacity80 => withAlpha(GdsOpacity.opacity80.alpha);
   Color get opacity60 => withAlpha(GdsOpacity.opacity60.alpha);
   Color get opacity40 => withAlpha(GdsOpacity.opacity40.alpha);

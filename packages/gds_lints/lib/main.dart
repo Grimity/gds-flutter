@@ -17,7 +17,7 @@ class GdsLintsPlugin extends Plugin {
 
   @override
   void register(PluginRegistry registry) {
-    // Prefer
+    // Prefer.
     registry.registerWarningRule(PreferConciseConstructorRule());
     registry.registerWarningRule(PreferGdsButtonRule());
     registry.registerWarningRule(PreferGdsCheckBoxRule());
@@ -36,14 +36,21 @@ class GdsLintsPlugin extends Plugin {
     registry.registerWarningRule(PreferGdsToggleRule());
     registry.registerWarningRule(PreferWidgetFactoryKeyRule());
 
-    // Valid
+    // Valid.
     registry.registerWarningRule(ValidGdsButtonVariantRule());
     registry.registerWarningRule(ValidGdsIconColorRule());
     registry.registerWarningRule(ValidPublicMemberDocsRule());
     registry.registerWarningRule(ValidGdsSizeRule());
     registry.registerWarningRule(ValidGdsSpacingRule());
 
-    // License Header
+    // Comment Period.
+    {
+      final rule = ValidCommentPeriodRule();
+      registry.registerWarningRule(rule);
+      registry.registerFixForRule(rule.diagnosticCode, AddCommentPeriod.new);
+    }
+
+    // License Header.
     {
       final rule = ValidLicenseHeaderRule();
       registry.registerWarningRule(rule);

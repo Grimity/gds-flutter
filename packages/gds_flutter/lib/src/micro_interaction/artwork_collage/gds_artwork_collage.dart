@@ -13,10 +13,10 @@ class GdsArtworkCollage extends StatelessWidget {
     this.scale = 1.15,
   });
 
-  /// 스크롤 속도 (픽셀/초 단위)
+  /// 스크롤 속도 (픽셀/초 단위).
   final double velocity;
 
-  // 화면 확대 비율
+  // 화면 확대 비율.
   final double scale;
 
   @override

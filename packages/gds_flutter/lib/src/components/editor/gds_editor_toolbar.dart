@@ -65,7 +65,7 @@ class GdsEditorToolbar extends StatelessWidget {
             spacing: 10,
             children: divider.separated([
               group([
-                // 그림 업로드, 링크 추가
+                // 그림 업로드, 링크 추가.
                 .new(
                   type: .radio,
                   icon: .plus,
@@ -73,7 +73,7 @@ class GdsEditorToolbar extends StatelessWidget {
                   onChanged: (_) => onChanged(.plus),
                 ),
 
-                // 뒤로가기
+                // 뒤로가기.
                 .new(
                   type: .button,
                   icon: .undo,
@@ -81,7 +81,7 @@ class GdsEditorToolbar extends StatelessWidget {
                   onChanged: (_) => onUndo(),
                 ),
 
-                // 뒤로가기 취소
+                // 뒤로가기 취소.
                 .new(
                   type: .button,
                   icon: .redo,
@@ -90,7 +90,7 @@ class GdsEditorToolbar extends StatelessWidget {
                 ),
               ]),
               group([
-                // 폰트
+                // 폰트.
                 .new(
                   type: .radio,
                   icon: .head,
@@ -98,7 +98,7 @@ class GdsEditorToolbar extends StatelessWidget {
                   onChanged: (_) => onChanged(.fontStyle),
                 ),
 
-                // 굵게
+                // 굵게.
                 .new(
                   type: .check,
                   icon: .bold,
@@ -106,7 +106,7 @@ class GdsEditorToolbar extends StatelessWidget {
                   onChanged: bold.onChanged,
                 ),
 
-                // 기울이기
+                // 기울이기.
                 .new(
                   type: .check,
                   icon: .italic,
@@ -114,7 +114,7 @@ class GdsEditorToolbar extends StatelessWidget {
                   onChanged: italic.onChanged,
                 ),
 
-                // 밑줄
+                // 밑줄.
                 .new(
                   type: .check,
                   icon: .underline,
@@ -122,7 +122,7 @@ class GdsEditorToolbar extends StatelessWidget {
                   onChanged: underline.onChanged,
                 ),
 
-                // 취소선
+                // 취소선.
                 .new(
                   type: .check,
                   icon: .strikeout,
@@ -130,7 +130,7 @@ class GdsEditorToolbar extends StatelessWidget {
                   onChanged: strikethrough.onChanged,
                 ),
 
-                // 폰트 색상
+                // 폰트 색상.
                 .new(
                   type: .radio,
                   icon: .fontColor,
@@ -138,7 +138,7 @@ class GdsEditorToolbar extends StatelessWidget {
                   onChanged: (_) => onChanged(.fontColor),
                 ),
 
-                // 폰트 배경색
+                // 폰트 배경색.
                 .new(
                   type: .radio,
                   icon: .fontBg,
@@ -146,7 +146,7 @@ class GdsEditorToolbar extends StatelessWidget {
                   onChanged: (_) => onChanged(.fontBgColor),
                 ),
 
-                // 관련 시트 닫기
+                // 관련 시트 닫기.
                 .new(
                   type: .button,
                   icon: .keyboardDown,

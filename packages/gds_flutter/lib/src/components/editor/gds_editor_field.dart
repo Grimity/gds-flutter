@@ -59,7 +59,7 @@ class GdsEditorField extends StatelessWidget {
       child: Column(
         crossAxisAlignment: .end,
         children: [
-          // 입력 필드 표시
+          // 입력 필드 표시.
           Expanded(
             child: QuillEditor(
               controller: controller,
@@ -89,7 +89,7 @@ class GdsEditorField extends StatelessWidget {
             ),
           ),
 
-          // 카운터 표시
+          // 카운터 표시.
           ListenableBuilder(
             listenable: controller,
             builder: (context, child) {

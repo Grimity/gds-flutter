@@ -60,10 +60,10 @@ class GdsCellFrame extends StatelessWidget {
           child: Row(
             spacing: 8,
             children: [
-              // 좌측에 위젯 표시
+              // 좌측에 위젯 표시.
               ?leadingWidget,
 
-              // 중앙에 라벨 표시
+              // 중앙에 라벨 표시.
               Expanded(
                 child: GdsText(
                   label,
@@ -73,7 +73,7 @@ class GdsCellFrame extends StatelessWidget {
                 ),
               ),
 
-              // 우측에 위젯 표시
+              // 우측에 위젯 표시.
               ?trailingWidget,
             ],
           ),

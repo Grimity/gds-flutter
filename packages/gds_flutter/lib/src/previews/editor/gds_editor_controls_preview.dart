@@ -14,7 +14,7 @@ class GdsEditorControlsPreview extends PreviewWidget {
     values: GdsEditorStatus.values,
   );
 
-  // 툴바 관련
+  // 툴바 관련.
   final boldControl = PreviewControl.boolean(
     defaultValue: true,
     displayName: 'Bold',
@@ -35,7 +35,7 @@ class GdsEditorControlsPreview extends PreviewWidget {
     displayName: 'Strikethrough',
   );
 
-  // 패널 관련
+  // 패널 관련.
   final fontStyleControl = PreviewControl.select<GdsEditorFontStyle>(
     displayName: 'Font Style',
     values: GdsEditorFontStyle.values,
@@ -61,13 +61,13 @@ class GdsEditorControlsPreview extends PreviewWidget {
   Widget build(BuildContext context) {
     final status = statusControl.of(context);
 
-    // 툴바 관련
+    // 툴바 관련.
     final bold = boldControl.of(context);
     final italic = italicControl.of(context);
     final underline = underlineControl.of(context);
     final strikethrough = strikethroughControl.of(context);
 
-    // 패널 관련
+    // 패널 관련.
     final fontStyle = fontStyleControl.of(context);
     final fontColor = fontColorControl.of(context);
     final fontBgColor = fontBgColorControl.of(context);

@@ -76,7 +76,7 @@ class GdsListDetailState extends State<GdsListDetail> {
           label: page.title,
           onTap: () => select(index),
 
-          // 태블릿에서만 현재 항목을 선택 상태로 표시
+          // 태블릿에서만 현재 항목을 선택 상태로 표시.
           status: .from(selected: context.isTablet && this.index == index),
         );
       },
@@ -90,14 +90,14 @@ class GdsListDetailState extends State<GdsListDetail> {
       ),
       body: Row(
         children: [
-          // 상세 페이지를 선택하는 목록 표시
+          // 상세 페이지를 선택하는 목록 표시.
           if (context.isTablet) ...[
             SizedBox(width: 240, child: list),
           ] else ...[
             Expanded(child: list),
           ],
 
-          // 태블릿에서만 상세 페이지 표시
+          // 태블릿에서만 상세 페이지 표시.
           if (context.isTablet) ...[
             Expanded(
               child: GdsPageTransition(

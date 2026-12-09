@@ -45,7 +45,7 @@ void main() {
           ),
         );
 
-        // Secondary 유형에 대한 골든 테스트
+        // Secondary 유형에 대한 골든 테스트.
         await expectLater(
           find.byKey(key),
           matchesGoldenFile('goldens/gds_divider/${theme.name}/${variant.name}.png'),

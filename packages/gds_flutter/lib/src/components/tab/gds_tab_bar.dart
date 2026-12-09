@@ -96,14 +96,14 @@ class GdsTabBar extends StatelessWidget {
               mainAxisSize: .min,
               spacing: size.when(lg: 6, md: 6, sm: 4),
               children: [
-                // 라벨 표시
+                // 라벨 표시.
                 GdsText(
                   item.label,
                   color: selected ? .textGrayBold : .textGraySubtle,
                   style: typography,
                 ),
 
-                // 숫자 표시
+                // 숫자 표시.
                 if (item.count != null) ...[
                   GdsText(
                     item.count.toString(),

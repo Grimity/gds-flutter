@@ -37,7 +37,7 @@ class GdsDivider extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     assert(!bold || !vertical, '세로 방향으로는 굵게 표시할 수 없습니다.');
-    final thickness = bold ? 12.0 : 1.0; // 선 굵기
+    final thickness = bold ? 12.0 : 1.0; // 선 굵기.
 
     return Padding(
       padding: margin,

@@ -58,19 +58,19 @@ class GdsSidebar extends StatelessWidget {
           crossAxisAlignment: .start,
           spacing: 20,
           children: [
-            // 상단에 프로필 영역 표시
+            // 상단에 프로필 영역 표시.
             Column(
               crossAxisAlignment: .start,
               mainAxisSize: .min,
               children: [
-                // 프로필 사진 표시
+                // 프로필 사진 표시.
                 GdsGesture(
                   onTap: onProfile,
                   child: GdsProfile(size: .ml, image: profile),
                 ),
                 const Gap(8),
 
-                // 닉네임 표시
+                // 닉네임 표시.
                 GdsGesture(
                   onTap: onNickname,
                   child: GdsText(
@@ -81,7 +81,7 @@ class GdsSidebar extends StatelessWidget {
                 ),
                 const Gap(2),
 
-                // 핸들 표시
+                // 핸들 표시.
                 GdsGesture(
                   onTap: onHandle,
                   child: GdsText(
@@ -92,7 +92,7 @@ class GdsSidebar extends StatelessWidget {
                 ),
                 const Gap(8),
 
-                // 팔로워, 팔로잉 개수 표시
+                // 팔로워, 팔로잉 개수 표시.
                 GdsUserInfo.follow(
                   followerCount: followerCount,
                   followingCount: followingCount,
@@ -102,7 +102,7 @@ class GdsSidebar extends StatelessWidget {
               ],
             ),
 
-            // 스크롤 가능한 탭 목록 표시
+            // 스크롤 가능한 탭 목록 표시.
             Expanded(
               child: GdsMasking(
                 child: ListView.separated(
@@ -114,13 +114,13 @@ class GdsSidebar extends StatelessWidget {
               ),
             ),
 
-            // 하단에 액션 버튼과 앱 정보 표시
+            // 하단에 액션 버튼과 앱 정보 표시.
             Column(
               crossAxisAlignment: .start,
               mainAxisSize: .min,
               spacing: 12,
               children: [
-                // 로그아웃 버튼 표시
+                // 로그아웃 버튼 표시.
                 GdsButton.text(
                   type: .borderless,
                   size: .sm,
@@ -138,7 +138,7 @@ class GdsSidebar extends StatelessWidget {
                     Row(
                       spacing: 6,
                       children: GdsDot.separated([
-                        // 이용약관 버튼 표시
+                        // 이용약관 버튼 표시.
                         GdsGesture(
                           onTap: onTermsOfService,
                           child: GdsText(
@@ -148,7 +148,7 @@ class GdsSidebar extends StatelessWidget {
                           ),
                         ),
 
-                        // 개인정보처리방침 버튼 표시
+                        // 개인정보처리방침 버튼 표시.
                         GdsGesture(
                           onTap: onPrivacyPolicy,
                           child: GdsText(
@@ -160,7 +160,7 @@ class GdsSidebar extends StatelessWidget {
                       ]),
                     ),
 
-                    // 사업자 정보 버튼 표시
+                    // 사업자 정보 버튼 표시.
                     GdsGesture(
                       onTap: onBusinessInfo,
                       child: GdsText(
@@ -170,7 +170,7 @@ class GdsSidebar extends StatelessWidget {
                       ),
                     ),
 
-                    // 그리미티 저작권 표시
+                    // 그리미티 저작권 표시.
                     GdsText(
                       '© Grimity. All rights reserved.',
                       color: .textGraySubtle,

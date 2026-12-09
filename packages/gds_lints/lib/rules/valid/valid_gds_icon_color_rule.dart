@@ -39,7 +39,7 @@ final class ValidGdsIconColorRule extends GdsAnalysisRule {
 
     final type = constantValue(target)?.getField('type')?.variable?.name;
 
-    // 아이콘 유형이 시맨틱인 경우
+    // 아이콘 유형이 시맨틱인 경우.
     if (type == 'semantic') {
       final color = namedArgument(invocation.argumentList, 'color');
       if (color != null && !isNullConstant(color.argumentExpression)) return;

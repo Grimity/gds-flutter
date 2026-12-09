@@ -57,7 +57,7 @@ enum GdsTextButtonType {
     smDecoration: _smDecoration,
   ),
 
-  /// 배경색이나 테두리가 없는 버튼으로, 주로 강조가 덜한 보조적인 액션에 사용
+  /// 배경색이나 테두리가 없는 버튼으로, 주로 강조가 덜한 보조적인 액션에 사용.
   borderless(
     primary: (
       enabled: .new(

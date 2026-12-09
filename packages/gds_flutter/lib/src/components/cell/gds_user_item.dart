@@ -23,7 +23,7 @@ abstract class GdsUserItem {
       child: Row(
         spacing: 12,
         children: [
-          // 좌측에 프로필과 닉네임 및 핸들 표시
+          // 좌측에 프로필과 닉네임 및 핸들 표시.
           Expanded(
             child: info(
               nickname: nickname,
@@ -33,7 +33,7 @@ abstract class GdsUserItem {
             ),
           ),
 
-          // 우측 버튼 영역
+          // 우측 버튼 영역.
           if (actions.isNotEmpty) ...[
             Row(
               mainAxisAlignment: .end,
@@ -71,7 +71,7 @@ abstract class GdsUserItem {
       child: Row(
         spacing: 12,
         children: [
-          // 좌측에 프로필과 닉네임 및 핸들 표시
+          // 좌측에 프로필과 닉네임 및 핸들 표시.
           Expanded(
             child: info(
               nickname: nickname,
@@ -81,7 +81,7 @@ abstract class GdsUserItem {
             ),
           ),
 
-          // 우측 버튼 영역
+          // 우측 버튼 영역.
           if (actions.isNotEmpty) ...[
             Row(
               mainAxisAlignment: .end,
@@ -120,14 +120,14 @@ abstract class GdsUserItem {
           mainAxisAlignment: .spaceBetween,
           spacing: 12,
           children: [
-            // 좌측에 프로필과 닉네임 및 핸들 표시
+            // 좌측에 프로필과 닉네임 및 핸들 표시.
             info(
               nickname: nickname,
               profile: profile,
               handle: handle,
             ),
 
-            // 우측 라디오 표시
+            // 우측 라디오 표시.
             GdsRadio(value: value),
           ],
         ),
@@ -152,7 +152,7 @@ abstract class GdsUserItem {
       child: Row(
         spacing: 12,
         children: [
-          // 좌측에 프로필과 닉네임 및 핸들 표시
+          // 좌측에 프로필과 닉네임 및 핸들 표시.
           Expanded(
             child: _ProfileNickName(
               nickname: nickname,
@@ -165,7 +165,7 @@ abstract class GdsUserItem {
             ),
           ),
 
-          // 우측 버튼 영역
+          // 우측 버튼 영역.
           if (actions.isNotEmpty) ...[
             Row(
               mainAxisAlignment: .end,
@@ -210,7 +210,7 @@ abstract class GdsUserItem {
               crossAxisAlignment: .start,
               mainAxisSize: .min,
               children: [
-                // 유형 표시
+                // 유형 표시.
                 GdsText(
                   type,
                   style: .label5,
@@ -218,7 +218,7 @@ abstract class GdsUserItem {
                 ),
                 const Gap(2),
 
-                // 본문 표시
+                // 본문 표시.
                 GdsText(
                   content,
                   style: .label4,
@@ -226,7 +226,7 @@ abstract class GdsUserItem {
                 ),
                 const Gap(8),
 
-                // 지난 시각 표시
+                // 지난 시각 표시.
                 GdsText(
                   createdAt.timeAgo,
                   style: .label6,
@@ -235,7 +235,7 @@ abstract class GdsUserItem {
               ],
             ),
 
-            // 우측에 닫기 버튼 표시
+            // 우측에 닫기 버튼 표시.
             GdsButton.icon(
               icon: .x,
               type: .normal,
@@ -266,7 +266,7 @@ abstract class GdsUserItem {
           mainAxisSize: hasLink ? .max : .min,
           spacing: hasLink ? 12 : 4,
           children: [
-            // 좌측에 아이콘 표시
+            // 좌측에 아이콘 표시.
             icon.build(
               size: hasLink ? 32 : 20,
               color: switch (icon.type) {
@@ -276,7 +276,7 @@ abstract class GdsUserItem {
               },
             ),
 
-            // 우측에 이름과 링크 주소 표시
+            // 우측에 이름과 링크 주소 표시.
             Flexible(
               fit: hasLink ? .tight : .loose,
               child: Column(
@@ -284,14 +284,14 @@ abstract class GdsUserItem {
                 mainAxisSize: .min,
                 spacing: 2,
                 children: [
-                  // 링크 이름 표시
+                  // 링크 이름 표시.
                   GdsText(
                     name,
                     color: .textGrayBold,
                     style: hasLink ? .label3 : .label5,
                   ),
 
-                  // 링크 주소 표시
+                  // 링크 주소 표시.
                   if (hasLink) ...[
                     GdsText(
                       link,
@@ -340,7 +340,7 @@ abstract class GdsUserItem {
         child: Row(
           crossAxisAlignment: .start,
           children: [
-            // 좌측에 이미지 표시
+            // 좌측에 이미지 표시.
             if (showImage && hasImage) ...[
               Padding(
                 padding: 12.right,
@@ -355,7 +355,7 @@ abstract class GdsUserItem {
               ),
             ],
 
-            // 중앙에 제목 및 메타데이터 표시
+            // 중앙에 제목 및 메타데이터 표시.
             Expanded(
               child: Column(
                 crossAxisAlignment: .start,
@@ -370,7 +370,7 @@ abstract class GdsUserItem {
                       Row(
                         spacing: 4,
                         children: [
-                          // 게시글 유형 표시
+                          // 게시글 유형 표시.
                           if (!showImage) ...[
                             GdsChip(
                               size: .md,
@@ -379,7 +379,7 @@ abstract class GdsUserItem {
                             ),
                           ],
 
-                          // 이미지 포함 여부를 아이콘으로 표시
+                          // 이미지 포함 여부를 아이콘으로 표시.
                           if (!showImage && hasImage) ...[
                             GdsIcon.galleryFill.build(
                               size: 16,
@@ -387,7 +387,7 @@ abstract class GdsUserItem {
                             ),
                           ],
 
-                          // 게시글 제목 표시
+                          // 게시글 제목 표시.
                           Flexible(
                             fit: FlexFit.loose,
                             child: GdsText(
@@ -399,7 +399,7 @@ abstract class GdsUserItem {
                             ),
                           ),
 
-                          // 게시글의 댓글 수를 배지로 표시
+                          // 게시글의 댓글 수를 배지로 표시.
                           if (hasContent && hasCommentCount) ...[
                             GdsPushBadge.number(
                               variant: .outline,
@@ -409,7 +409,7 @@ abstract class GdsUserItem {
                         ],
                       ),
 
-                      // 최대 2줄의 게시글 본문 표시
+                      // 최대 2줄의 게시글 본문 표시.
                       if (hasContent) ...[
                         GdsText(
                           content,
@@ -422,7 +422,7 @@ abstract class GdsUserItem {
                     ],
                   ),
 
-                  // 메타데이터 표시
+                  // 메타데이터 표시.
                   GdsUserInfo.normal(
                     nickname: hasContent ? nickname : null,
                     viewCount: viewCount,
@@ -433,7 +433,7 @@ abstract class GdsUserItem {
               ),
             ),
 
-            // 우측에 좋아요 버튼 표시
+            // 우측에 좋아요 버튼 표시.
             if (onLike != null) ...[
               Padding(
                 padding: 20.left,
@@ -457,9 +457,9 @@ abstract class GdsUserItem {
     required GdsSize size,
     required String nickname,
     required int likeCount,
-    required bool isWriter, // 작성자인지 여부
-    required bool isReply, // 답글인지 여부
-    required bool isLiked, // 현재 사용자가 좋아요를 눌렀는지 여부
+    required bool isWriter, // 작성자인지 여부.
+    required bool isReply, // 답글인지 여부.
+    required bool isLiked, // 현재 사용자가 좋아요를 눌렀는지 여부.
     required String content,
     required String? mention,
     required ImageProvider? profile,
@@ -483,7 +483,7 @@ abstract class GdsUserItem {
           Row(
             spacing: 8,
             children: [
-              // 답글에 대한 마크 표시
+              // 답글에 대한 마크 표시.
               if (isReply) ...[
                 GdsContainer(
                   width: 10,
@@ -496,7 +496,7 @@ abstract class GdsUserItem {
                 ),
               ],
 
-              // 작성자 정보 표시
+              // 작성자 정보 표시.
               GdsProfile(size: size, image: profile),
               GdsUserInfo.comment(
                 nickname: nickname,
@@ -504,7 +504,7 @@ abstract class GdsUserItem {
                 date: createdAt,
               ),
 
-              // 우측 상단에 메뉴 버튼 표시
+              // 우측 상단에 메뉴 버튼 표시.
               Expanded(
                 child: Align(
                   alignment: .centerRight,
@@ -526,13 +526,13 @@ abstract class GdsUserItem {
               mainAxisSize: .min,
               spacing: size.when(md: 12, xs: 6),
               children: [
-                // 중간에 댓글 내용 표시
+                // 중간에 댓글 내용 표시.
                 Builder(
                   builder: (context) {
                     return GdsText.rich(
                       TextSpan(
                         children: [
-                          // 멘션 라벨 표시
+                          // 멘션 라벨 표시.
                           if (hasMention) ...[
                             GdsTextSpan(
                               '@$mention',
@@ -542,7 +542,7 @@ abstract class GdsUserItem {
                             ),
                           ],
 
-                          // 댓글 본문 표시
+                          // 댓글 본문 표시.
                           GdsTextSpan(' $content', context),
                         ],
                       ),
@@ -552,11 +552,11 @@ abstract class GdsUserItem {
                   },
                 ),
 
-                // 아래에 액션 버튼 표시
+                // 아래에 액션 버튼 표시.
                 Row(
                   spacing: 10,
                   children: [
-                    // 좋아요 버튼 표시
+                    // 좋아요 버튼 표시.
                     GdsButton.text(
                       size: .sm,
                       type: .borderless,
@@ -567,7 +567,7 @@ abstract class GdsUserItem {
                       onTap: onLike,
                     ),
 
-                    // 답글달기 버튼 표시
+                    // 답글달기 버튼 표시.
                     GdsButton.text(
                       size: .sm,
                       type: .borderless,
@@ -646,10 +646,10 @@ class _ProfileNickName extends StatelessWidget {
         mainAxisSize: .min,
         spacing: 8,
         children: [
-          // 프로필 이미지 표시
+          // 프로필 이미지 표시.
           GdsProfile(size: .md, image: profile),
 
-          // 닉네임과 부가 정보 표시
+          // 닉네임과 부가 정보 표시.
           Column(
             crossAxisAlignment: .start,
             mainAxisSize: .min,

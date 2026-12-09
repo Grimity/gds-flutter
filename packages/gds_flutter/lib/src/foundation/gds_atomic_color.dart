@@ -8,7 +8,7 @@ import 'package:flutter/widgets.dart';
 
 /// 디자인 시스템의 색상 팔레트를 구성하는 기본 색상 값을 제공합니다.
 abstract class GdsAtomicColor {
-  // Gray
+  // Gray.
   static const gray10 = Color(0xFFF8F8F8);
   static const gray20 = Color(0xFFEDEEF0);
   static const gray30 = Color(0xFFD7D9E0);
@@ -20,7 +20,7 @@ abstract class GdsAtomicColor {
   static const gray90 = Color(0xFF35373D);
   static const gray100 = Color(0xFF1A1B1E);
 
-  // Brand
+  // Brand.
   static const green10 = Color(0xFFF0FDF4);
   static const green20 = Color(0xFFDCFCE7);
   static const green30 = Color(0xFFB9F8CF);
@@ -32,7 +32,7 @@ abstract class GdsAtomicColor {
   static const green90 = Color(0xFF016630);
   static const green100 = Color(0xFF004517);
 
-  // System
+  // System.
   static const blue10 = Color(0xFFF7FBFF);
   static const blue20 = Color(0xFFEAF2FE);
   static const blue30 = Color(0xFFC9DEFE);
@@ -66,10 +66,10 @@ abstract class GdsAtomicColor {
   static const orange90 = Color(0xFF9C5800);
   static const orange100 = Color(0xFF663A00);
 
-  // 투명색
+  // 투명색.
   static const transparent = Color(0x00000000);
 
-  // 주로 에디터에서 사용되는 색상들
+  // 주로 에디터에서 사용되는 색상들.
   static const white = Color(0xFFFFFFFF);
   static const black = Color(0xFF000000);
   static const gray = Color(0xFF999999);

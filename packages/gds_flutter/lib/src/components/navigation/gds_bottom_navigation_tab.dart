@@ -27,7 +27,7 @@ class GdsBottomNavigationTab {
         mainAxisSize: .min,
         spacing: 2,
         children: [
-          // 아이콘 표시
+          // 아이콘 표시.
           GdsPushBadge.dot(
             position: .bottomRight,
             visible: showDot,
@@ -38,7 +38,7 @@ class GdsBottomNavigationTab {
             ),
           ),
 
-          // 라벨 표시
+          // 라벨 표시.
           GdsText(
             label,
             color: selected ? .textGrayBold : .textGraySubtle,

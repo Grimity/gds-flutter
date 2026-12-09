@@ -47,14 +47,14 @@ class GdsModal extends StatelessWidget {
       child: Column(
         mainAxisSize: .min,
         children: [
-          // 상단에 헤더 표시
+          // 상단에 헤더 표시.
           _Header(
             title: title,
             onBack: onBack,
             action: iconAction,
           ),
 
-          // 헤더 내용 표시
+          // 헤더 내용 표시.
           Flexible(
             child: GdsScrollable(
               enabled: scroll,
@@ -63,14 +63,14 @@ class GdsModal extends StatelessWidget {
             ),
           ),
 
-          // 하단에 버튼 표시
+          // 하단에 버튼 표시.
           if (hasPrimaryButton || hasSecondaryButton) ...[
             Padding(
               padding: 20.horizontal + 20.bottom,
               child: Row(
                 spacing: 8,
                 children: [
-                  // 보조 버튼 표시
+                  // 보조 버튼 표시.
                   if (secondaryButton case final action?) ...[
                     Expanded(
                       child: GdsButton.text(
@@ -85,7 +85,7 @@ class GdsModal extends StatelessWidget {
                     ),
                   ],
 
-                  // 주 버튼 표시
+                  // 주 버튼 표시.
                   if (primaryButton case final action?) ...[
                     Expanded(
                       child: GdsButton.text(
@@ -155,14 +155,14 @@ class _Header extends StatelessWidget {
       alignment: .center,
       child: Row(
         children: [
-          // 좌측에 화살표 표시
+          // 좌측에 화살표 표시.
           GdsIcon.chevronLeftTightThick.build(
             size: 24,
             color: .iconGrayBold,
           ),
           const Gap(12),
 
-          // 헤더 제목 표시
+          // 헤더 제목 표시.
           Expanded(
             child: GdsText(
               title,
@@ -171,7 +171,7 @@ class _Header extends StatelessWidget {
             ),
           ),
 
-          // 액션 버튼 표시
+          // 액션 버튼 표시.
           if (hasAction) ...[
             GdsButton.icon(
               type: .normal,
@@ -183,7 +183,7 @@ class _Header extends StatelessWidget {
             const Gap(4),
           ],
 
-          // 닫기 버튼 표시
+          // 닫기 버튼 표시.
           GdsButton.icon(type: .normal, onTap: onBack, icon: .x),
         ],
       ),

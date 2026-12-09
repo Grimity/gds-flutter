@@ -2,7 +2,7 @@
 // Licensed under the Grimity Source-Available License v1.0.
 // AI/ML training and dataset use are prohibited. See LICENSE.
 
-// Prefer
+// Prefer.
 export 'prefer/prefer_concise_constructor_rule.dart';
 export 'prefer/prefer_gds_button_rule.dart';
 export 'prefer/prefer_gds_check_box_rule.dart';
@@ -22,7 +22,8 @@ export 'prefer/prefer_gds_toggle_rule.dart';
 export 'prefer/prefer_gds_widget_rule.dart';
 export 'prefer/prefer_widget_factory_key_rule.dart';
 
-// Valid
+// Valid.
+export 'valid/valid_comment_period_rule.dart';
 export 'valid/valid_gds_button_variant_rule.dart';
 export 'valid/valid_gds_icon_color_rule.dart';
 export 'valid/valid_license_header_rule.dart';
