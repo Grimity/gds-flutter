@@ -35,7 +35,7 @@ class GdsDmList extends StatelessWidget {
         color: active ? .surfaceGraySubtler : null,
         child: Row(
           children: [
-            // 프로필 이미지, 닉네임, 경과 시간, 메시지 표시.
+            // 프로필 이미지, 닉네임, 경과 시간, 메시지 표시
             Expanded(
               child: Row(
                 spacing: 12,
@@ -48,7 +48,7 @@ class GdsDmList extends StatelessWidget {
                       mainAxisSize: .min,
                       spacing: 4,
                       children: [
-                        // 닉네임, 경과 시간 표시.
+                        // 닉네임, 경과 시간 표시
                         Row(
                           spacing: 4,
                           children: GdsDot.separated([
@@ -66,7 +66,7 @@ class GdsDmList extends StatelessWidget {
                           ]),
                         ),
 
-                        // 메시지 내용을 한 줄로 표시.
+                        // 메시지 내용을 한 줄로 표시
                         GdsText(
                           message,
                           color: .textGrayBold,
@@ -81,7 +81,7 @@ class GdsDmList extends StatelessWidget {
               ),
             ),
 
-            // 읽지 않은 메시지 개수를 배지로 표시.
+            // 읽지 않은 메시지 개수를 배지로 표시
             GdsFoldable.builder(
               alignment: .centerRight,
               visible: unreadCount > 0,

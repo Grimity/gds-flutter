@@ -15,7 +15,7 @@ extension GdsNumberExtension on num {
     (divisor: 1e3, suffix: '천'),
   ];
 
-  // Padding.
+  // Padding
   EdgeInsets get all => .all(toDouble());
   EdgeInsets get vertical => .symmetric(vertical: toDouble());
   EdgeInsets get horizontal => .symmetric(horizontal: toDouble());

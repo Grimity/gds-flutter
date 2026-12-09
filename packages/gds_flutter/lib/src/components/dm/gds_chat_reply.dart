@@ -33,14 +33,14 @@ class GdsChatReply extends StatelessWidget {
       mainAxisSize: .min,
       spacing: 6,
       children: [
-        // 답장 대상 표시.
+        // 답장 대상 표시
         GdsText(
           isReplyToMe ? '나에게 답장' : '[$nickname]님에게 답장',
           color: .textGraySubtle,
           style: .label6,
         ),
 
-        // 메세지 본문 표시.
+        // 메세지 본문 표시
         Row(
           mainAxisSize: .min,
           spacing: 4,

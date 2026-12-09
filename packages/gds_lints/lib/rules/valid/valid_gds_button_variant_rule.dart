@@ -66,7 +66,7 @@ final class ValidGdsButtonVariantRule extends GdsAnalysisRule {
 }
 
 final class _Visitor extends SimpleAstVisitor<void> {
-  new(this.rule);
+  const new(this.rule);
 
   final ValidGdsButtonVariantRule rule;
 

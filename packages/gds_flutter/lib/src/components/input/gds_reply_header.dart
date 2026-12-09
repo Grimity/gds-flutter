@@ -19,13 +19,13 @@ class GdsReplyHeader extends StatelessWidget {
     return Row(
       spacing: 2,
       children: [
-        // 아이콘 표시.
+        // 아이콘 표시
         GdsIcon.forward2.build(
           size: 16,
           color: .iconGraySubtle,
         ),
 
-        // 텍스트 표시.
+        // 텍스트 표시
         GdsText(
           text,
           color: .textGraySubtle,

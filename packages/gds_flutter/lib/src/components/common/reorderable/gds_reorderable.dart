@@ -56,7 +56,7 @@ class GdsReorderable extends StatelessWidget {
       }),
     );
 
-    // 배치 방향에 따라 헤더, 정렬 항목, 푸터 표시.
+    // 배치 방향에 따라 헤더, 정렬 항목, 푸터 표시
     final child = PaintOrderFlex(
       mainAxisSize: .min,
       direction: axis,
@@ -352,7 +352,7 @@ class _RenderReorderable extends RenderBox
   void paint(PaintingContext context, Offset offset) {
     RenderBox? child = firstChild;
 
-    // 드래그 중인 항목을 제외한 나머지 항목을 순서대로 표시.
+    // 드래그 중인 항목을 제외한 나머지 항목을 순서대로 표시
     while (child != null) {
       final parentData = child.parentData! as _ParentData;
 
@@ -367,10 +367,10 @@ class _RenderReorderable extends RenderBox
     if (dragChild case final child?) {
       final position = dragPosition;
 
-      // 해당 항목이 삽입될 위치에 안내선 표시.
+      // 해당 항목이 삽입될 위치에 안내선 표시
       paintIndicator(context.canvas, offset, child, position);
 
-      // 해당 항목을 이동한 위치에서 가장 앞으로 표시.
+      // 해당 항목을 이동한 위치에서 가장 앞으로 표시
       context.paintChild(child, offset + position);
     }
   }

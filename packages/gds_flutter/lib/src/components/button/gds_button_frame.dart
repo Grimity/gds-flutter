@@ -85,12 +85,12 @@ class GdsButtonFrame extends StatelessWidget {
               mainAxisSize: mainAxisSize ?? .min,
               spacing: decoration.spacing,
               children: [
-                // 좌측에 아이콘 표시.
+                // 좌측에 아이콘 표시
                 if (leadingIcon != null) ...[
                   leadingIcon!.build(size: iconSize, color: iconColor),
                 ],
 
-                // 중앙에 텍스트 표시.
+                // 중앙에 텍스트 표시
                 if (label != null) ...[
                   GdsText(
                     label!,
@@ -99,14 +99,14 @@ class GdsButtonFrame extends StatelessWidget {
                   ),
                 ],
 
-                // 우측에 아이콘 표시.
+                // 우측에 아이콘 표시
                 if (trailingIcon != null) ...[
                   trailingIcon!.build(size: iconSize, color: iconColor),
                 ],
               ],
             ),
 
-            // 로딩 상태일 때 인디케이터 표시.
+            // 로딩 상태일 때 인디케이터 표시
             Positioned.fill(
               child: Center(
                 child: GdsTransition.crossFade(

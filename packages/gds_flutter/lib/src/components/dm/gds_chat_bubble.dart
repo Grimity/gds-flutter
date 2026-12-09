@@ -49,7 +49,7 @@ class GdsChatBubble extends StatelessWidget {
                   crossAxisAlignment: isMine ? .end : .start,
                   mainAxisSize: .min,
                   children: [
-                    // 메시지 본문 표시.
+                    // 메시지 본문 표시
                     GdsContainer(
                       color: isMine ? .surfacePrimaryNormal : .surfaceGraySubtler,
                       padding: 8.vertical + 12.horizontal,
@@ -66,7 +66,7 @@ class GdsChatBubble extends StatelessWidget {
                       ),
                     ),
 
-                    // 좋아요 아이콘 배지 표시.
+                    // 좋아요 아이콘 배지 표시
                     Padding(
                       padding: 12.horizontal,
                       child: AnimatedAlign(
@@ -95,7 +95,7 @@ class GdsChatBubble extends StatelessWidget {
           ),
         ),
 
-        // 메시지 보내기 중 표시.
+        // 메시지 보내기 중 표시
         if (send) ...[
           GdsIcon.message.build(size: 16, color: .iconGraySubtler),
         ],
@@ -117,7 +117,7 @@ class GdsChatBubble extends StatelessWidget {
         mainAxisSize: .min,
         spacing: 4,
         children: [
-          // 좋아요 버튼 표시.
+          // 좋아요 버튼 표시
           if (hasLike && !isMine) ...[
             GdsButton.icon(
               type: .outlined,
@@ -127,7 +127,7 @@ class GdsChatBubble extends StatelessWidget {
             ),
           ],
 
-          // 답글 버튼 표시.
+          // 답글 버튼 표시
           if (hasReply) ...[
             GdsButton.icon(
               type: .outlined,

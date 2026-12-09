@@ -34,13 +34,13 @@ abstract class GdsAlbumUpload {
                   mainAxisSize: .min,
                   spacing: 12,
                   children: [
-                    // 일러스트용 아이콘 표시.
+                    // 일러스트용 아이콘 표시
                     GdsIcon.gallery.build(
                       size: size.when(lg: 40, md: 32),
                       color: .iconGraySubtle,
                     ),
 
-                    // 설명 표시.
+                    // 설명 표시
                     GdsText(
                       'JPG / PNG\n1장 당 10MB 이내\n최대 10장까지 업로드',
                       color: .textGraySubtle,
@@ -52,7 +52,7 @@ abstract class GdsAlbumUpload {
               ),
             ),
 
-            // 빈 제목 표시.
+            // 빈 제목 표시
             GdsText('', color: .textGrayBold, style: .label2),
           ],
         ),
@@ -83,7 +83,7 @@ abstract class GdsAlbumUpload {
           children: [
             Stack(
               children: [
-                // 이미지 표시.
+                // 이미지 표시
                 GdsContainer(
                   border: checked ? .all(width: 2, color: .borderPrimaryNormal) : null,
                   radius: .md,
@@ -91,14 +91,14 @@ abstract class GdsAlbumUpload {
                   child: GdsThumbnail(ratio: .square, provider: image),
                 ),
 
-                // 메인 이미지 배지 표시.
+                // 메인 이미지 배지 표시
                 Positioned(
                   top: 8,
                   left: 8,
                   child: _MainImageBadge(size: size, value: checked),
                 ),
 
-                // 제거 버튼 표시.
+                // 제거 버튼 표시
                 Positioned(
                   top: 8,
                   right: 8,
@@ -107,7 +107,7 @@ abstract class GdsAlbumUpload {
               ],
             ),
 
-            // 제목 표시.
+            // 제목 표시
             GdsText(
               title,
               color: .textGrayBold,
@@ -138,10 +138,10 @@ abstract class GdsAlbumUpload {
           borderRadius: GdsRadius.md.geometry,
           child: Stack(
             children: [
-              // 이미지 표시.
+              // 이미지 표시
               GdsThumbnail(ratio: .square, provider: image),
 
-              // 그라디언트 오버레이 표시.
+              // 그라디언트 오버레이 표시
               Positioned.fill(
                 child: GdsFadable.builder(
                   type: .fade,
@@ -161,7 +161,7 @@ abstract class GdsAlbumUpload {
                 ),
               ),
 
-              // 카운트 배지 표시.
+              // 카운트 배지 표시
               Positioned(
                 top: 8,
                 right: 8,
@@ -206,13 +206,13 @@ class _MainImageBadge extends StatelessWidget {
         mainAxisSize: .min,
         spacing: size.when(lg: 4, md: 2),
         children: [
-          // 아이콘 표시.
+          // 아이콘 표시
           GdsIcon.check.build(
             size: size.when(lg: 16, md: 12),
             color: value ? .iconWhite : .iconGraySubtle,
           ),
 
-          // 텍스트 표시.
+          // 텍스트 표시
           GdsText(
             '대표',
             color: value ? .textWhite : .textGraySubtle,

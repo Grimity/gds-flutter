@@ -50,7 +50,7 @@ final class ValidLicenseHeaderRule extends GdsAnalysisRule {
 }
 
 final class _Visitor extends SimpleAstVisitor<void> {
-  new(this.rule, this.context);
+  const new(this.rule, this.context);
 
   final ValidLicenseHeaderRule rule;
   final RuleContext context;

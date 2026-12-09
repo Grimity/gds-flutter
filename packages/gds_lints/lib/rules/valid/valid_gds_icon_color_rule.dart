@@ -50,7 +50,7 @@ final class ValidGdsIconColorRule extends GdsAnalysisRule {
 }
 
 final class _Visitor extends SimpleAstVisitor<void> {
-  new(this.rule);
+  const new(this.rule);
 
   final ValidGdsIconColorRule rule;
 

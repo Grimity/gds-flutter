@@ -8,14 +8,14 @@ import 'package:gds_flutter/gds_flutter.dart';
 
 /// 다크 테마에 대한 시맨틱 색상.
 class GdsSemanticDartColor extends GdsSemanticColor {
-  // Background.
+  // Background
   @override get bgPrimary => GdsAtomicColor.gray100;
   @override get bgSecondary => GdsAtomicColor.gray90;
   @override get bgTertiary => GdsAtomicColor.gray70;
   @override get bgBlack => GdsAtomicColor.black;
   @override get bgOverlayBlack => GdsAtomicColor.black.opacity80;
 
-  // Surface.
+  // Surface
   @override get surfaceBase => GdsAtomicColor.gray100;
   @override get surfaceWhite => GdsAtomicColor.white;
   @override get surfaceBlack => GdsAtomicColor.black;
@@ -29,7 +29,7 @@ class GdsSemanticDartColor extends GdsSemanticColor {
   @override get surfacePrimarySubtler => GdsAtomicColor.green80;
   @override get surfacePrimarySubtlest => GdsAtomicColor.green100;
 
-  // Text.
+  // Text
   @override get textWhite => GdsAtomicColor.white;
   @override get textBlack => GdsAtomicColor.black;
   @override get textInverse => GdsAtomicColor.gray90;
@@ -40,7 +40,7 @@ class GdsSemanticDartColor extends GdsSemanticColor {
   @override get textPrimaryNormal => GdsAtomicColor.green70;
   @override get textPrimarySubtler => GdsAtomicColor.green80;
 
-  // Icon.
+  // Icon
   @override get iconWhite => GdsAtomicColor.white;
   @override get iconBase => GdsAtomicColor.white;
   @override get iconInverse => GdsAtomicColor.black;
@@ -53,7 +53,7 @@ class GdsSemanticDartColor extends GdsSemanticColor {
   @override get iconPrimarySubtler => GdsAtomicColor.green80;
   @override get iconPrimarySubtlest => GdsAtomicColor.green100;
 
-  // Border.
+  // Border
   @override get borderGrayBold => GdsAtomicColor.gray70;
   @override get borderGrayNormal => GdsAtomicColor.gray70;
   @override get borderGraySubtle => GdsAtomicColor.gray80;
@@ -62,7 +62,7 @@ class GdsSemanticDartColor extends GdsSemanticColor {
   @override get borderPrimarySubtler => GdsAtomicColor.green80;
   @override get borderPrimarySubtlest => GdsAtomicColor.green90;
 
-  // Status.
+  // Status
   @override get statusPositive => GdsAtomicColor.green50;
   @override get statusInfo => GdsAtomicColor.blue50;
   @override get statusNegative => GdsAtomicColor.red60;
@@ -70,7 +70,7 @@ class GdsSemanticDartColor extends GdsSemanticColor {
   @override get statusNotification => GdsAtomicColor.red50;
   @override get statusRed => GdsAtomicColor.red70;
 
-  // Graphic.
+  // Graphic
   @override get graphicWhite => GdsAtomicColor.gray100; 
   @override get graphicPrimary => GdsAtomicColor.green50;
   @override get graphicBold => GdsAtomicColor.gray10;
@@ -78,7 +78,7 @@ class GdsSemanticDartColor extends GdsSemanticColor {
   @override get graphicSubtle => GdsAtomicColor.gray50;
   @override get graphicSubtler => GdsAtomicColor.gray80;
 
-  // Component.
+  // Component
   @override get refreshLoading1 => GdsAtomicColor.gray90;
   @override get refreshLoading2 => GdsAtomicColor.gray80;
   @override get refreshLoading3 => GdsAtomicColor.gray70;

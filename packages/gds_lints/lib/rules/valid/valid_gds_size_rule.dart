@@ -87,7 +87,7 @@ final class ValidGdsSizeRule extends GdsAnalysisRule {
 }
 
 final class _Visitor extends SimpleAstVisitor<void> {
-  new(this.rule);
+  const new(this.rule);
 
   final ValidGdsSizeRule rule;
 

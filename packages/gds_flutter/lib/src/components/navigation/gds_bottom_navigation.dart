@@ -21,10 +21,10 @@ class GdsBottomNavigation extends StatelessWidget {
     return Column(
       mainAxisSize: .min,
       children: [
-        // 상단에 보더 표시.
+        // 상단에 보더 표시
         GdsDivider(variant: .secondary),
 
-        // 탭 목록 표시.
+        // 탭 목록 표시
         GdsContainer(
           padding: 4.vertical,
           child: Row(children: tabs.builder(buildTab)),

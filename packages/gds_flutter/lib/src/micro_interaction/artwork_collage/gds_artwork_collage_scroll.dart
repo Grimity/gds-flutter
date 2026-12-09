@@ -71,7 +71,7 @@ class _State extends State<GdsArtworkCollageScroll> with SingleTickerProviderSta
         physics: const NeverScrollableScrollPhysics(),
         reverse: widget.reverse,
         itemBuilder: (context, index) {
-          // 이미지 목록의 끝에 도달하면 첫 이미지부터 다시 표시.
+          // 이미지 목록의 끝에 도달하면 첫 이미지부터 다시 표시
           final actualIndex = index % widget.images.length;
 
           return Padding(

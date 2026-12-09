@@ -34,7 +34,7 @@ class GdsCategory extends StatelessWidget {
 
     return Row(
       children: [
-        // 좌측에 카테고리 스크롤 목록 표시.
+        // 좌측에 카테고리 스크롤 목록 표시
         Expanded(
           child: GdsMasking(
             child: GdsScrollable(
@@ -50,7 +50,7 @@ class GdsCategory extends StatelessWidget {
           ),
         ),
 
-        // 우측에 액션 버튼 표시.
+        // 우측에 액션 버튼 표시
         GdsFoldable.builder(
           alignment: .centerLeft,
           visible: hasAction,

@@ -49,10 +49,10 @@ class GdsEditorControls extends StatelessWidget {
     return Column(
       mainAxisSize: .min,
       children: [
-        // 상단에 툴바 표시.
+        // 상단에 툴바 표시
         toolbar,
 
-        // 상태에 따른 하단 패널 표시.
+        // 상태에 따른 하단 패널 표시
         GdsContainer(
           color: .surfaceGraySubtlest,
           child: GdsFoldable.builder(

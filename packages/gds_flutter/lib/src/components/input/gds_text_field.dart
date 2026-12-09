@@ -67,12 +67,12 @@ abstract class GdsTextField {
 
     final style = GdsInputStyle(
       leadingBuilder: (context, controller) {
-        // 좌측 아이콘 표시.
+        // 좌측 아이콘 표시
         if (leadingIcon != null) {
           return buildIcon(leadingIcon);
         }
 
-        // 멘션 텍스트 표시.
+        // 멘션 텍스트 표시
         if (mentionText != null) {
           return GdsTransition.slide(
             alignment: .centerLeft,
@@ -88,12 +88,12 @@ abstract class GdsTextField {
         return null;
       },
       trailingBuilder: (context, controller) {
-        // 우측 아이콘 표시.
+        // 우측 아이콘 표시
         if (trailingIcon != null) {
           return buildIcon(trailingIcon);
         }
 
-        // 글자 수 카운터 표시.
+        // 글자 수 카운터 표시
         if (maxLength != null) {
           return GdsInputCount(count: controller.text.length, maxCount: maxLength);
         }
@@ -178,7 +178,7 @@ abstract class GdsTextField {
       backgroundColor: .surfaceGraySubtlest,
       borderColor: .borderGraySubtle,
 
-      // 좌측에 돋보기 아이콘을 표시.
+      // 좌측에 돋보기 아이콘을 표시
       leadingBuilder: (context, controller) {
         return GdsIcon.magnifier.build(
           size: 20,
@@ -186,7 +186,7 @@ abstract class GdsTextField {
         );
       },
 
-      // 입력한 글자가 있으면 닫기 아이콘을 표시.
+      // 입력한 글자가 있으면 닫기 아이콘을 표시
       trailingBuilder: (context, controller) {
         if (controller.text.isNotEmpty) {
           return GdsGesture(
@@ -266,7 +266,7 @@ abstract class GdsTextField {
     final style = GdsInputStyle(
       borderColor: .borderGraySubtle,
 
-      // 입력한 글자 수와 최대 글자 수 표시.
+      // 입력한 글자 수와 최대 글자 수 표시
       trailingBuilder: (context, controller) {
         return GdsInputCount(
           count: controller.text.length,

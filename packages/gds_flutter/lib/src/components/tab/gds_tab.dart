@@ -61,7 +61,7 @@ class _State extends State<GdsTab> with TickerProviderStateMixin {
     return Column(
       mainAxisSize: .min,
       children: [
-        // 탭바 표시.
+        // 탭바 표시
         GdsTabBar(
           size: widget.size,
           items: widget.items,
@@ -69,7 +69,7 @@ class _State extends State<GdsTab> with TickerProviderStateMixin {
           trailing: widget.trailing,
         ),
 
-        // 탭뷰 표시.
+        // 탭뷰 표시
         if (widget.pages.isNotEmpty) ...[
           Flexible(
             child: TabBarView(

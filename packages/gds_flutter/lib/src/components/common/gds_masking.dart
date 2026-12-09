@@ -37,7 +37,7 @@ class _State extends State<GdsMasking> {
     final isNotAtStart = metrics.pixels > metrics.minScrollExtent;
     final isNotAtEnd = metrics.pixels < metrics.maxScrollExtent;
 
-    // 스크롤 가능한 영역이 남아 있는 방향에만 마스크를 표시.
+    // 스크롤 가능한 영역이 남아 있는 방향에만 마스크를 표시
     final newCanMaskAtStart = needsMasking && isNotAtStart;
     final newCanMaskAtEnd = needsMasking && isNotAtEnd;
 
@@ -83,7 +83,7 @@ class _State extends State<GdsMasking> {
         ),
 
         if (axis != null) ...[
-          // 상단 혹은 좌측에서 마스킹 표시.
+          // 상단 혹은 좌측에서 마스킹 표시
           Positioned(
             top: 0,
             left: 0,
@@ -96,7 +96,7 @@ class _State extends State<GdsMasking> {
             ),
           ),
 
-          // 하단 혹은 우측에서 마스킹 표시.
+          // 하단 혹은 우측에서 마스킹 표시
           Positioned(
             top: axis == .vertical ? null : 0,
             left: axis == .vertical ? 0 : null,

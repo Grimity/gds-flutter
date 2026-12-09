@@ -49,7 +49,7 @@ class GdsAdaptiveSelect extends StatelessWidget {
     required GdsMenuPosition position,
     required GdsAdaptiveSelectBuilder builder,
   }) {
-    // 모바일에서는 선택 목록을 바텀 시트로 표시.
+    // 모바일에서는 선택 목록을 바텀 시트로 표시
     if (context.isMobile) {
       return GdsBottomSheet.show<T>(
         context,
@@ -65,7 +65,7 @@ class GdsAdaptiveSelect extends StatelessWidget {
       );
     }
 
-    // 태블릿에서는 팝오버 메뉴 표시.
+    // 태블릿에서는 팝오버 메뉴 표시
     return GdsMenu.show<T>(
       context,
       layerLink: layerLink,

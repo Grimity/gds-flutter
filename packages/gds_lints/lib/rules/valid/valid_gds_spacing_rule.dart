@@ -91,7 +91,9 @@ final class ValidGdsSpacingRule extends GdsAnalysisRule {
     final value = constant?.toDoubleValue() ?? constant?.toIntValue()?.toDouble();
 
     // 실행 시점에 결정되는 값은 오탐을 방지하기 위해 검사하지 않음.
-    if (value == null || value == 0 || spacings.contains(value)) return;
+    if (value == null || value == 0 || spacings.contains(value)) {
+      return;
+    }
 
     reportAtNode(expression);
   }
@@ -117,7 +119,7 @@ final class ValidGdsSpacingRule extends GdsAnalysisRule {
 }
 
 final class _Visitor extends SimpleAstVisitor<void> {
-  new(this.rule);
+  const new(this.rule);
 
   final ValidGdsSpacingRule rule;
 

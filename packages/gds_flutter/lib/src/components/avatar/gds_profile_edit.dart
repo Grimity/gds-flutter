@@ -28,7 +28,7 @@ class GdsProfileEdit extends StatelessWidget {
         children: [
           GdsProfile(size: size, image: image),
 
-          // 우측 하단에 아이콘 배지 표시.
+          // 우측 하단에 아이콘 배지 표시
           if (size == .xl) ...[
             const Positioned(
               right: -8,

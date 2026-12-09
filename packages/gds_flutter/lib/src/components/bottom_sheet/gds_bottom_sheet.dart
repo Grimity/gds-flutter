@@ -31,10 +31,10 @@ class GdsBottomSheet extends StatelessWidget {
     return Column(
       mainAxisSize: .min,
       children: [
-        // 상단 헤더 표시.
+        // 상단 헤더 표시
         GdsBottomSheetHeader(title: title, onBack: onBack),
 
-        // 스크롤 가능한 콘텐츠 표시.
+        // 스크롤 가능한 콘텐츠 표시
         CustomScrollView(
           scrollBehavior: ScrollBehavior().copyWith(overscroll: false),
           shrinkWrap: true,
@@ -46,14 +46,14 @@ class GdsBottomSheet extends StatelessWidget {
           ],
         ),
 
-        // 하단 액션 버튼 표시.
+        // 하단 액션 버튼 표시
         if (hasPrimaryButton || hasSecondaryButton) ...[
           Padding(
             padding: 20.bottom + 20.horizontal,
             child: Row(
               spacing: 8,
               children: [
-                // 좌측에 보조 버튼 표시.
+                // 좌측에 보조 버튼 표시
                 if (hasSecondaryButton) ...[
                   Expanded(
                     child: GdsButton.text(
@@ -69,7 +69,7 @@ class GdsBottomSheet extends StatelessWidget {
                   ),
                 ],
 
-                // 우측에 주 버튼 표시.
+                // 우측에 주 버튼 표시
                 if (hasPrimaryButton) ...[
                   Expanded(
                     child: GdsButton.text(

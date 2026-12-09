@@ -25,7 +25,7 @@ class GdsChatInputReply extends StatelessWidget {
       mainAxisSize: .min,
       spacing: 4,
       children: [
-        // 헤더 표시.
+        // 헤더 표시
         Row(
           spacing: 2,
           children: [
@@ -43,7 +43,7 @@ class GdsChatInputReply extends StatelessWidget {
           ],
         ),
 
-        // 메세지 표시.
+        // 메세지 표시
         GdsText(message, color: .textGrayBold, style: .label4),
       ],
     );

@@ -10,14 +10,14 @@ typedef GdsColorMap = Map<String, GdsColor>;
 
 /// 디자인 시스템에서 사용하는 시맨틱 색상을 나타내는 유형.
 enum GdsColor {
-  // Background.
+  // Background
   bgPrimary,
   bgSecondary,
   bgTertiary,
   bgBlack,
   bgOverlayBlack,
 
-  // Surface.
+  // Surface
   surfaceBase,
   surfaceWhite,
   surfaceBlack,
@@ -31,7 +31,7 @@ enum GdsColor {
   surfacePrimarySubtler,
   surfacePrimarySubtlest,
 
-  // Text.
+  // Text
   textWhite,
   textBlack,
   textInverse,
@@ -42,7 +42,7 @@ enum GdsColor {
   textPrimaryNormal,
   textPrimarySubtler,
 
-  // Icon.
+  // Icon
   iconWhite,
   iconBase,
   iconInverse,
@@ -55,7 +55,7 @@ enum GdsColor {
   iconPrimarySubtler,
   iconPrimarySubtlest,
 
-  // Border.
+  // Border
   borderGrayBold,
   borderGrayNormal,
   borderGraySubtle,
@@ -64,7 +64,7 @@ enum GdsColor {
   borderPrimarySubtler,
   borderPrimarySubtlest,
 
-  // Status.
+  // Status
   statusPositive,
   statusInfo,
   statusNegative,
@@ -72,7 +72,7 @@ enum GdsColor {
   statusNotification,
   statusRed,
 
-  // Graphic.
+  // Graphic
   graphicWhite,
   graphicPrimary,
   graphicBold,
@@ -80,7 +80,7 @@ enum GdsColor {
   graphicSubtle,
   graphicSubtler,
 
-  // Component.
+  // Component
   refreshLoading1,
   refreshLoading2,
   refreshLoading3,

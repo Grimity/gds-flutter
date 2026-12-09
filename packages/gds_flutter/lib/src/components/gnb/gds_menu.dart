@@ -44,12 +44,12 @@ class GdsMenu extends StatelessWidget {
         spacing: 8,
         children: [
           for (final (index, group) in groups.indexed) ...[
-            // 첫 그룹을 제외한 각 그룹 앞에 구분선 표시.
+            // 첫 그룹을 제외한 각 그룹 앞에 구분선 표시
             if (index > 0) ...[
               GdsDivider(variant: .secondary),
             ],
 
-            // 그룹에 속한 메뉴 항목 표시.
+            // 그룹에 속한 메뉴 항목 표시
             for (final item in group) ...[
               GdsListItem.text(
                 size: .md,

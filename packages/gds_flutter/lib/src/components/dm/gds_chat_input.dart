@@ -37,7 +37,7 @@ class GdsChatInput extends StatelessWidget {
       child: Column(
         mainAxisSize: .min,
         children: [
-          // 답글 표시.
+          // 답글 표시
           GdsFoldable.builder(
             alignment: .bottomCenter,
             visible: hasReply,
@@ -47,12 +47,12 @@ class GdsChatInput extends StatelessWidget {
             },
           ),
 
-          // 입력 필드 표시.
+          // 입력 필드 표시
           Row(
             crossAxisAlignment: .end,
             spacing: 8,
             children: [
-              // 갤러리 이동 버튼 표시.
+              // 갤러리 이동 버튼 표시
               GdsGesture(
                 onTap: enabled ? onCameraTap : null,
                 child: GdsContainer(
@@ -65,7 +65,7 @@ class GdsChatInput extends StatelessWidget {
                 ),
               ),
 
-              // 입력 필드 표시.
+              // 입력 필드 표시
               Expanded(
                 child: GdsTextField.normal(
                   size: .sm,
@@ -77,7 +77,7 @@ class GdsChatInput extends StatelessWidget {
                 ),
               ),
 
-              // 전송 버튼 표시.
+              // 전송 버튼 표시
               GdsButton.text(
                 type: .solid,
                 size: .md,

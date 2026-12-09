@@ -109,7 +109,7 @@ class GdsInputFrame extends StatelessWidget {
           final leading = style.leadingBuilder?.call(context, controller);
           final trailing = style.trailingBuilder?.call(context, controller);
           final children = [
-            // 왼쪽 혹은 위쪽 위젯 표시.
+            // 왼쪽 혹은 위쪽 위젯 표시
             GdsFoldable.builder(
               alignment: alignmentOf(axis == .vertical ? .up : .left),
               visible: leading != null,
@@ -125,7 +125,7 @@ class GdsInputFrame extends StatelessWidget {
               },
             ),
 
-            // 접두어 텍스트 표시.
+            // 접두어 텍스트 표시
             if (prefixText != null) ...[
               GdsText(
                 '$prefixText',
@@ -138,7 +138,7 @@ class GdsInputFrame extends StatelessWidget {
               child: Stack(
                 alignment: axis == .vertical ? .topLeft : .centerLeft,
                 children: [
-                  // 안내 텍스트 표시.
+                  // 안내 텍스트 표시
                   if (placeholder != null && !isFilled) ...[
                     GdsText(
                       placeholder!,
@@ -149,7 +149,7 @@ class GdsInputFrame extends StatelessWidget {
                     ),
                   ],
 
-                  // 입력 필드 표시.
+                  // 입력 필드 표시
                   EditableText(
                     controller: controller,
                     focusNode: focusNode,
@@ -178,7 +178,7 @@ class GdsInputFrame extends StatelessWidget {
               ),
             ),
 
-            // 오른쪽 혹은 아래쪽 위젯 표시.
+            // 오른쪽 혹은 아래쪽 위젯 표시
             GdsFoldable.builder(
               alignment: alignmentOf(axis == .vertical ? .down : .right),
               visible: trailing != null,

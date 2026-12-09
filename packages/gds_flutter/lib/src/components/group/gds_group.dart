@@ -41,7 +41,7 @@ class GdsGroup extends StatelessWidget {
   final VoidCallback? onHandleTap;
   final GdsGroupDragHandleBuilder dragHandleBuilder;
 
-  // GdsInputFrame.
+  // GdsInputFrame
   final String? text;
   final String? initialText;
   final String? placeholder;
@@ -70,7 +70,7 @@ class GdsGroup extends StatelessWidget {
     return Row(
       spacing: 8,
       children: [
-        // 상태에 따른 입력 필드 표시.
+        // 상태에 따른 입력 필드 표시
         Expanded(
           child: GdsGesture(
             onTap: onTap,
@@ -92,7 +92,7 @@ class GdsGroup extends StatelessWidget {
           ),
         ),
 
-        // 우측에 삭제 또는 순서 변경 아이콘 표시.
+        // 우측에 삭제 또는 순서 변경 아이콘 표시
         GdsGesture(
           onTap: onHandleTap,
           child: dragHandleBuilder(

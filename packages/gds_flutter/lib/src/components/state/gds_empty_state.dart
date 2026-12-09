@@ -44,7 +44,7 @@ class GdsEmptyState extends StatelessWidget {
         crossAxisAlignment: .center,
         mainAxisSize: .min,
         children: [
-          // 상단에 일러스트 표시.
+          // 상단에 일러스트 표시
           illust.build(size: 60),
 
           // 본문 간의 간격.
@@ -57,14 +57,14 @@ class GdsEmptyState extends StatelessWidget {
             crossAxisAlignment: .center,
             spacing: 12,
             children: [
-              // 제목 표시.
+              // 제목 표시
               GdsText(
                 title,
                 color: .textGrayBold,
                 style: size.when(xl: .title3, md: .subtitle1),
               ),
 
-              // 설명 표시.
+              // 설명 표시
               if (hasDescription) ...[
                 GdsText(
                   description!,
@@ -78,7 +78,7 @@ class GdsEmptyState extends StatelessWidget {
             ],
           ),
 
-          // 하단에 액션 버튼 표시.
+          // 하단에 액션 버튼 표시
           if (hasAction) ...[
             const Gap(24),
 

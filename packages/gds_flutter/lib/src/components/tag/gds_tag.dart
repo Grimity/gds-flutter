@@ -40,14 +40,14 @@ class GdsTag extends StatelessWidget {
           mainAxisSize: .min,
           spacing: 4,
           children: [
-            // 좌측에 라벨 표시.
+            // 좌측에 라벨 표시
             GdsText(
               label,
               style: .label4,
               color: enabled ? .textGrayBold : .textGraySubtler,
             ),
 
-            // 우측에 아이콘 표시.
+            // 우측에 아이콘 표시
             if (hasIcon) ...[
               icon!.build(
                 size: 16,

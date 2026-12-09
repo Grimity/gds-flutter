@@ -6,23 +6,22 @@ import 'package:analyzer/analysis_rule/rule_context.dart';
 import 'package:analyzer/analysis_rule/rule_visitor_registry.dart';
 import 'package:analyzer/dart/ast/ast.dart';
 import 'package:analyzer/dart/ast/visitor.dart';
-import 'package:analyzer/dart/ast/token.dart';
 import 'package:analyzer/error/error.dart';
 import 'package:gds_lints/src/gds_analysis_rule.dart';
 
-/// 문서 주석과 일반 주석을 마침표로 끝내도록 안내하는 규칙.
+/// 문서 주석을 마침표로 끝내도록 안내하는 규칙.
 final class ValidCommentPeriodRule extends GdsAnalysisRule {
   new()
     : super(
         name: 'valid_comment_period',
-        description: '주석을 마침표로 끝내세요.',
+        description: '문서 주석을 마침표로 끝내세요.',
       );
 
   @override
   DiagnosticCode get diagnosticCode => LintCode(
     name,
-    '주석이 마침표로 끝나지 않습니다.',
-    correctionMessage: '주석 끝에 마침표를 추가하세요.',
+    '문서 주석이 마침표로 끝나지 않습니다.',
+    correctionMessage: '문서 주석 끝에 마침표를 추가하세요.',
   );
 
   @override
@@ -30,78 +29,35 @@ final class ValidCommentPeriodRule extends GdsAnalysisRule {
 
   @override
   void registerNodeProcessors(RuleVisitorRegistry registry, RuleContext context) {
-    registry.addCompilationUnit(this, _Visitor(this));
+    registry.addComment(this, _Visitor(this));
   }
 
-  /// 문서 주석과 일반 주석의 마지막 내용이 마침표로 끝나는지 검사합니다.
-  void check(CompilationUnit unit) {
-    Token? firstComment;
-    Token? lastComment;
+  /// 문서 주석의 마지막 문장이 마침표로 끝나는지 검사합니다.
+  void check(Comment comment) {
+    if (!comment.tokens.first.lexeme.startsWith('///')) return;
 
-    // 마지막 주석을 검사하고, 마침표가 없으면 보고.
-    void report() {
-      if (lastComment == null) return;
-      final text = lastComment!.lexeme.trimRight();
+    // 마지막 토큰부터 역순으로 검사.
+    for (final token in comment.tokens.reversed) {
+      final text = token.lexeme.substring(3).trim();
+      if (text.isEmpty) continue;
 
+      // 문장에서 마침표로 끝나는지 검사.
       if (!text.endsWith('.')) {
-        reportAtOffset(
-          firstComment!.offset,
-          lastComment!.end - firstComment!.offset,
-        );
+        reportAtOffset(comment.offset, token.end - comment.offset);
       }
 
-      firstComment = null;
-      lastComment = null;
-    }
-
-    for (var token = unit.beginToken; ; token = token.next!) {
-      for (
-        Token? comment = token.precedingComments; //
-        comment != null;
-        comment = comment.next,
-      ) {
-        final text = comment.lexeme;
-        final content = text.substring(text.startsWith('///') ? 3 : 2).trim();
-
-        // 빈 주석과 분석기, 포맷터의 제어 주석은 검사에서 제외.
-        if (!text.startsWith('//') ||
-            content.isEmpty ||
-            content.startsWith('ignore:') ||
-            content.startsWith('ignore_for_file:') ||
-            content.startsWith('dart format') ||
-            content.startsWith('coverage:')) {
-          report();
-          continue;
-        }
-
-        // 주석 사이에 빈 줄이 있는 경우, 이전 주석까지 검사하고 새로 시작.
-        if (lastComment != null) {
-          final previous = lastComment!;
-          final currentLoc = unit.lineInfo.getLocation(comment.offset);
-          final previousLoc = unit.lineInfo.getLocation(previous.end);
-
-          if (currentLoc.lineNumber > previousLoc.lineNumber + 1) {
-            report();
-          }
-        }
-
-        firstComment ??= comment;
-        lastComment = comment;
-      }
-
-      report();
-      if (token.isEof) break;
+      return;
     }
   }
 }
 
 final class _Visitor extends SimpleAstVisitor<void> {
-  new(this.rule);
+  const new(this.rule);
 
   final ValidCommentPeriodRule rule;
 
   @override
-  void visitCompilationUnit(CompilationUnit node) {
+  void visitComment(Comment node) {
     rule.check(node);
   }
 }

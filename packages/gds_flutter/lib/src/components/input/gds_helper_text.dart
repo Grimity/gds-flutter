@@ -45,7 +45,7 @@ class GdsHelperText extends StatelessWidget {
     return Row(
       spacing: 2,
       children: [
-        // 아이콘 표시.
+        // 아이콘 표시
         if (status.icon != null) ...[
           status.icon!.build(
             size: 16,
@@ -53,7 +53,7 @@ class GdsHelperText extends StatelessWidget {
           ),
         ],
 
-        // 텍스트 표시.
+        // 텍스트 표시
         GdsText(
           text,
           color: status.color,

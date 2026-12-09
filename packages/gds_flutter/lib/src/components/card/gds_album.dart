@@ -63,7 +63,7 @@ class GdsAlbum extends StatelessWidget {
         children: [
           Stack(
             children: [
-              // 이미지 표시.
+              // 이미지 표시
               GdsThumbnail(
                 ratio: .square,
                 radius: .md,
@@ -71,7 +71,7 @@ class GdsAlbum extends StatelessWidget {
                 provider: image,
               ),
 
-              // 체크 박스 표시.
+              // 체크 박스 표시
               if (hasChecked) ...[
                 Positioned(
                   top: 8,
@@ -80,7 +80,7 @@ class GdsAlbum extends StatelessWidget {
                 ),
               ],
 
-              // 좋아요 버튼 표시.
+              // 좋아요 버튼 표시
               if (hasLike) ...[
                 Positioned(
                   bottom: 8,
@@ -93,7 +93,7 @@ class GdsAlbum extends StatelessWidget {
                 ),
               ],
 
-              // 랭크 배지 표시.
+              // 랭크 배지 표시
               if (rankIcon != null) ...[
                 Positioned(
                   top: 8,
@@ -109,7 +109,7 @@ class GdsAlbum extends StatelessWidget {
             mainAxisSize: .min,
             spacing: 4,
             children: [
-              // 제목 표시.
+              // 제목 표시
               GdsText(
                 title,
                 color: .textGrayBold,
@@ -118,7 +118,7 @@ class GdsAlbum extends StatelessWidget {
                 overflow: .ellipsis,
               ),
 
-              // 관련 정보 표시.
+              // 관련 정보 표시
               GdsUserInfo.normal(
                 nickname: nickname,
                 likeCount: likeCount,

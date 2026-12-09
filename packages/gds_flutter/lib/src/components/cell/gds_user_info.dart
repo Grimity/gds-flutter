@@ -21,7 +21,7 @@ abstract class GdsUserInfo {
       mainAxisSize: .min,
       spacing: 4,
       children: GdsDot.separated([
-        // 닉네임 표시.
+        // 닉네임 표시
         if (nickname != null) ...[
           Flexible(
             child: GdsText(
@@ -34,22 +34,22 @@ abstract class GdsUserInfo {
           ),
         ],
 
-        // 댓글 개수 표시.
+        // 댓글 개수 표시
         if (commentCount != null) ...[
           _iconLabel(icon: .chatRound, label: commentCount.compact),
         ],
 
-        // 좋아요 개수 표시.
+        // 좋아요 개수 표시
         if (likeCount != null) ...[
           _iconLabel(icon: .heart, label: likeCount.compact),
         ],
 
-        // 조회수 개수 표시.
+        // 조회수 개수 표시
         if (viewCount != null) ...[
           _iconLabel(icon: .eye, label: viewCount.compact),
         ],
 
-        // 경과 시간 표시.
+        // 경과 시간 표시
         if (date != null) ...[
           GdsText(
             date.timeAgo,
@@ -77,14 +77,14 @@ abstract class GdsUserInfo {
           mainAxisSize: .min,
           spacing: 4,
           children: [
-            // 닉네임 표시.
+            // 닉네임 표시
             GdsText(
               nickname,
               color: .textGrayBold,
               style: .label5,
             ),
 
-            // 칩 표시.
+            // 칩 표시
             if (isWriter) ...[
               GdsChip(
                 label: '작성자',
@@ -95,7 +95,7 @@ abstract class GdsUserInfo {
           ],
         ),
 
-        // 경과 시간 표시.
+        // 경과 시간 표시
         GdsText(
           date.timeAgo,
           color: .textGraySubtle,
@@ -118,7 +118,7 @@ abstract class GdsUserInfo {
       mainAxisSize: .min,
       spacing: 8,
       children: [
-        // 팔로워 표시.
+        // 팔로워 표시
         GdsGesture(
           onTap: onFollower,
           child: Row(
@@ -131,7 +131,7 @@ abstract class GdsUserInfo {
                 style: .label6,
               ),
 
-              // 팔로워 개수 표시.
+              // 팔로워 개수 표시
               GdsText(
                 followerCount.compact,
                 color: .textGrayBold,
@@ -141,7 +141,7 @@ abstract class GdsUserInfo {
           ),
         ),
 
-        // 팔로잉 표시.
+        // 팔로잉 표시
         GdsGesture(
           onTap: onFollowing,
           child: Row(
@@ -154,7 +154,7 @@ abstract class GdsUserInfo {
                 style: .label6,
               ),
 
-              // 팔로잉 개수 표시.
+              // 팔로잉 개수 표시
               GdsText(
                 followingCount.compact,
                 color: .textGrayBold,
@@ -178,14 +178,14 @@ abstract class GdsUserInfo {
       mainAxisSize: .min,
       spacing: 4,
       children: GdsDot.separated([
-        // 닉네임 표시.
+        // 닉네임 표시
         GdsText(
           nickname,
           color: .textGraySubtle,
           style: .label6,
         ),
 
-        // 가격 표시.
+        // 가격 표시
         GdsText(
           priceCount.comma,
           color: .textGraySubtle,
@@ -206,10 +206,10 @@ abstract class GdsUserInfo {
       mainAxisSize: .min,
       spacing: 2,
       children: [
-        // 아이콘 표시.
+        // 아이콘 표시
         icon.build(size: 16, color: .iconGraySubtle),
 
-        // 라벨 표시.
+        // 라벨 표시
         GdsText(
           label,
           color: .textGraySubtle,

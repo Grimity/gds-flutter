@@ -26,7 +26,7 @@ class GdsFilter extends StatelessWidget {
   Widget build(BuildContext context) {
     final open = context.stateOf(() => false);
 
-    // 열려 있으면 위쪽, 닫혀 있으면 아래쪽 화살표 표시.
+    // 열려 있으면 위쪽, 닫혀 있으면 아래쪽 화살표 표시
     final GdsIcon chevronIcon = open.value ? .chevronUpThick : .chevronDownThick;
 
     // 활성화 여부에 맞는 필터 스타일 적용.
@@ -52,14 +52,14 @@ class GdsFilter extends StatelessWidget {
             mainAxisSize: .min,
             spacing: 8,
             children: [
-              // 좌측에 라벨 표시.
+              // 좌측에 라벨 표시
               GdsText(
                 label,
                 style: .label3,
                 color: style.textColor,
               ),
 
-              // 우측에 팝업의 열림 상태에 따른 화살표 표시.
+              // 우측에 팝업의 열림 상태에 따른 화살표 표시
               GdsTransition.fadeThrough(
                 value: open.value,
                 child: chevronIcon.build(

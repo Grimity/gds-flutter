@@ -33,7 +33,7 @@ class GdsToast extends StatelessWidget {
             mainAxisSize: .min,
             spacing: 4,
             children: [
-              // 아이콘 표시.
+              // 아이콘 표시
               if (hasIcon) ...[
                 status.icon!.build(
                   size: 16,
@@ -41,7 +41,7 @@ class GdsToast extends StatelessWidget {
                 ),
               ],
 
-              // 메세지 표시.
+              // 메세지 표시
               GdsText(
                 message,
                 color: .textWhite,

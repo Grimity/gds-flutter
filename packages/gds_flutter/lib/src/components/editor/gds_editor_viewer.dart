@@ -80,7 +80,7 @@ class GdsEditorViewer extends StatelessWidget {
       customWidgetBuilder: (element) {
         final url = element.attributes['src'];
 
-        // 이미지 태그에 URL이 있으면 지정한 빌더로 표시.
+        // 이미지 태그에 URL이 있으면 지정한 빌더로 표시
         if (element.localName == 'img' && url != null) {
           final image = imageBuilder?.call(context, url);
 

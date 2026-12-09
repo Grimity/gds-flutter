@@ -26,13 +26,13 @@ class GdsBottomSheetHeader extends StatelessWidget {
         spacing: 12,
         children: [
           if (title != null) ...[
-            // 좌측에 뒤로가기 아이콘 표시.
+            // 좌측에 뒤로가기 아이콘 표시
             GdsIcon.chevronLeftTightThick.build(
               size: 24,
               color: .iconGrayBold,
             ),
 
-            // 좌측에 헤더 제목 표시.
+            // 좌측에 헤더 제목 표시
             GdsText(
               title!,
               color: .textGrayBold,
@@ -42,7 +42,7 @@ class GdsBottomSheetHeader extends StatelessWidget {
 
           Expanded(child: SizedBox.shrink()),
 
-          // 우측에 닫기 버튼 표시.
+          // 우측에 닫기 버튼 표시
           GdsButton.icon(
             type: .normal,
             icon: .x,

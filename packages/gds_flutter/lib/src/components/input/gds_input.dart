@@ -22,7 +22,7 @@ abstract class GdsInput {
       key: key,
       mainAxisSize: .min,
       children: [
-        // 제목 표시.
+        // 제목 표시
         if (title != null) ...[
           Padding(
             padding: 8.bottom,
@@ -30,14 +30,14 @@ abstract class GdsInput {
               mainAxisAlignment: .start,
               spacing: 2,
               children: [
-                // 제목 텍스트 표시.
+                // 제목 텍스트 표시
                 GdsText(
                   title,
                   color: .textGrayBold,
                   style: .label3,
                 ),
 
-                // 필수 입력이면 옆에 별표 표시.
+                // 필수 입력이면 옆에 별표 표시
                 if (required) ...[
                   GdsText(
                     '*',
@@ -53,10 +53,10 @@ abstract class GdsInput {
         Row(
           spacing: 8,
           children: [
-            // 입력 필드 표시.
+            // 입력 필드 표시
             Expanded(child: field),
 
-            // 옆에 버튼 표시.
+            // 옆에 버튼 표시
             if (button != null) ...[
               GdsButton.text(
                 type: .solid,
@@ -70,7 +70,7 @@ abstract class GdsInput {
           ],
         ),
 
-        // 헬퍼 텍스트 표시.
+        // 헬퍼 텍스트 표시
         GdsFoldable.builder(
           alignment: .topLeft,
           visible: helperText != null,
@@ -106,7 +106,7 @@ abstract class GdsInput {
       child: Column(
         mainAxisSize: .min,
         children: [
-          // 답장 헤더 표시.
+          // 답장 헤더 표시
           GdsFoldable.builder(
             alignment: .topCenter,
             visible: mentionText != null,
@@ -119,13 +119,13 @@ abstract class GdsInput {
             },
           ),
 
-          // 입력 필드 및 버튼 표시.
+          // 입력 필드 및 버튼 표시
           Padding(
             padding: 4.vertical + 8.horizontal,
             child: Row(
               spacing: 8,
               children: [
-                // 입력 필드 표시.
+                // 입력 필드 표시
                 Expanded(
                   child: GdsTextField.normal(
                     size: .sm,
@@ -139,7 +139,7 @@ abstract class GdsInput {
                   ),
                 ),
 
-                // 액션 버튼 표시.
+                // 액션 버튼 표시
                 GdsButton.text(
                   type: .solid,
                   size: .md,

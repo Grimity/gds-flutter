@@ -39,7 +39,7 @@ class GdsAdaptiveModal extends StatelessWidget {
     BuildContext context, {
     required GdsAdaptiveModalBuilder builder,
   }) {
-    // 모바일에서는 바텀 시트로 표시.
+    // 모바일에서는 바텀 시트로 표시
     if (context.isMobile) {
       return GdsBottomSheet.show<T>(
         context,
@@ -57,7 +57,7 @@ class GdsAdaptiveModal extends StatelessWidget {
       );
     }
 
-    // 태블릿에서는 모달 팝업으로 표시.
+    // 태블릿에서는 모달 팝업으로 표시
     return GdsModal.show<T>(
       context,
       builder: (context) {

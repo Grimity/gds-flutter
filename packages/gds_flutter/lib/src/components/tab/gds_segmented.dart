@@ -30,7 +30,7 @@ class GdsSegmented extends StatelessWidget {
       alignment: .center,
       child: Stack(
         children: [
-          // 선택된 항목의 배경 표시.
+          // 선택된 항목의 배경 표시
           AnimatedSlide(
             offset: .new(index.toDouble(), 0),
             duration: animation.duration,
@@ -45,7 +45,7 @@ class GdsSegmented extends StatelessWidget {
             ),
           ),
 
-          // 각각의 탭 항목 표시.
+          // 각각의 탭 항목 표시
           Row(children: items.indexedBuilder(buildTab)),
         ],
       ),

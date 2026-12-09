@@ -20,7 +20,7 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    // 앱 내비게이터의 내부 오버레이를 사용하여 토스트 표시.
+    // 앱 내비게이터의 내부 오버레이를 사용하여 토스트 표시
     expect(GdsOverlay.current, same(GdsApp.navigationKey.currentState!.overlay));
     GdsToast.show('업로드 완료');
     await tester.pumpAndSettle();

@@ -49,7 +49,7 @@ class GdsExpandableText extends StatelessWidget {
           mainAxisSize: .min,
           spacing: 4,
           children: [
-            // 본문 표시.
+            // 본문 표시
             ClipRect(
               child: AnimatedSize(
                 clipBehavior: .none,
@@ -70,7 +70,7 @@ class GdsExpandableText extends StatelessWidget {
               ),
             ),
 
-            // 더보기 혹은 축소 표시.
+            // 더보기 혹은 축소 표시
             if (overflow.value == true) ...[
               GdsButton.text(
                 type: .borderless,

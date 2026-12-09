@@ -27,7 +27,7 @@ class GdsInputCount extends StatelessWidget {
           style: .label5,
         ),
 
-        // 최대 글자 수 표시.
+        // 최대 글자 수 표시
         GdsText(
           '/$maxCount',
           color: .textGraySubtle,

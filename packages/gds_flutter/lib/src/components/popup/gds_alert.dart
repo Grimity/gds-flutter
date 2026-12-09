@@ -54,19 +54,19 @@ class GdsAlert extends StatelessWidget {
             mainAxisSize: .min,
             spacing: 16,
             children: [
-              // 일러스트 표시.
+              // 일러스트 표시
               if (hasIllust) ...[
                 illust!.build(size: 60),
               ],
 
-              // 제목 표시.
+              // 제목 표시
               GdsText(
                 title,
                 color: .textGrayBold,
                 style: size.when(xl: .title2, md: .subtitle1),
               ),
 
-              // 설명 표시.
+              // 설명 표시
               GdsText(
                 description,
                 color: .textGrayBold,
@@ -81,7 +81,7 @@ class GdsAlert extends StatelessWidget {
           Row(
             spacing: 8,
             children: [
-              // 보조 버튼 표시.
+              // 보조 버튼 표시
               if (secondaryButton case final action?) ...[
                 Expanded(
                   child: GdsButton.text(
@@ -96,7 +96,7 @@ class GdsAlert extends StatelessWidget {
                 ),
               ],
 
-              // 주 버튼 표시.
+              // 주 버튼 표시
               if (primaryButton case final action?) ...[
                 Expanded(
                   child: GdsButton.text(
