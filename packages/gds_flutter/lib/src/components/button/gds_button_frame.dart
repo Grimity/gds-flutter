@@ -64,7 +64,7 @@ class GdsButtonFrame extends StatelessWidget {
     final iconColor = style.iconColor ?? .transparent;
 
     return GdsGesture(
-      enabled: enabled || !loading.value,
+      enabled: enabled && !loading.value,
       onTap: onTap == null ? null : () => onTap!.run(loading),
       child: GdsContainer(
         animation: .fast,
