@@ -14,8 +14,8 @@ class GdsAlbum extends StatelessWidget {
     required this.nickname,
     required this.likeCount,
     required this.viewCount,
+    required this.like,
     this.rank,
-    this.like,
     this.checked,
     this.onTap,
     this.onLike,
@@ -26,15 +26,14 @@ class GdsAlbum extends StatelessWidget {
   final String nickname;
   final int likeCount;
   final int viewCount;
+  final bool like;
   final int? rank;
-  final bool? like;
   final bool? checked;
   final VoidCallback? onTap;
   final ValueChanged<bool>? onLike;
 
   @override
   Widget build(BuildContext context) {
-    final hasLike = like != null;
     final hasChecked = checked != null;
 
     // 선택 상태에 따른 이미지 테두리.
@@ -81,12 +80,12 @@ class GdsAlbum extends StatelessWidget {
               ],
 
               // 좋아요 버튼 표시
-              if (hasLike) ...[
+              if (onLike != null) ...[
                 Positioned(
                   bottom: 8,
                   right: 8,
                   child: GdsHeart(
-                    value: like!,
+                    value: like,
                     black: false,
                     onChanged: onLike,
                   ),

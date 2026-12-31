@@ -95,7 +95,7 @@ class GdsAlbumPreview extends PreviewWidget {
           likeCount: likeCount.value,
           viewCount: viewCount.value,
           rank: rank.value,
-          like: showLike.value ? like.value : null,
+          like: like.value,
           checked: showChecked.value ? checked.value : null,
           onTap: () => debugPrint('onTap() called'),
           onLike: showLike.value ? like.setter : null,
